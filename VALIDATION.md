@@ -12,3 +12,7 @@ The build exercises grouped prediction holdouts, circuit solutions, economic fix
 ## Release checks still required
 
 Open docs/index.html in desktop and mobile browsers. Check chart legibility, keyboard navigation, a reset and a CSV download. Verify the remote workflow in the intended repository. For new contributions, record source terms and update the citation and provenance files.
+
+## December 2026 evidence checks
+
+The [audit](AUDIT.md) distinguishes numerical agreement from source verification. Hold the R05 Pr optimum until Table 2 response alignment is independently confirmed. Resolve the U05 solids unit before making feed-to-product estimates. Request U08 cycle inventories before attributing its reported overall recovery to a single pass.

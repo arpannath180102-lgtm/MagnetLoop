@@ -1,11 +1,22 @@
 # MagnetLoop
-**Decision tools for rare-earth recovery with deep eutectic solvents** · 0.10.0-rc.1 · Release candidate
+**Decision tools for rare-earth recovery with deep eutectic solvents** · 0.11.0-rc.1 · Release candidate
 
 How much neodymium can be leached while keeping iron transfer below a specified ceiling? MagnetLoop compares published experiments with the same feed and treatment basis. The offline application connects each decision to its reported values, assumptions and evidence gaps.
 
-**[Offline application](docs/index.html)** · [Methods](lab/METHODS.md) · [Sources](lab/sources.csv) · [Validation plan](VALIDATION.md) · [MIT software licence](LICENSE) · [Data terms](NOTICE.md)
+**[Download the offline application](https://github.com/arpannath180102-lgtm/MagnetLoop/raw/refs/heads/main/docs/index.html)** · [Methods](lab/METHODS.md) · [Sources](lab/sources.csv) · [Validation plan](VALIDATION.md) · [MIT software licence](LICENSE) · [Data terms](NOTICE.md)
 
 Download or clone the project and open `docs/index.html` locally. GitHub's file viewer displays source. The application runs without a server. Links to papers require internet access.
+
+## Choose a starting point
+
+| Goal | What to try | What to look for |
+| --- | --- | --- |
+| Learn the chemistry | Start with the glossary and the 100 g balance. Switch from Dy to Nd. | Which step prevents 90 g reaching the strip? |
+| Compare experiments | Follow the iron ceiling example below. Change the rounding rule. | Does the choice survive uncertainty in the last printed digit? |
+| Audit a publication | Open the [December audit](AUDIT.md) and [27 published runs](lab/ultrasound_2026.csv). | Why does the Dy model reproduce while Pr remains on hold? |
+| Design a study | Follow [methods](lab/METHODS.md) from feed assay to utility use. | Which measurements would permit a fair comparison per kg of saleable product? |
+
+**December 2026 update.** [36 sources](lab/sources.csv) include 14 dated 2026. Eight entries joined the register, including a previously separate climate case. Each record identifies the source material checked and an interpretation limit. The new comparisons span magnet liquors, slag, tailings and downstream separation. Only matched experiments enter the optimisation.
 
 ![Fe transfer against Nd leaching across Yang Table 5, with five frontier points](docs/figures/selectivity.svg)
 
@@ -35,7 +46,7 @@ With one entire formulation withheld per fold, the temperature mean gave the low
 | What equipment and inputs are implied? | [Circuit sizing](lab/unit_flow_sizing.csv) | A delivered-leachate scenario |
 | Where are cost and climate assumptions missing? | [Climate inventory](lab/climate_inventory.csv) and [oxide values](lab/oxide_benchmarks.csv) | Downstream benchmark only |
 
-The four optimisation series contain 27 settings. The wider register covers 28 selected studies including earlier background work. It is a curated collection. No claim of exhaustive coverage is made. The dashboard also documents separate economic, climate and reference-property sources.
+The four optimisation series contain 27 settings. The wider register covers 36 selected studies including earlier background work. It is a curated collection. No claim of exhaustive coverage is made. The dashboard also documents separate economic, climate and reference-property sources.
 
 ## Reproduce
 

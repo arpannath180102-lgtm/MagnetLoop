@@ -95,7 +95,7 @@ Yu et al. (10.1016/j.hydromet.2023.106209) Table 4 reports the organic assay. Co
 
 Prioritise metered furnace and auxiliary electricity per batch, dry mass and assay of final product, off-gas flow and composition, net solvent loss and fresh oxalate after recycle. Measure non-electric fuel or steam, water and residue flows over the same period. Use a consistent 100-year factor method, geography and year. Give each burden a single owner to prevent double counting. The two published grid averages are operational sensitivities only. Neither populates the life-cycle factor cells. This is a screening calculation with no uncertainty interval or ISO review.
 
-Pawar et al. (10.1016/j.cej.2026.179105), Tables 3 and 6 and section 2.1.4, are a separate process example additional to the 28-record core library. Pilot reduction = 100 × (1 − 0.963661 / 8.190486). Values are transcribed from the paper. Supplementary S1 and S2 were not independently audited for this example. The boiler unit in the accessible text is unresolved. No boiler electricity inferred. No transfer of sulfate results into the oxide model.
+Pawar et al. (10.1016/j.cej.2026.179105), Tables 3 and 6 and section 2.1.4, are a separate process example included as R08 in the expanded 36-record register. Pilot reduction = 100 × (1 − 0.963661 / 8.190486). Values are transcribed from the paper. Supplementary S1 and S2 were not independently audited for this example. The boiler unit in the accessible text is unresolved. No boiler electricity inferred. No transfer of sulfate results into the oxide model.
 
 ## Version 9 · Discrete multi-objective optimisation
 
@@ -106,3 +106,7 @@ The series numbers follow Yang Tables 5, 2 and 3 and Heo Fig. 13 discussion in t
 The optional fields use kg fresh DES, USD and kg CO2e per kg elemental Nd dissolved. Use quantities from the same batch and boundary divided by dry feed mass times feed Nd mass fraction times the Nd leach fraction. Do not substitute gross circulating DES or oxide output. User intensities are held fixed during rounding tests. A pending ranking means at least one feasible candidate lacks a selected input. A switch back to published objectives ignores all three optional fields. The earlier cost and climate modules are independent downstream calculations.
 
 In Yang Table 5 the 90 °C PRO:MA point sits exactly on a 0.03% Fe cap. With adverse rounding its upper Fe value becomes 0.035%. The 80 °C condition has upper Fe 0.025%. Resolving this decision requires more precise Fe assays and replicate runs. In the Heo case the Table 7 balance and Fig. 13 discussion fall on opposite sides of a 1% Fe cap. Reconcile the corresponding batch and denominator before using a single value. The rounding checks are sensitivity scenarios, not confidence intervals.
+
+## December evidence and teaching modules
+
+Edit studies.psv and audit_notes.psv together using the same ID. R01–R08 are additions to the register. The four input files ending in _2026.csv are read by review.py and integrate.py during the build. Rebuild with python reproduce.py from the repository root. The [audit](../AUDIT.md) maps inputs to sources, units and hold decisions. The physical-unit QR check in scripts/audit_data.py independently recomputes predictions using the same transcription. The interface uses the embedded data from the last build.

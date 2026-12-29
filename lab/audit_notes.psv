@@ -1,0 +1,37 @@
+ID|level|check
+U01|Supplement|Matched 13 element rows in Table S1 including non-detects. The two displayed totals are 97.85 and 98.11 wt%. Main text confirms the oxide purities.
+U02|Article|Abstract and conclusion support the 97% maximum and mica conditions. The article alternates between dose and concentration wording. No conversion assumed.
+U03|Article|The abstract gives 95.5% Nd and 1.1% Fe. The time series gives 95.4% Nd at 6 h. Keep separate. Visually checked 17 settings and five times in Fig. 4. Panel e gives 1.0% Fe at 6 h. Pr differs between abstract and conclusion.
+U04|Conflict|Fig. 13 discussion confirms three pairs. Table 7 reproduces Nd grade within rounding. The Fe grade and distribution do not close. Exclude this balance from calibration.
+U05|Conflict|Checked 13 formulations in Table 2 and 15 concentrations in Table 4. Reported 0.02 g/L solids cannot supply 4.39 g/L rare earths. Keep delivered liquor as the boundary and resolve the solvent ratio footnote.
+U06|Article|Real liquor paragraph confirms the single-contact percentages. Stage counts are from a separate test. Figure S7 remains unavailable.
+U07|Article|The paper gives both 4223 and a greater-than qualifier around that figure. The maximum 5038 pertains to another oxide composition. Avoid precision claims.
+U08|Article|Checked 18 pairs from Table 5 and both roast series. Table 3 gives 0.009% Fe at 10 h. The abstract reports a bound. Fig. 9c is approximate. Section 3.6 reports 85.27% overall Nd recovery. The enrichment inventory needs reconciliation.
+U09|Article|Fig. 7 discussion reports both cycle declines despite the favourable abstract. Preserve the authors’ percentage notation.
+U10|Article|The oxide selectivity threshold, total recovery and ICP purity are distinct. Supplementary composition was not independently recovered.
+W01|Abstract|The solubility comparison concerns individual oxides. No solid magnet yield inferred.
+W02|Abstract|Checked solvent family and recovery targets. No extrapolation to DES.
+W03|Abstract|Checked the oxide layer mechanism in the publisher record. The full roasting sequence needs the original curves.
+W04|Article|Both maxima occur in the paper. Do not assume simultaneous maxima.
+W05|Article|Confirmed the metallic iron and hematite contrast. Treat plotted phase points as figure readings.
+W06|Article|The results excerpt supports 12.8 cP and a factor above 9000. Measurement conditions matter.
+W07|Abstract|Verified the rate and water and oxalic acid fractions. The rate measures surface recession.
+W08|Abstract|Oxygen vacancies are a proposed mechanism. No defect concentration inferred.
+W09|Abstract|Confirmed the maximum factor 9896 for oxide dissolution. No magnet yield inferred.
+W10|Abstract|Checked Dy and Er maxima against the publisher record. No downstream recovery inferred.
+W11|Abstract|The 33.3% time reduction refers to the stated leaching endpoint.
+W12|Abstract|Four extraction and stripping cycles are reported. The operational lifetime remains unknown.
+M01|Abstract|Choline chloride esterification and malonic acid degradation are specific to the studied mixtures.
+M02|Abstract|Thermodynamics reference only. No fitted activity parameters transferred.
+W13|Abstract|Both 97.81% Nd and 99.23% Fe leaching are reported. Separation occurs downstream. Keep recovery and oxalate purity separate.
+S01|Supplement|Fig. S9 confirms the four mobile phase volumes and distinct load and eluent flow rates. No integrated peaks inferred.
+S02|Supplement|Checked the supplementary captions. Spectral assignments are qualitative.
+S03|Supplement|All 28 interior compositions, liquidus temperatures, methods and published activity coefficients matched the supplementary entries.
+R01|Abstract|Matched four extraction and four overall stripping efficiencies. Products are conditional mass balances.
+R02|Abstract|Preserved the less-than bound on Nd and distinct extraction stage counts.
+R03|Abstract|Preserved the greater-than limits. Slag leachate with Al is outside the magnet comparison.
+R04|Supplement|Tables S2 and S3 contain 11 elements. Table S4 gives ten grouped means with standard deviations. The elemental sum is 97.66 wt%.
+R05|Conflict|Rebuilt both 15-term models from the accessible text of Table 2. Pr repeatability and fit conflict with Table 3. Dy matches Table 4 to rounding. Require visual or author confirmation.
+R06|Abstract|The 44% maximum average refers to combined REEs. No single-element recovery inferred.
+R07|Abstract|Optimised and authentic-feed separation factors differ. Preserve both.
+R08|Article|Rechecked all four Table 6 climate scores. The Table 3 boiler electricity unit remains unresolved. No supplementary inventory audit.

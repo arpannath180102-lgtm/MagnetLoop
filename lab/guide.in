@@ -1,0 +1,49 @@
+<section id="start"><div class="label">START HERE &nbsp; / &nbsp; MAGNET RECYCLING</div>
+<h2>Where does the metal actually go?</h2>
+<p>A spent neodymium–iron–boron (NdFeB) magnet contains valuable rare earths and a large iron inventory. Recovering a metal means following it through each operation until it reaches a specified product.</p>
+<div class="grid">
+<article><strong>01 · Learn the process</strong><p>Follow 100 g through two liquid phases. See why high extraction can leave metal behind.</p><a href="#path">Try the mass balance ↓</a></article>
+<article><strong>02 · Make a decision</strong><p>Set an iron ceiling. Compare 27 reported settings in four separate series. Change the rounding rule.</p><a href="#opt">Compare conditions ↓</a></article>
+<article><strong>03 · Audit the evidence</strong><p>Rebuild the published regressions and identify which measurements still need confirmation.</p><a href="#audit">Review the model checks ↓</a></article>
+</div>
+<details><summary>Five terms, from a solid magnet to a recovered product</summary>
+<p><strong>Deep eutectic solvent (DES).</strong> A mixture with an unusually depressed melting temperature relative to ideal mixing. A liquid at room temperature alone cannot establish this. The <a href="#phase">phase diagram</a> shows why. HDES denotes a hydrophobic system.</p>
+<p><strong>Leaching</strong> transfers material from a solid to a liquid. <strong>Extraction</strong> moves a dissolved species into a second liquid, leaving the raffinate behind. <strong>Stripping</strong> moves that species out of the loaded solvent. <strong>Precipitation</strong> converts dissolved ions to a solid that can be collected. Some processes combine or skip operations.</p>
+<p>Nd, Pr, Dy and Tb mean neodymium, praseodymium, dysprosium and terbium. Fe is iron. O/A means organic volume divided by aqueous volume. Feed recovery divides recovered target mass by the target mass originally present. Purity divides target mass by total product mass. A 99% pure powder can contain only a small fraction of the feed’s metal.</p></details>
+<details><summary>Plan an engineering study</summary><p>Begin with the <a href="#feed">feed assay</a> and a <a href="#balance">closure check</a>. Choose a <a href="#screen">leach condition</a>, examine <a href="#rates">contact time</a> and check <a href="#binary">phase stability</a>. Use the <a href="#flowsheet">circuit</a> only for its reference liquor. Carry consistent yield, losses and operating hours into <a href="#tea">economics</a> and <a href="#lca">climate screening</a>. A result from one study does not supply the feed of the next automatically.</p></details>
+</section>
+<section id="path"><div class="label">WORKED EXAMPLE &nbsp; / &nbsp; NOVEMBER 2026</div>
+<h2>99.97% extraction. How much reaches the strip?</h2>
+<p><a href="https://doi.org/10.11792/hj20261118">Mao, Liu &amp; Ren · R01</a> contacted NdFeB scrap liquor with P204 and DTBP (1:1 molar) for 3 minutes at initial pH 1.5 and O/A 2:5. Two successive sulfuric acid strips used 0.8 and 3.0 mol/L. Start with a single element in the incoming liquor.</p>
+<div class="grid"><label>Metal<select id="metal11"><option>Dy · Dysprosium</option><option>Nd · Neodymium</option><option>Pr · Praseodymium</option><option>Tb · Terbium</option></select></label><label>Initial mass of selected metal (g)<input id="grams11" type="number" min="0.01" max="1000000" step="any" value="100"></label><label>Target reaching strip (%)<input id="goal11" type="number" min="0" max="100" step="any" value="90"></label></div>
+<div id="flow11" aria-live="polite"></div>
+<details open><summary>Compare the four elements on a 100 g basis</summary>@@METALS11@@</details>
+<details><summary>Equations, assumptions and limits</summary><p>Let E be the fraction extracted, S the fraction of loaded metal stripped across both contacts, and M the entering metal mass. Raffinate = M(1 − E). Strip liquor = MES. Residual organic = ME(1 − S). A target fraction T requires S ≥ T/E. Holding extraction fixed makes targets above E impossible.</p><p>The calculation assumes both reported efficiencies describe the same material, with no additional losses. The exact sum follows from the equations. Only independent assays can verify experimental closure. Upstream leaching and final precipitation are outside this balance. Extra decimal places support arithmetic checks.</p></details>
+</section>
+<section id="recent"><div class="label">2026 &nbsp; / &nbsp; PROCESS COMPARISONS</div>
+<h2>Where does the separation take place?</h2>
+<p>Choose the problem first. High Fe transfer may be useful in iron removal and undesirable in selective Nd leaching. The cases below have different feedstocks, targets and denominators.</p>
+<label>Explore by purpose<select id="case11"><option>All eight additions</option><option>Liquid extraction and iron removal</option><option>Leaching and feed effects</option><option>Filters and solvent recovery</option></select></label>
+<div id="papers11"></div>
+<h3>What a filter-cycle average can hide</h3>
+<p><a href="https://www.rsc.org/suppdata/d5/ta/d5ta09708h/d5ta09708h1.pdf">Virtanen et al. · R04 · Tables S2–S4</a> report magnet composition, Fe precipitation and separate tests of a polymer filter containing an ion-exchange resin. At pH 3.7, iron removal also precipitated some rare earths. The filter series below measures total elemental mass per gram, across groups of five cycles.</p>
+<div class="grid"><label>Metal during precipitation<select id="precip11">@@OPTIONS11@@</select></label><label>Five-cycle group ending at<select id="cycle11">@@CYCLES11@@</select></label></div>
+<div id="filter11" aria-live="polite"></div>
+<details><summary>Feed composition and precipitation data</summary>@@ASSAY11@@<p>The 11 reported mean feed fractions sum to 97.66 wt%. No forced normalisation. Precipitation percentages use dissolved amounts at the start of this operation. Values after ± retain the source notation.</p></details>
+<details><summary>Ten groups covering 50 adsorption and desorption cycles</summary>@@CAPACITY11@@<p>SD denotes standard deviation. Group means can differ because of scatter or retained material. Dividing the two averages does not measure cycle recovery. Raw paired measurements would be required for that inference.</p></details>
+</section>
+<section id="audit"><div class="label">VALIDATION &nbsp; / &nbsp; INDEPENDENT REFIT</div>
+<h2>Can the printed data reproduce the model?</h2>
+<p><a href="https://doi.org/10.1039/D6RA06427B">Sharmmah et al. · R05</a> studied ultrasound-assisted acetic acid leaching. This aqueous comparator has 27 runs, including three repeats at the same centre setting. We independently fitted all linear, pairwise interaction and squared terms to the accessible Table 2 transcription.</p>
+@@STATS11@@
+<aside><strong>Hold the Pr model.</strong> At identical settings, runs 25–27 give 89.1989%, 42.9111% and 82.8261% Pr transfer. Their spread alone conflicts with the reported pure error. The Dy fit reproduces to rounding. Verify the original row alignment and laboratory records before using the Pr optimum. This comparison cannot identify the cause of the discrepancy.</aside>
+<details><summary>Inspect all 27 runs and the statistical test</summary>
+<p>At the centre the amplitude is 50%, pulp density 3%, acetic acid 2.5 M and time 75 min. For the four coded predictors subtract these centres and divide by 30, 2, 1.5 and 45 respectively. Use ordinary least squares with an intercept, four main effects, six interactions and four squares. R² = 1 − residual sum of squares / total corrected sum of squares.</p>
+<p>Pure error is the sum of squared deviations from the replicate mean, in squared percentage points. Hold out each of the 24 unique non-centre settings once. The resulting mean absolute errors (MAE) measure prediction in percentage points. Holding out the centre as a group drops matrix rank from 15 to 14, so centre predictions are omitted. No independent validation set was supplied.</p>@@RUNS11@@</details>
+<h3>What the audit covers</h3>
+<p>Review cut-off 30 December 2026. The 36 study records comprise 34 from 2020–2026 and two earlier background papers. Each has a source check and a limitation. The collection is targeted. Some checks use only the abstract or an accessible excerpt. Source checking, numerical reproduction and laboratory replication answer different questions.</p>
+<div class="grid"><article><strong>Heo · U04</strong><p>Fe grade reconstructed from the two streams is 14.634 wt%. The reported calculated grade is 43.53 wt%. Keep the original figures visible.</p><a href="#balance">Inspect the balance</a></article>
+<article><strong>Yu · U05</strong><p>At 0.02 g solid/L even pure metal cannot supply 4.39 g RE/L. The downstream model therefore starts with delivered leachate.</p><a href="#flowsheet">Inspect the boundary</a></article>
+<article><strong>Pawar · R08</strong><p>Boiler electricity appears in kg in the accessible text. That entry is excluded from the electricity subtotal.</p><a href="#lca">Inspect the inventory</a></article></div>
+<p><a href="#evidence">Search the study checks</a> · <a href="https://github.com/arpannath180102-lgtm/MagnetLoop/blob/main/AUDIT.md">Read the audit protocol</a> · <a href="https://github.com/arpannath180102-lgtm/MagnetLoop/tree/main/lab">Inspect data and code</a></p>
+</section>

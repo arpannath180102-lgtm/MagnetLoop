@@ -1,6 +1,5 @@
-MagnetLoop 0.10.0-rc.1 | local run of python reproduce.py
-No remote CI or browser rendering was exercised.
-
+MagnetLoop 0.11.0-rc.1 | local run of python reproduce.py
+Browser rendering and remote CI excluded from this log.
 Passed all 12 held-out outcome perturbation checks and 16 metric rows.
 Checked 252 cases. Largest difference in g/L: 3.3196318827364356e-09
 Passed 90 financial fixtures and 1260 missing-cost checks. Test inputs are arbitrary and used only for arithmetic checks.
@@ -12,6 +11,8 @@ Passed 96 ML display combinations and iron rule checks.
 Economic screen, quote, linkage, validation and reset checks passed.
 Impact cross-check, missing values, overrides, yield, intensity, loss, transfer and reset passed
 162 Pareto rows agree, including dominators. CSV, missing inputs, trade-offs and stress tests passed.
+Guide mass balance, cycle data, evidence search and comparison filters passed.
+36 evidence records, decimal balances, independent physical-unit QR fits and 48 held-out predictions passed.
 0.01 printed GLY:MAL 70 °C, Nd 5.68%, Fe 0.01%
 0.01 adverse none
 0.02 printed PRO:MA 80 °C, Nd 11.41%, Fe 0.02%

@@ -23,11 +23,17 @@ access={
 'S01':'ESI read • Fig. S9 includes flow and volume. No peak areas inferred.',
 'S03':'ESI read • Tables S6 and S7. Temperature and activity entries transcribed.',
 'S02':'ESI read • FTIR and NMR figure captions. Qualitative evidence.'}
+notes11={r['ID']:r for r in csv.DictReader(Path('audit_notes.psv').read_text().splitlines(),delimiter='|')}
+assert set(notes11)=={r['ID'] for r in papers}
+access.update({'R04':'ESI checked, Tables S2–S5 and S7. Selected results in the filter module.', 'R05':'Accessible article table text. No independent raw workbook. Pr refit unresolved.', 'R08':'Main article inventory and impacts. S1 and S2 require further checking.'})
 for p in papers:
+    check11=notes11[p['ID']]
+    p['Level']=check11['level']
+    p['Check']=check11['check']
     i=p['ID']
     p['Access']=access.get(i,'Online record only. No separate supporting dataset verified.')
     d=p['DOI'].split('/')[1].lower()
-    p['Supplement']=f'https://www.rsc.org/suppdata/{d[:2]}/{d[2:4]}/{d}/{d}1.pdf' if i in ('U01','S01','S02','S03') else ''
+    p['Supplement']=f'https://www.rsc.org/suppdata/{d[:2]}/{d[2:4]}/{d}/{d}1.pdf' if i in ('U01','S01','S02','S03','R04') else ''
 save('sources',' '.join(papers[0]),[list(p.values()) for p in papers])
 rows=[]
 for name,nd,fe in [('EG:MA',[16.83,17.89,18.26],[.05,.04,.06]),('EG:CA',[2.67,4.19,8.18],[.91,.83,1.09]),('EG:MAL',[13.79,15.57,17.02],[.15,.11,.12]),('PRO:MA',[9.22,11.41,16.04],[.03,.02,.03]),('GLY:MA',[8.26,8.95,12.93],[.02,.02,.03]),('GLY:MAL',[5.68,8.96,9.30],[.01,.02,.09])]:
@@ -86,6 +92,7 @@ U06|Fig. 11b|Approximate Pr extraction|75|%|Real nitrate liquor, 10 min
 U06|Fig. 11b|Approximate Fe extraction|3|%|Real nitrate liquor, 10 min
 U07|Fig. 6 discussion|Nd dissolution|95.5|%|Model oxides in aqueous acetic acid
 U07|Fig. 6 discussion|Reported separation factor|4223|ratio|Model oxides
+U08|Section 3.6|Reported overall Nd recovery|85.27|%|Enrichment inventory unresolved
 U08|Table 6|Nd₂O₃ fraction|92.58|wt%|Calcined product
 U08|Conclusion|Extraction|99.35|%|After enrichment
 U08|Conclusion|Reverse extraction|98.32|%|After extraction

@@ -20,3 +20,7 @@ For a new series record the feed assay, solid treatment, solvent identity and ra
 For each row form a vector of negative Nd transfer, Fe transfer and any selected quantities to minimise. Remove rows outside the inclusive limits. A competitor dominates when all its vector entries are less than or equal to the current entries and at least one is smaller. Unknown active objectives pause ranking. Among nondominated rows the highlighted choice gives priority to high Nd and then low Fe. For the illustrative limits, lab/pareto_audit.csv holds six evaluations per setting.
 
 For phase closure use 100 × (aqueous exit concentration + organic to aqueous ratio × organic exit concentration) / aqueous inlet concentration, assuming unloaded organic and fixed phase volumes. For the full model assumptions, including the effect of the oxide conversion basis, see [Methods](lab/METHODS.md).
+
+## Added evidence
+
+R01–R08 are documented in the [audit](AUDIT.md) and [register](lab/sources.csv). R08 incorporates the previously separate Pawar case. R01 uses an abstract, R04 uses supplementary tables and R05 uses accessible table text. The calculations share these transcriptions. Source documents remain with their publishers.
