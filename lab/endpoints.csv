@@ -1,0 +1,30 @@
+﻿source,locator,metric,value,unit,scope
+U02,Conclusion,Nd maximum leaching,97,%,Neodymium-ferrite designation
+U03,Abstract,Nd leaching,95.5,%,"80 °C, 6 h, 1:20"
+U03,Abstract,Pr leaching,92,%,Conclusion conflicts
+U03,Abstract,Fe leaching,1.1,%,Same abstract conditions
+U03,Fig. 4 discussion,Nd leaching at 4 h,91.8,%,Time series
+U03,Fig. 4 discussion,Nd leaching at 6 h,95.4,%,Time series
+U04,Fig. 10 text,Nd leaching,96.5,%,"Digestion alone, EG–MA"
+U04,Fig. 10 text,Fe leaching,1.69,%,"Digestion alone, EG–MA"
+U04,Fig. 14 text,Cycle 3 Nd leaching,82,%,Standard oxalate
+U04,Fig. 14 text,Cycle 2 Nd leaching,52.8,%,1.5 times stoichiometric oxalate
+U06,Fig. 11b,Approximate Nd extraction,80,%,"Real nitrate liquor, 10 min"
+U06,Fig. 11b,Approximate Dy extraction,94,%,"Real nitrate liquor, 10 min"
+U06,Fig. 11b,Approximate Pr extraction,75,%,"Real nitrate liquor, 10 min"
+U06,Fig. 11b,Approximate Fe extraction,3,%,"Real nitrate liquor, 10 min"
+U07,Fig. 6 discussion,Nd dissolution,95.5,%,Model oxides in aqueous acetic acid
+U07,Fig. 6 discussion,Reported separation factor,4223,ratio,Model oxides
+U08,Table 6,Nd₂O₃ fraction,92.58,wt%,Calcined product
+U08,Conclusion,Extraction,99.35,%,After enrichment
+U08,Conclusion,Reverse extraction,98.32,%,After extraction
+U09,pp. 4–7,Nd extraction,99.6,%,Selected system
+U09,pp. 4–7,Nd stripping,77.2,%,Selected system
+U10,pp. 6–7,Nd overall recovery,83.1,%,Magnet route
+U10,pp. 6–7,Nd purity,99.56,%,ICP basis
+W13,Abstract,Nd leaching,97.81,%,Oxalate process
+W13,Abstract,Fe leaching,99.23,%,Oxalate process
+S01,ESI Fig. S9,Load,10,mL,0.1 mL/min
+S01,ESI Fig. S9,Elution II,10,mL,0.5 mL/min
+S01,ESI Fig. S9,Elution III,20,mL,0.5 mL/min
+S01,ESI Fig. S9,Elution IV,30,mL,0.5 mL/min

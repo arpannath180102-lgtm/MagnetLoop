@@ -1,0 +1,25 @@
+<section id="binary"><div class="label">06 / NON-IDEAL PHASE EQUILIBRIUM</div>
+<h2>How far does the ideal model miss?</h2>
+<p>For a 1:1 TOPO–thymol mixture, the ideal liquidus is 315.65 K. Schaeffer et al. measured 279.62 K. At 25 °C the difference changes which side of the melting boundary the mixture occupies. This same component pair appears in U06 for rare-earth extraction from nitrate liquor.</p>
+<div class="grid">
+<label>Binary mixture<select id="pair"><option>TOPO + thymol</option><option>TOPO + capric acid</option><option>Hydrocinnamic acid + capric acid</option></select></label>
+<label>Model comparison<select id="choice"><option>Lowest held-out RMSE</option><option>Ideal</option><option>Symmetric Margules</option><option>Asymmetric Redlich–Kister</option></select></label>
+<label>Temperature (°C)<input type="number" value="25" step="any" min="-50" max="70" id="ambient"></label></div>
+<label id="fractionLabel" for="frac">Mole fraction of component 2</label><input id="frac" type="range" min="0" max="1" step=".01" value=".50">
+<div id="cards" class="grid"></div><p id="interpret" aria-live="polite"></p>
+<div id="binPlot" class="scroll"></div>
+<small>Black dots show Table S6 measurements. The green line shows the selected model. The orange dashed line shows the ideal reference and overlaps green when ideal is selected. The horizontal line marks the requested temperature. The red ring marks the chosen composition on the model.</small>
+<h3>Can the model predict a withheld composition?</h3>
+<p>Each test removes one mixture, fits the remaining temperatures and predicts the omitted point without its solid-phase label. The table compares root mean square errors in kelvin. Pure components set the endpoints and are excluded from the scores.</p>
+<div id="scores"></div><p id="takeaway"></p>
+<details open><summary>Composition-by-composition check</summary><div id="checks"></div>
+<small>Δ = withheld prediction minus observation. DSC denotes differential scanning calorimetry. MP denotes the melting point device. The reported temperature uncertainties are 0.1 K and 1.2 K respectively. Fits weight each composition equally to compare prediction errors in kelvin.</small></details>
+<p><button id="predCsv">Export model comparison</button></p>
+<h3>Estimated branch crossing and experimental checks</h3><div id="event"></div>
+<aside><b>What this means for NdFeB recycling.</b> U06 used the 1:1 TOPO–thymol formulation. In S03 Table 2, its water content changed from 2.33 mol% after preparation to 15.1 mol% after contact with water and 13.8 mol% after contact with 1 M HCl. The binary model cannot predict a loaded nitrate system. Measure water and phase stability after contact with the actual liquor before using this estimate to select a temperature.</aside>
+<details><summary>Equations, model selection and source data</summary>
+<p>Let x denote the mole fraction of the second component. The dimensionless excess Gibbs energy is x(1 − x)[a + b(1 − 2x)]. Differentiation gives ln γ₁ = x²[a + b(3 − 4x)] and ln γ₂ = (1 − x)²[a + b(1 − 4x)]. The symmetric form fixes b at zero. The ideal reference fixes both coefficients at zero.</p>
+<p>For each solid i, Tᵢ = [1/Tₘ,ᵢ − (R/ΔHᵢ) ln(xᵢγᵢ)]⁻¹. The higher temperature defines the liquidus. The model assumes pure, immiscible solids, negligible heat capacity corrections and temperature-independent dimensionless coefficients within each fitted system. No additional solid compounds or liquid phase splitting are modelled. The branch crossing is calculated by bisection.</p>
+<p>Parameters minimise squared liquidus temperature error with four initial guesses. We restrict a to [−25, 1] and b to [−6, 6]. All full fits and deletion fits pass a 999-point curvature check for positive mixing free energy curvature. This numerical check cannot establish real phase stability. Model selection uses the same cross-validation scores shown here. These are internal comparisons, without external validation.</p>
+<p id="props"></p>
+<p><a href="https://doi.org/10.1039/D0GC00793E">Schaeffer et al. (2020)</a>, Tables 1 and 2, <a href="https://www.rsc.org/suppdata/d0/gc/d0gc00793e/d0gc00793e1.pdf">supporting Tables S6–S7</a>, and <a href="https://doi.org/10.1016/j.molliq.2024.124697">U06, Babu et al. (2024)</a>. We use the S6 pure hydrocinnamic acid endpoint of 321.16 K. Main Table 1 gives 321.75 K. Both values are documented so this discrepancy is visible. The fit uses temperatures, never the rounded activity coefficients.</p></details></section>

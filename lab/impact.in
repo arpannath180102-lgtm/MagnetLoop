@@ -1,0 +1,27 @@
+<section id="lca"><div class="label">02 / CLIMATE AND RESOURCE SCREEN</div>
+<h2>How much CO₂ could the oxalate release?</h2>
+<p>Follow 1 m³ of delivered nitric acid leachate through extraction, precipitation and calcination. Results use 1 kg of mixed RE₂O₃ equivalent as the reference unit. The opening case assumes complete conversion of the loaded Nd, Pr and Dy.</p>
+<div class="grid">
+<label>Post-loading yield (%)<input type="number" id="y8" step="any"></label>
+<label>HDES density (kg/m³)<select id="rho8"><option>850</option><option>846</option></select></label>
+<label>Measured process CO₂ (kg/m³)<input type="number" id="direct8" step="any" placeholder="Use oxidation scenario"></label></div>
+<button id="sync8">Copy current economics inputs</button> <button id="reset8">Reset climate inputs</button>
+<p><small>Copy takes a snapshot of yield, density, solvent loss, fresh oxalate and electricity. Other fields stay unchanged. Review any measured CO₂ after changing yield.</small></p>
+<p class="error" role="alert" id="err8"></p>
+<div id="top8"><div class="grid" id="cards8"></div><div id="grid8"></div>
+<small>Parity means electricity emits as much CO₂ as the process carbon above. Both grids use average generation CO₂ only, without transmission losses or upstream emissions. The grid table is independent of the life-cycle factors below.</small></div>
+<details><summary>Carbon balance and sources</summary>
+<p><a href="https://doi.org/10.1016/j.hydromet.2023.106209">Yu et al., Table 4 and Fig. 9</a> report loaded metal concentrations and calcination at 800 °C for 3 h. At organic/aqueous = 2, the three metals total 4.358 kg per m³. Assume proportional losses before precipitation, trivalent oxides and complete oxidation of product-bound carbon.</p>
+<p>RE₂(C₂O₄)₃ + 1.5 O₂ → RE₂O₃ + 6 CO₂. Multiply kmol of recovered metal atoms by 3 and by <a href="https://webbook.nist.gov/cgi/cbook.cgi?ID=C124389">44.0095 kg/kmol</a>. Actual CO and CO₂ partitioning requires gas measurements. The override replaces this estimate and must exclude fuel emissions already counted under heat. Excess unreacted oxalate is outside the equation.</p>
+<p><a href="https://cea.nic.in/api/cdm-report-version/view-pdf/en/78">CEA v21, Table S</a> gives 0.710 t CO₂/MWh. <a href="https://www.epa.gov/system/files/documents/2025-06/summary_tables_rev2.pdf">EPA eGRID 2023, Table 1</a> gives 767.2 lb CO₂/MWh. Multiply the latter by 0.45359237 and divide by 1000.</p></details>
+<h3>Build the inventory</h3>
+<p>Enter net amounts per m³ of feed and compatible 100-year climate factors in kg CO₂e per listed unit. Blank means unknown. Use zero only for a confirmed zero. HDES replacement equals 2 m³ × density × fractional loss. Include electric furnace demand in electricity once.</p>
+<div class="scroll"><table><thead><tr><th>Flow</th><th>Amount or loss per pass</th><th>Climate factor</th></tr></thead><tbody>@@FORM8@@</tbody></table></div>
+<aside id="result8" aria-live="polite"></aside><div id="rows8"></div><button id="download8">Export scenario CSV</button>
+<p><small>Use upstream supply factors for purchases, delivered heat including combustion and treatment-only factors for waste. Count direct CO₂ at 1 kg CO₂e/kg assuming fossil carbon. This partial inventory excludes magnet pretreatment, leaching, infrastructure, subsequent refining and avoided-product credits. No toxicity or water scarcity score is inferred.</small></p>
+<h3>What changed when a published pilot model recovered solvents?</h3>
+<p><a href="https://doi.org/10.1016/j.cej.2026.179105">Pawar et al. (2026), Tables 3 and 6</a> modelled a Swedish sulfate process. Its 100 kg batch uses 73.01 kg fresh and 641.28 kg recycled ethanol solution. The pilot scenarios differ by 88.2% in modelled warming impact.</p>
+<div id="compare8"></div>
+<p>Five electricity entries sum to 83.822 kWh per batch. Table 3 gives boiler electricity as 649.77 kg in the accessible text. That unit needs verification, so the subtotal excludes the boiler. The authors’ published impact scores remain unchanged.</p>
+<aside>These results are per kg of hydrated rare-earth sulfate from powdered magnets. The DES calculation begins with leachate and ends with oxide. A fair comparison requires the same starting material, product specification, recovery basis and energy system. The sulfate study excludes preprocessing and pilot wastewater treatment. Its reuse benefit cannot be assigned to HDES.</aside>
+</section>

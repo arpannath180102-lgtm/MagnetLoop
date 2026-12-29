@@ -1,0 +1,13 @@
+﻿source,location,solvent,feed,Nd_pct,Fe_pct
+W05,Fig. 1 text,CC:LAC 1:2,Nd2O3,64,
+W05,Fig. 2 text,CC:LAC 1:2,metallic Fe,,94
+W05,Fig. 2 text,CC:LAC 1:2,Fe2O3,,3.6
+W05,Fig. 1 text,GUC:LAC 1:2,Nd2O3,100,
+W05,Fig. 2 text,GUC:LAC 1:2,metallic Fe,,99
+W05,Fig. 2 text,GUC:LAC 1:2,Fe2O3,,6.8
+W05,Fig. 1 text,EG:MA 4:1,Nd2O3,100,
+W05,Fig. 2 text,EG:MA 4:1,metallic Fe,,100
+W05,Fig. 2 text,EG:MA 4:1,Fe2O3,,0.5
+W05,Figs. 3–4 discussion,GUC:LAC 1:2,untreated magnet,83,85
+W05,Figs. 3–4 discussion,GUC:LAC 1:2,roasted magnet,27,4.7
+W05,Figs. 3–4 discussion,GUC:LAC 1:2,7:3 Fe2O3/Nd2O3,100,6.2

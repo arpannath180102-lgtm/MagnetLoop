@@ -1,0 +1,29 @@
+﻿system,x2,observed_K,solid_index,method,gamma_published,gamma_rebuilt
+TOPO + thymol,0.1,323.92,1,MP,0.98,0.97672
+TOPO + thymol,0.2,321.98,1,MP,0.97,0.96505
+TOPO + thymol,0.3,313.77,1,DSC,0.62,0.62555
+TOPO + thymol,0.4,303.33,1,DSC,0.34,0.33945
+TOPO + thymol,0.5,279.62,1,DSC,0.06,0.05791
+TOPO + thymol,0.6,264.87,1,DSC,0.02,0.01804
+TOPO + thymol,0.7,260,2,DSC,0.24,0.23989
+TOPO + thymol,0.8,276.24,2,DSC,0.36,0.35818
+TOPO + thymol,0.9,312.55,2,DSC,0.86,0.8602
+TOPO + capric acid,0.1,324.65,1,MP,1.03,1.0252
+TOPO + capric acid,0.2,322.9,1,MP,1.03,1.02652
+TOPO + capric acid,0.3,313.78,1,DSC,0.62,0.62599
+TOPO + capric acid,0.4,304.34,1,DSC,0.37,0.36638
+TOPO + capric acid,0.5,284.08,1,DSC,0.09,0.08569
+TOPO + capric acid,0.6,261.78,1,DSC,0.01,0.01322
+TOPO + capric acid,0.7,280.02,2,DSC,0.55,0.54781
+TOPO + capric acid,0.8,289.48,2,DSC,0.7,0.70514
+TOPO + capric acid,0.9,298.25,2,DSC,0.88,0.87707
+Hydrocinnamic acid + capric acid,0.1,318.55,1,MP,1.06,1.05691
+Hydrocinnamic acid + capric acid,0.2,309.54,1,DSC,1,0.99401
+Hydrocinnamic acid + capric acid,0.3,301.38,1,DSC,0.97,0.957
+Hydrocinnamic acid + capric acid,0.4,295.78,1,DSC,1.01,0.98712
+Hydrocinnamic acid + capric acid,0.45,291.47,1,DSC,1,0.97633
+Hydrocinnamic acid + capric acid,0.5,288.65,1,DSC,1.03,1.00566
+Hydrocinnamic acid + capric acid,0.6,288.09,2,DSC,0.89,0.88976
+Hydrocinnamic acid + capric acid,0.7,293.17,2,DSC,0.93,0.93052
+Hydrocinnamic acid + capric acid,0.8,296.38,2,DSC,0.92,0.92002
+Hydrocinnamic acid + capric acid,0.9,300.44,2,DSC,0.95,0.95091

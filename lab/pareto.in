@@ -1,0 +1,23 @@
+<section id="opt"><div class="label">01 / MULTI-OBJECTIVE OPTIMISATION</div>
+<h2>Find the trade-offs within one experiment</h2>
+<p>Maximise Nd leached and minimise Fe dissolved. Both are percentages of each element originally present. Fe rejection is 100 minus Fe dissolved. Leaching alone does not establish final product recovery.</p>
+<div class="grid">
+<label>Published series<select id="series9"><option>Yang · solvent and temperature</option><option>Yang · roasting temperature</option><option>Yang · roasting time</option><option>Heo · leach solvent</option></select></label>
+<label>Maximum Fe dissolved (%)<input id="cap9" type="number" step="any"></label>
+<label>Minimum Nd leached (%)<input id="min9" type="number" step="any"></label>
+<label>Decision basis<select id="risk9"><option>Printed values</option><option>Adverse rounding</option><option>Rounding + Heo discrepancy</option></select></label>
+<label>Operating setting<select id="temp9"><option>Report only</option><option>Also minimise °C or hours</option></select></label>
+<label>Additional objectives<select id="extras9"><option>Published data only</option><option>Minimise fresh DES</option><option>Minimise cost</option><option>Minimise climate impact</option><option>Minimise all three</option></select></label></div>
+<p id="source9"></p>
+<details id="optional9"><summary>Enter matched process data per kg of Nd leached</summary>
+<p>Enter the selected objectives for every feasible row. Use the same boundary, currency year, allocation and climate method throughout. Blanks stay unknown. The downstream oxide examples below use another feed and cannot supply these values.</p>
+@@FORM9@@</details>
+<p><button id="reset9">Reset limits and objectives</button> <button id="download9">Export decision table</button></p>
+<div id="stats9" class="grid"></div><aside id="finding9" aria-live="polite"></aside>
+<div id="plot9" class="scroll"></div><div id="table9"></div>
+<details><summary>How to read the frontier and uncertainty checks</summary>
+<p>A feasible condition dominates another if it performs at least as well on every active objective and strictly better on one or more. Ties remain. The highlighted choice maximises screened Nd, then minimises Fe, then uses source order among frontier points. No weighted score is assumed. Lower temperatures and shorter times are operating preferences, without an assumed conversion to energy.</p>
+<p>Adverse rounding subtracts half a final displayed digit from Nd and adds half a digit to Fe. The Heo envelope also takes the worse rounded endpoint of the Fig. 13 discussion (97.3%, 0.84%) and Table 7 (97.23%, 1.12%) for EG:MA. These deterministic tests do not quantify experimental variability. The envelope only changes the fourth series. User inputs stay fixed.</p>
+<p>Initial Fe limits of 0.03%, 0.03%, 0.01% and 1% illustrate decisions. They are adjustable and have no regulatory meaning. Each series retains its own process entries until reload. Changing series resets the limits. Export before leaving.</p>
+<p><a href="https://doi.org/10.1016/j.seppur.2023.125137">Yang et al. · Tables 5, 2 and 3</a> · <a href="https://doi.org/10.1016/j.hydromet.2024.106284">Heo et al. · Fig. 13 and Table 7</a></p></details>
+</section>

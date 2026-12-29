@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this software version and the original publications for any data used."
+type: software
+license: MIT
+title: "MagnetLoop: decision tools for rare-earth recovery with deep eutectic solvents"
+version: "0.10.0-rc.1"
+authors:
+  - family-names: Nath
+    given-names: Arpan
+keywords:
+  - deep eutectic solvents
+  - rare earth elements
+  - chemical engineering
+  - NdFeB recycling
+  - multi-objective optimisation

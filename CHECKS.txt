@@ -1,0 +1,35 @@
+MagnetLoop 0.10.0-rc.1 | local run of python reproduce.py
+No remote CI or browser rendering was exercised.
+
+Passed all 12 held-out outcome perturbation checks and 16 metric rows.
+Checked 252 cases. Largest difference in g/L: 3.3196318827364356e-09
+Passed 90 financial fixtures and 1260 missing-cost checks. Test inputs are arbitrary and used only for arithmetic checks.
+Passed all 808 threshold checks and simulated interface checks.
+Both kinetic series and all 12 phase settings passed.
+All 84 Python/JS predictions and 72 display cases agree with checks.
+Passed 96 ML display combinations and iron rule checks.
+{ valid6: 232, rejected6: 20 }
+Economic screen, quote, linkage, validation and reset checks passed.
+Impact cross-check, missing values, overrides, yield, intensity, loss, transfer and reset passed
+162 Pareto rows agree, including dominators. CSV, missing inputs, trade-offs and stress tests passed.
+0.01 printed GLY:MAL 70 °C, Nd 5.68%, Fe 0.01%
+0.01 adverse none
+0.02 printed PRO:MA 80 °C, Nd 11.41%, Fe 0.02%
+0.02 adverse GLY:MAL 70 °C, Nd 5.675%, Fe 0.015%
+0.03 printed PRO:MA 90 °C, Nd 16.04%, Fe 0.03%
+0.03 adverse PRO:MA 80 °C, Nd 11.405%, Fe 0.025%
+0.035 printed PRO:MA 90 °C, Nd 16.04%, Fe 0.03%
+0.035 adverse PRO:MA 90 °C, Nd 16.035%, Fe 0.035%
+0.04 printed EG:MA 80 °C, Nd 17.89%, Fe 0.04%
+0.04 adverse PRO:MA 90 °C, Nd 16.035%, Fe 0.035%
+0.06 printed EG:MA 90 °C, Nd 18.26%, Fe 0.06%
+0.06 adverse EG:MA 80 °C, Nd 17.885%, Fe 0.045%
+The two printed Nd values differ by 4.63 percentage points.
+Nd 18.8607 wt% calculated, residual 0.0007 pp, solution share 97.22916 %
+Fe 14.633955 wt% calculated, residual -28.896045 pp, solution share 0.00789 %
+Fe 100.0000% closure
+Nd 100.0409% closure
+Dy 100.0000% closure
+Pr 100.1305% closure
+Co 100.0000% closure
+Notebook calculations, internal navigation, figures and evidence identifiers passed.

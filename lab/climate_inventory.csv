@@ -1,0 +1,34 @@
+source,locator,quantity,value,unit,basis,status
+10.1016/j.hydromet.2023.106209,Table 4 and Fig 9,Nd,2.422,kg loaded,1 m3 delivered leachate at complete conversion,derived
+10.1016/j.hydromet.2023.106209,Table 4 and Fig 9,Dy,1.18,kg loaded,1 m3 delivered leachate at complete conversion,derived
+10.1016/j.hydromet.2023.106209,Table 4 and Fig 9,Pr,0.756,kg loaded,1 m3 delivered leachate at complete conversion,derived
+10.1016/j.hydromet.2023.106209,Table 4 and Fig 9,Mixed oxide equivalent,5.063987395221267,kg,1 m3 delivered leachate at complete conversion,derived
+10.1016/j.hydromet.2023.106209,Table 4 and Fig 9,Oxalate carbon as CO2,3.8840117844853244,kg CO2,1 m3 delivered leachate at complete conversion,complete oxidation scenario
+https://webbook.nist.gov/cgi/cbook.cgi?ID=C124389,NIST,CO2 molar mass,44.0095,kg/kmol,CO2,reference
+10.1016/j.hydromet.2023.106209,Table 4 and Fig 9,Carbon intensity,0.7669868586463208,kg CO2/kg oxide equivalent,1 m3 delivered leachate at complete conversion,complete oxidation scenario
+https://cea.nic.in/api/cdm-report-version/view-pdf/en/78,Table S,India FY24-25,0.71,kg CO2/kWh,grid generation,converted
+https://cea.nic.in/api/cdm-report-version/view-pdf/en/78,Table S,India FY24-25 electricity parity,1.0802631811920012,kWh/kg oxide equivalent,equal CO2 from electricity and oxalate,scenario with Yu Table 4
+https://www.epa.gov/system/files/documents/2025-06/summary_tables_rev2.pdf,Table 1,US 2023,0.34799606626400004,kg CO2/kWh,grid generation,converted
+https://www.epa.gov/system/files/documents/2025-06/summary_tables_rev2.pdf,Table 1,US 2023 electricity parity,2.204010139771126,kWh/kg oxide equivalent,equal CO2 from electricity and oxalate,scenario with Yu Table 4
+10.1016/j.hydromet.2023.106209,data gap,Electricity,,kWh,1 m3 delivered leachate at complete conversion,unknown net input or treatment
+10.1016/j.hydromet.2023.106209,data gap,Non-electric heat,,MJ,1 m3 delivered leachate at complete conversion,unknown net input or treatment
+10.1016/j.hydromet.2023.106209,data gap,HDES replacement,,kg,1 m3 delivered leachate at complete conversion,unknown net input or treatment
+10.1016/j.hydromet.2023.106209,data gap,Fresh sodium oxalate,,kg,1 m3 delivered leachate at complete conversion,unknown net input or treatment
+10.1016/j.hydromet.2023.106209,data gap,Fresh water,,L,1 m3 delivered leachate at complete conversion,unknown net input or treatment
+10.1016/j.hydromet.2023.106209,data gap,Wastewater treated,,L,1 m3 delivered leachate at complete conversion,unknown net input or treatment
+10.1016/j.hydromet.2023.106209,data gap,Solid residue treated,,kg,1 m3 delivered leachate at complete conversion,unknown net input or treatment
+10.1016/j.cej.2026.179105,Table 3,Leach electricity,13.42,kWh,100 kg hydrated sulfate,published model
+10.1016/j.cej.2026.179105,Table 3,First filtration electricity,8.6,kWh,100 kg hydrated sulfate,published model
+10.1016/j.cej.2026.179105,Table 3,Precipitation electricity,22.37,kWh,100 kg hydrated sulfate,published model
+10.1016/j.cej.2026.179105,Table 3,Second filtration electricity,39.04,kWh,100 kg hydrated sulfate,published model
+10.1016/j.cej.2026.179105,Table 3,Drying electricity,0.392,kWh,100 kg hydrated sulfate,published model
+10.1016/j.cej.2026.179105,Table 3,Boiler electricity,649.77,kg,100 kg hydrated sulfate,unit unresolved - excluded
+10.1016/j.cej.2026.179105,Table 3,Nonboiler electricity,83.822,kWh,100 kg hydrated sulfate,derived subtotal
+10.1016/j.cej.2026.179105,Table 3,Fresh ethanol solution,73.01,kg,100 kg hydrated sulfate,published model
+10.1016/j.cej.2026.179105,Table 3,Recycled ethanol solution,641.28,kg,100 kg hydrated sulfate,published model
+10.1016/j.cej.2026.179105,Table 3,Fresh 2M sulfuric acid,268.54,kg,100 kg hydrated sulfate,published model
+10.1016/j.cej.2026.179105,Table 3,Recycled 2M sulfuric acid,2358.72,kg,100 kg hydrated sulfate,published model
+10.1016/j.cej.2026.179105,Table 6,Lab 24h,128.0704,kg CO2e,1 kg hydrated sulfate,published model
+10.1016/j.cej.2026.179105,Table 6,Lab 6h,40.08283,kg CO2e,1 kg hydrated sulfate,published model
+10.1016/j.cej.2026.179105,Table 6,Pilot without recovery,8.190486,kg CO2e,1 kg hydrated sulfate,published model
+10.1016/j.cej.2026.179105,Table 6,Pilot with recovery,0.963661,kg CO2e,1 kg hydrated sulfate,published model

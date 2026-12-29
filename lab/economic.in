@@ -1,0 +1,33 @@
+<section id="tea"><div class="label">03 / TECHNO-ECONOMIC SCREEN</div>
+<h2>How much can processing cost?</h2>
+<p>Start with one cubic metre of Yu et al.’s nitric acid leachate. The published loaded-solvent assays give 4.358 kg of Nd, Pr and Dy, equivalent to 5.064 kg of oxides if all three metals form RE₂O₃. The screen covers delivered leachate through mixed oxide. It cannot establish a cost per tonne of spent magnets.</p>
+<aside><b>Read the opening case as a benchmark.</b> It assumes complete downstream conversion and full credit at individual oxide prices. No buyer has offered those terms here. The paper produces a mixed oxide. Its grade, the cost of further separation and the buyer’s treatment of Dy could materially change the price.</aside>
+<div class="grid">
+<label>Price year · nominal USD<select id="year7"><option>2025 · USGS estimate</option><option>2024</option><option>2023</option><option>2022</option><option>2021</option></select></label>
+<label>Dy in the basket<select id="dy7"><option>Include dysprosium credit</option><option>No dysprosium credit</option></select></label>
+<label>Reference feed (m³/h)<input type="number" min=".001" max="1000" step="any" id="q7" value="1"></label>
+@@SALES7@@</div>
+<small>Feed flow is shared with the circuit below. The economic balance fixes the Table 4 assay, O/A = 2 and three extraction contacts. Simulation settings such as stage count do not change the reported metal split. A buyer quote overrides the benchmark, Dy switch and realisation percentage for sales.</small>
+<p id="error7" class="error" role="alert"></p><div id="live7">
+<div class="grid" id="cards7"></div><p id="basis7"></p>
+<div class="scroll" id="bar7"></div><div id="parts7"></div>
+<p id="swing7"></p>
+<details open><summary>How much could we spend on one input?</summary><div id="limits7"></div>
+<p>Each threshold gives one input the <b>entire</b> sales budget, leaving nothing for other costs. The loss fractions are sensitivity settings. They are not reported solvent losses. The RE-only oxalate case assumes quantitative precipitation of the loaded REEs. The gross case replaces the entire strip solution on each pass. Neither is a measured net purchase.</p></details>
+<details><summary>Historical benchmark and electricity prices</summary>
+<div id="history7"></div><p>USGS prices are for individual oxides at specified grades. This analysis uses the same RE₂O₃ equivalent convention as the preceding mass balance, including a simplified Pr₂O₃ equivalent. Confirm the commercial Pr assay basis before valuation. EIA supplies US industrial averages. Neither series is a local quote. Year changes do not escalate user-entered costs.</p></details>
+</div>
+<h3>Operating and capital costs</h3>
+<p>Enter site estimates in a common dollar year. Blank means unknown. Enter zero only for a deliberately excluded or demonstrably zero cost. The calculator withholds unit cost and net present value until all required costs are supplied.</p>
+<details open><summary>Cost inputs and service life</summary>
+<label>HDES density basis from Yu Table 2<select id="rho7"><option>5:5:4 · 850 kg/m³</option><option>1:1:1 · 846 kg/m³</option></select></label>
+<div class="grid">@@COST7@@</div>
+<small>Table 4 and the conclusion name different formulations. Density changes the make-up conversion only. Neither option predicts a different extraction yield. Count initial solvent fill in installed investment if appropriate. Include electricity for electric heating only once.</small>
+</details>
+<p><button id="reset7">Reset economics</button> <button id="download7">Export economic case</button></p>
+<div id="costs7"></div><div id="decision7" aria-live="polite"></div>
+<details><summary>Calculation basis and source audit</summary>
+<p>The mass rate per cubic metre equals organic loading in g/L × 2 m³ organic per m³ aqueous. Equivalent oxide mass equals metal mass × (1 + 23.9985 / atomic mass). We apply one common downstream yield. Payability is a commercial discount applied after conversion. Giving Dy zero credit does not remove its mass from the mixed product.</p>
+<p>Solvent make-up = 2 × density × fractional loss. Net oxalate purchase is a separate input. At 0.2 kmol/m³ strip liquor and a 1:1 strip phase ratio, gross charge is 53.5994 kg/m³ feed. If the purchase is below the RE-only requirement for the selected yield, document regeneration or another oxalate supply. Excess purchases may include purge or other losses. No plant recovery rate is assumed.</p>
+<p>Annual volume = hours × flow. Capital recovery factor = i / [1 − (1 + i)⁻ⁿ], or 1/n at zero discount. Annual cost includes fixed operating costs and investment × capital recovery factor. Levelised cost divides annual cost by annual oxide-equivalent output. Pre-tax NPV discounts constant end-of-year operating cash flow and subtracts investment once. The maximum supportable investment is the present value of that operating cash flow. No escalation, ramp-up, taxes, financing structure, working-capital recovery or residual value is modelled.</p>
+<p><a href="https://doi.org/10.1016/j.hydromet.2023.106209">Yu et al., Tables 2 and 4</a> · <a href="https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-rare-earths.pdf">USGS 2026, Rare Earths</a> (Nd oxide ≥99.5%, Pr oxide ≥99.99%) · <a href="https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf#page=158">USGS 2026, Heavy Rare Earths</a> (Dy oxide ≥99.5%) · <a href="https://www.eia.gov/electricity/Annual/table.php?t=epa_02_07.html">EIA 2025 annual electricity prices</a>. Historical benchmark for research use. Obtain actual offtake and supplier terms before using this screen for investment decisions.</p></details></section>

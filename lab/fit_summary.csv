@@ -1,0 +1,5 @@
+﻿study,model,k_per_h,amplitude_pp_or_slope_pp_per_h,RMSE_pp,heldout_prediction_pct,heldout_absolute_error_pp
+U03,linear,,1.75,2.903,102.114,6.214
+U03,plateau,0.512,11.4693,0.369,96.31,0.41
+U08,linear,,1.5308,0.617,33.329,1.629
+U08,plateau,0.164,13.4532,0.249,32.389,0.689

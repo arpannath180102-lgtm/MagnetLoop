@@ -1,0 +1,14 @@
+﻿quantity,value,units,basis
+Aqueous feed,1,m3/h,chosen normalisation
+Organic flow,2,m3/h,O/A 2
+REE feed,4.390000000000001,kg/h,Table 4
+REE raffinate,0.034,kg/h,Table 4
+REE loaded solvent,4.3580000000000005,kg/h,Table 4
+REE raffinate simulated,0.005593815801345882,kg/h,Fig. 8b ideal stages
+Total mixer working volume,2.25,m3,3 contacts 15 min each
+Per mixer,0.75,m3,1 train
+Total settler active area,2.25,m2,assumed flux 4 m3/m2/h
+Strip contact volume,2,m3,30 min at O/A 1
+Sodium oxalate passing through,53.5994,kg/h,gross 0.2 M solution
+REE oxalate reagent minimum,5.912947807897804,kg/h Na2C2O4,Table 4 ideal REE stoichiometry only
+Sesquioxide equivalent,5.063987395221268,kg/h,quantitative conversion assumed

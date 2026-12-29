@@ -1,0 +1,38 @@
+<section id="flowsheet"><div class="label">04 / EXTRACTION AND EQUIPMENT</div>
+<h2>Size a countercurrent extraction circuit</h2>
+<p>Use a measured nitric acid leachate from spent NdFeB magnets to estimate solvent circulation, active mixing volume, settling area and oxalate demand. Change the number of stages to examine the trade-off between separation and equipment size.</p>
+<aside><b>Design basis.</b> U05 Table 4 supplies the concentrations, phase ratios and contact times. The default 1 m³/h is a unit-flow calculation, not published plant throughput. The simulation treats Nd, Pr and Dy as a combined solute. It does not predict iron contamination or product purity.</aside>
+<div class="grid">
+<label>Aqueous feed (0.001–1,000 m³/h)<input id="pq" type="number" step="any" value="1"></label>
+<label>Combined REEs (0.1–4.39 g/L)<input id="pf" type="number" step="any" value="4.39"></label>
+<label>Organic / aqueous (0.5–4)<input id="pratio" type="number" step="any" value="2"></label>
+<label>Ideal extraction stages (1–6)<input id="pn" type="number" value="3"></label>
+<label>Equal parallel trains (1–50)<input id="ptr" type="number" value="1"></label>
+<label>Settler flux (0.01–100 m³/m²/h)<input type="number" id="pflux" value="4" step="any"></label>
+</div>
+<p><button id="preset6">Reset to reference</button> <button id="csv6">Export calculation</button></p>
+<div id="perror" role="alert"></div>
+<div id="pout">
+<div class="grid" id="pcards"></div>
+<h3>Stage flows · all trains combined</h3><p>Feed enters stage 1. Metal-free solvent enters at the opposite end. Each box represents an ideal mixed contact followed by phase separation.</p>
+<div class="scroll" id="diagram6"></div>
+<div id="pstage"></div><p id="pcheck"></p>
+<h3>How much does another stage add?</h3><div id="pcount"></div>
+<p id="palert"></p>
+<h3>Preliminary hydraulic sizing</h3><div id="psize"></div>
+<p id="pfluxnote"></p>
+<small>U05 reports 15 min extraction contact and 30 min strip contact at 25 °C. Here each ideal stage is assigned one mixer and one settler. The strip contact uses equal organic and aqueous volumes. Working volume is combined flow × contact time. Settler area is combined flow ÷ flux. Parallel trains split the total flow equally. No allowance is made for dispersion recycle, freeboard, downtime, solids accumulation, backmixing or incomplete stage efficiency.</small>
+<aside><b>Settler area is the least certain size.</b> The default flux of 4 m³/m²/h is the midpoint of a published 3–5 range for conventional copper extraction. It is only a sensitivity case for this solvent. Measure disengagement, entrainment and dispersion depth with actual loaded solvent and liquor. The strip forms solids and will need separate slurry separation tests.</aside>
+<h3>Published stream check · fixed chemistry</h3>
+<p>Only aqueous throughput changes this table. It retains Yu et al.’s 4.390 g/L feed, 2:1 O/A ratio and three contacts even if the simulated case above differs. All metal rates are kg/h. A positive closure residual means more metal was reported leaving than entering.</p>
+<div id="prefs"></div><p id="poxide"></p>
+<details open><summary>Why the equilibrium calculation and the paper differ</summary>
+<p>The original Fig. 8b construction runs to approximately 3 g/L on the feed axis. Table 4 gives 4.39 g/L as the sum of Nd, Dy and Pr. Applying the plotted relation to Table 4 is a consistency check across two different representations. The equilibrium lookup uses outgoing aqueous concentrations only. We reject scenarios requiring a value above the largest digitised equilibrium point.</p>
+<p>Low residual predictions depend heavily on the straight segment from the assumed origin to the first marker at approximately 149 mg/L. Both the measured and predicted reference raffinate lie below this marker. More data at low concentration and measured stage efficiencies would help distinguish curve error from non-equilibrium operation. The figure and table do not establish a validated scale-up model.</p>
+<p>The paper identifies DA:MA:TOPO 5:5:4 in the conclusion, while Table 4 footnote b lists 1:1:1. MA means tetradecyl alcohol here. Confirm which formulation was used. The stated leach loading of 0.02 g solids per litre cannot supply the reported 14.484 g Fe per litre on that same basis. For this reason, we start at leachate and do not calculate magnet throughput, leach tank size or acid use.</p></details>
+<details><summary>Model equations, sizing limits and data sources</summary>
+<p>Let A and O be constant aqueous and organic volumetric rates, xᵢ the aqueous concentration leaving stage i and yᵢ the organic concentration leaving it. For ideal stages yᵢ = f(xᵢ), using linear interpolation of Fig. 8b. With yₙ₊₁ = 0, the balance over stages i to N gives xᵢ₋₁ = xₙ + (O/A)yᵢ. Bisection varies xₙ until the calculated x₀ equals feed concentration. Each stage checks A(xᵢ₋₁ − xᵢ) − O(yᵢ − yᵢ₊₁) = 0. All metal concentrations are g/L or equivalently kg/m³.</p>
+<div id="pknots"></div>
+<p>Gross sodium oxalate charge = strip flow × 0.2 kmol/m³ × 133.9985 kg/kmol. This is solution inventory passing through the contactor per hour. Net purchase requires a separate reagent-recovery and purge balance. The RE-only stoichiometric requirement uses 1.5 mol oxalate per mol of trivalent metal. The sesquioxide equivalent assumes 1.5 mol oxygen atoms per mol of REE. Actual Pr oxidation state, precipitation yield, washing losses, co-precipitation and moisture can change product mass. No dryer or furnace duty is inferred from the 800 °C, 3 h condition in Fig. 9.</p>
+<p><a href="https://doi.org/10.1016/j.hydromet.2023.106209">Yu et al. · Figs. 8–9 and Table 4</a> · <a href="https://www.saimm.co.za/Conferences/Copper2015/29_CCBM30_du_Preez_291-302.pdf#page=7">SAIMM copper extraction · Eq. 11 and settler flux</a> · <a href="https://webbook.nist.gov/cgi/cbook.cgi?ID=C62760">NIST sodium oxalate</a> · <a href="https://ciaaw.org/atomic-weights.htm">CIAAW elemental weights</a></p></details>
+</div></section>

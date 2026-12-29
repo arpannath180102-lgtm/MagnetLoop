@@ -1,0 +1,135 @@
+const fs=require('fs'),vm=require('vm'),assert=require('assert/strict');
+const html=fs.readFileSync('../docs/index.html','utf8'), elements={};
+for(const hit of html.matchAll(/id="(\w+)"/g))elements[hit[1]]={selectedIndex:0,value:''};
+for(const [id,v] of Object.entries({pq:1,pf:4.39,pratio:2,pn:3,pflux:4,ptr:1}))elements[id].value=v;
+elements.ceilingML.value='0.03';
+elements.frac.value='0.50';elements.ambient.value='25';
+elements.ratio.selectedIndex=1;elements.target.value='95';elements.mass.value='1000';elements.limit.value='0.03';
+const box={document:{getElementById:id=>elements[id]}};
+vm.runInNewContext(html.split('<script>')[1].split('</script>')[0],box);
+assert.match(elements.decision.textContent,/16.04%/);
+assert.match(elements.inventory.innerHTML,/50.6 \/ 2.6/);
+assert.equal(elements.count.textContent,'28 records');
+elements.rule.selectedIndex=1;box.render();assert.match(elements.decision.textContent,/11.41%/);
+for(let i=0;i<4;i++){
+ elements.group.selectedIndex=i;elements.group.onchange();
+ assert.match(elements.chart.innerHTML,/polyline/);
+ assert(!elements.chart.innerHTML.includes('NaN'));
+ for(let safe of [0,1])for(let k=0;k<101;k++){
+ let a=box.select(i,k/100,safe);
+ assert.equal(a[0][8]?a[0][4]:-1,Math.max(-1,...a.filter(x=>x[5]+safe*x[6]<=k/100+1e-12).map(x=>x[4])));
+ }}
+elements.query.value='ESI';box.search();assert.match(elements.library.innerHTML,/Table S1/);
+console.log('Passed all 808 threshold checks and simulated interface checks.');
+assert.match(elements.pick.textContent,/6 h/);
+assert.match(elements.phaseResult.innerHTML,/88.2/);
+elements.source.selectedIndex=1;elements.source.onchange();assert.match(elements.pick.textContent,/5 h/);
+elements.target.value=98;box.kinetics();assert.match(elements.pick.textContent,/No sampled/);
+for(let i=0;i<6;i++)for(let j=0;j<2;j++){
+ elements.ratio.selectedIndex=i;elements.fusion.selectedIndex=j;box.phase();
+ assert(!/NaN|Infinity/.test(elements.phaseplot.innerHTML));
+ assert.match(elements.phaseResult.innerHTML,j?/260.30/:/260.02/)
+}
+console.log('Both kinetic series and all 12 phase settings passed.')
+assert.match(elements.cards.innerHTML,/279.62/);
+assert.match(elements.scores.innerHTML,/7.50/);
+for(let i=0;i<3;i++)for(let j=0;j<4;j++){
+ elements.pair.selectedIndex=i;elements.choice.selectedIndex=j;
+ for(const x of [0,.3,.45,.5,.68,1]){
+ elements.frac.value=String(x);box.changeMix();
+ assert(!/NaN|Infinity|undefined/.test(elements.binPlot.innerHTML+elements.cards.innerHTML))
+ }
+}
+vm.runInNewContext('for(let b of bin)for(let m of b.models)b.data.forEach(([x,t],i)=>{if(Math.abs(liquid(b,m,x)-m.fit[i])>1e-7)throw Error("temperature mismatch")})',box);
+console.log('All 84 Python/JS predictions and 72 display cases agree with checks.');
+assert.match(elements.maeChart.innerHTML,/1.44/);
+assert.match(elements.feML.innerHTML,/Tuned ridge<\/td><td>6<\/td><td>5<\/td><td>4/);
+let tests=0;
+for(const metal of [0,1])for(const scope of [0,1])for(let pair=0;pair<6;pair++)for(let model=0;model<(scope?3:5);model++){
+ elements.elementML.selectedIndex=metal;elements.scopeML.selectedIndex=scope;elements.caseML.selectedIndex=pair;elements.methodML.selectedIndex=model;
+ box.updateBenchmark();
+ assert.equal(elements.exampleML.innerHTML.match(/<tr>/g).length,scope?4:3);
+ for(const id of ['metricsML','exampleML','bootML','detailsML'])assert(!/NaN|undefined|Infinity/.test(elements[id].innerHTML||elements[id].textContent));
+ tests++;
+}
+elements.ceilingML.value='';box.feGuard();assert.match(elements.feML.textContent,/Choose/);
+console.log('Passed '+tests+' ML display combinations and iron rule checks.');
+let ref6=box.study(1,4.39,2,3,4,1);
+assert.ok(Math.abs(ref6.ref.loaded-4.358)<1e-9);
+assert.ok(Math.abs(ref6.sol.r-.005593815801345882)<1e-10);
+assert.equal(ref6.total,2.25);assert.equal(ref6.strip,2);
+assert.equal(ref6.totalArea,2.25);assert.equal(ref6.charge,53.5994);
+assert(!box.bank(4.39,.5,1));
+assert.match(elements.palert.textContent,/5.59 mg/);
+elements.pn.value='1.5';box.processView();assert(elements.csv6.disabled);
+elements.preset6.onclick();assert(!elements.csv6.disabled);
+let valid6=0,rejected6=0;
+for(let F of [.1,.4,1,2,3,4.39])for(let R of [.5,1,1.5,2,2.5,3,4]){
+ let last=F;
+ for(let n=1;n<=6;n++){
+  const result=box.study(10,F,R,n,3,5);
+  assert(Math.abs(result.total-10*(1+R)*n/4)<1e-9);
+  assert(Math.abs(result.totalArea-10*(1+R)*n/3)<1e-9);
+  let z=result.sol;
+  if(!z){rejected6++;continue}
+  valid6++;assert(z.r<=last+1e-8);last=z.r;
+  assert(Math.abs(F-z.r-R*z.y)<1e-7);
+  assert(z.st.every(r=>Math.abs(r[5])<1e-7&&r[1]>r[2]&&r[4]>r[3]));
+ }
+}
+console.log({valid6,rejected6});
+assert.match(elements.cards7.innerHTML,/595.36/);
+assert.match(elements.decision7.innerHTML,/9 categories incomplete/);
+elements.dy7.selectedIndex=1;box.teaView();
+assert.match(elements.cards7.innerHTML,/271.69/);
+elements.quote7.value='10';box.teaView();assert.match(elements.cards7.innerHTML,/50.64/);
+elements.q7.value='2';elements.q7.oninput();assert.equal(elements.pq.value,'2');
+elements.life7.value='3.5';box.teaView();assert(elements.download7.disabled);
+elements.reset7.onclick();assert(!elements.download7.disabled);
+assert.match(elements.cards7.innerHTML,/595.36/);
+console.log('Economic screen, quote, linkage, validation and reset checks passed.');
+const inventory8=fs.readFileSync('climate_inventory.csv','utf8').split(/\r?\n/).map(x=>x.split(','));
+const ref8=name=>Number(inventory8.find(r=>r[2]===name)[3]).toFixed(4);
+assert(elements.cards8.innerHTML.includes(ref8('Carbon intensity')));
+assert(elements.grid8.innerHTML.includes(ref8('India FY24-25 electricity parity')));
+assert.match(elements.result8.textContent,/7 of 7/);
+elements.y8.value='0';elements.y8.oninput();assert(elements.download8.disabled);
+elements.y8.value='50';elements.y8.oninput();assert(elements.cards8.innerHTML.includes(ref8('Carbon intensity')));
+elements.loss7.value='0.1';elements.sync8.onclick();assert.match(elements.rows8.innerHTML,/1.7000/);
+for(let i=0;i<7;i++)elements['act8'+i].value='0';
+elements.direct8.value='0';elements.direct8.oninput();assert.match(elements.result8.textContent,/0.0000 kg.*0 of 7/);
+elements.act80.value='10';elements.ef80.value='0.5';elements.act80.oninput();assert.match(elements.result8.textContent,/0.9874/);
+elements.act82.value='101';elements.act82.oninput();assert(elements.download8.disabled);
+elements.reset8.onclick();assert(!elements.download8.disabled);
+console.log('Impact cross-check, missing values, overrides, yield, intensity, loss, transfer and reset passed');
+// Exercise the real export handler in a simulated DOM.
+let csv9='',clicked9=false;
+box.Blob=class{constructor(parts){csv9=parts.join('').replace(/^\uFEFF/,'')}};
+box.URL={createObjectURL:()=> 'blob:test',revokeObjectURL:()=>{}};
+box.setTimeout=f=>f();box.document.createElement=()=>({click(){clicked9=true}});
+const run9=(id,n)=>{elements[id].selectedIndex=n;elements[id].oninput()};
+const audit9=fs.readFileSync('pareto_audit.csv','utf8').trim().split(/\r?\n/).slice(1).map(x=>x.split(','));
+let count9=0;
+for(let g=0;g<4;g++){
+ run9('series9',g);
+ for(let r=0;r<3;r++)for(let t=0;t<2;t++){
+  run9('risk9',r);run9('temp9',t);assert(!elements.download9.disabled);
+  elements.download9.onclick();assert(clicked9);
+  const got=csv9.split(/\r?\n/).slice(1).map(x=>x.split(','));
+  const expected=audit9.filter(x=>+x[0]===g+1&&x[8]===['printed','rounding','envelope'][r]&&+x[9]===t);
+  assert.equal(got.length,expected.length);
+  got.forEach((x,i)=>{
+   const a=expected[i];assert.deepEqual([+x[9],+x[10],x[19],x[20]],[+a[11],+a[12],a[13],a[14]]);count9++
+  });
+ }
+}
+assert.equal(count9,162);assert.match(elements.finding9.textContent,/1.125%/);
+run9('series9',0);elements.reset9.onclick();assert.match(elements.finding9.textContent,/16.04%/);
+run9('risk9',1);assert.match(elements.finding9.textContent,/11.405%/);
+elements.min9.value='99';elements.min9.oninput();assert.match(elements.finding9.textContent,/No reported/);
+elements.reset9.onclick();run9('extras9',4);assert.match(elements.finding9.textContent,/paused/);
+for(let i=0;i<18;i++)for(let k=0;k<3;k++)elements['p9_0_'+i+'_'+k].value=i===12?'0':'1';
+elements.p9_0_12_0.oninput();elements.download9.onclick();
+assert.equal(csv9.split('\n')[13].split(',')[19],'frontier');
+elements.cap9.value='-1';elements.cap9.oninput();assert(elements.download9.disabled);
+console.log('162 Pareto rows agree, including dominators. CSV, missing inputs, trade-offs and stress tests passed.');
