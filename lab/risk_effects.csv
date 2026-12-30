@@ -1,0 +1,43 @@
+uses,input,recovery_ST,fresh_ST,cost_ST,climate_ST
+1,Organic loss,0.0,,0.0,0.0
+1,Residual Nd availability,0.0,,0.0,0.0
+1,Shared bar shift,0.9795844,,0.0001288,5.07e-05
+1,Fresh organic,0.0,,1.0209488,0.0
+1,Extra wash,0.0,,0.0,0.0
+1,Organic footprint,0.0,,0.0,0.9939414
+1,Wash footprint,0.0,,0.0,0.0
+2,Organic loss,0.0005212,0.9748341,0.0026876,0.0010513
+2,Residual Nd availability,0.9821723,0.0,0.0117536,0.0044617
+2,Shared bar shift,0.0103615,0.0,0.0001239,4.88e-05
+2,Fresh organic,0.0,0.0,0.9863341,0.0
+2,Extra wash,0.0,0.0,0.0151764,0.0
+2,Organic footprint,0.0,0.0,0.0,0.9781839
+2,Wash footprint,0.0,0.0,0.0,0.0094091
+3,Organic loss,0.0005675,0.9748341,0.0095193,0.0038532
+3,Residual Nd availability,0.9907922,0.0,0.029002,0.0113068
+3,Shared bar shift,0.0041656,0.0,0.0001244,5.01e-05
+3,Fresh organic,0.0,0.0,0.9208567,0.0
+3,Extra wash,0.0,0.0,0.0544886,0.0
+3,Organic footprint,0.0,0.0,0.0,0.944265
+3,Wash footprint,0.0,0.0,0.0,0.0349537
+4,Organic loss,0.0005908,0.9748341,0.0187087,0.0078668
+4,Residual Nd availability,0.992756,0.0,0.0411035,0.0165602
+4,Shared bar shift,0.0029499,0.0,0.0001264,5.24e-05
+4,Fresh organic,0.0,0.0,0.8452156,0.0
+4,Extra wash,0.0,0.0,0.1082134,0.0
+4,Organic footprint,0.0,0.0,0.0,0.8998673
+4,Wash footprint,0.0,0.0,0.0,0.0721085
+5,Organic loss,0.0006029,0.9748341,0.0288299,0.0126124
+5,Residual Nd availability,0.9936016,0.0,0.0497062,0.0207589
+5,Shared bar shift,0.0024545,0.0,0.0001282,5.5e-05
+5,Fresh organic,0.0,0.0,0.7667167,0.0
+5,Extra wash,0.0,0.0,0.1678947,0.0
+5,Organic footprint,0.0,0.0,0.0,0.8489008
+5,Wash footprint,0.0,0.0,0.0,0.1163937
+6,Organic loss,0.0006108,0.9748341,0.0388373,0.0176909
+6,Residual Nd availability,0.9941813,0.0,0.0579887,0.0251516
+6,Shared bar shift,0.0021199,0.0,0.0001302,5.79e-05
+6,Fresh organic,0.0,0.0,0.6893179,0.0
+6,Extra wash,0.0,0.0,0.2270301,0.0
+6,Organic footprint,0.0,0.0,0.0,0.7943383
+6,Wash footprint,0.0,0.0,0.0,0.1638764

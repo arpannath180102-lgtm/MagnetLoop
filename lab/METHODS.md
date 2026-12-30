@@ -114,3 +114,5 @@ Edit studies.psv and audit_notes.psv together using the same ID. R01–R08 are a
 ## Solvent reuse
 
 See the [six-cycle model](../REUSE.md) for figure calibration, stock balances, illustrative prices and the independent parcel test.
+
+The [uncertainty module](../UNCERTAINTY.md) reads risk_inputs.csv and reuse_pixels.csv. Run python reproduce.py from the root to refresh risk_summary.csv and risk_effects.csv.

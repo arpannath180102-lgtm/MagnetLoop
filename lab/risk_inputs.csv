@@ -1,0 +1,8 @@
+name,unit,low,high
+Organic loss,% per reuse,0,4
+Residual Nd availability,%,0,100
+Shared bar shift,pixels,-1,1
+Fresh organic,USD/L,3,7
+Extra wash,USD/reuse,0.25,0.75
+Organic footprint,kg CO₂e/L,1,5
+Wash footprint,kg CO₂e/reuse,0.1,0.5

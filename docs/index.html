@@ -2,8 +2,8 @@
 <style>
 *{box-sizing:border-box}body{background:#f2f4ef;color:#162e33;font:16px/1.55 system-ui,sans-serif;margin:0}main{max-width:1110px;margin:auto;padding:2vw}header{background:#112f38;color:white;padding:clamp(20px,4vw,50px);border-radius:18px}header p{color:#cee4de;max-width:720px}h1,h2{font:normal clamp(31px,4.6vw,59px)/1.07 Georgia;margin:15px 0}h2{font-size:32px}h3{margin:18px 0 6px}p{margin:8px 0 14px}header b,.label{color:#78e1c3;font-size:12px;font-weight:bold;letter-spacing:2px}.label{color:#00685b}nav{display:flex;flex-wrap:wrap;gap:8px;padding:14px 0}a{color:#006b5c;overflow-wrap:anywhere}nav a,button{background:#dfe9e4;border:none;text-decoration:none;padding:8px 13px;border-radius:6px;color:#18363e;font-weight:650}button{cursor:pointer;background:#09665c;color:white;font-size:14px}section{background:white;padding:clamp(14px,2.8vw,32px);border-radius:16px;margin-bottom:18px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr));gap:14px}article{border:1px solid #d9e4df;padding:16px;border-radius:10px}article b{font:normal 31px Georgia;display:block;color:#006557}small,footer{font-size:14px;color:#466365}aside{padding:14px 18px;background:#fff2dd;border-left:4px solid #bf6b27;margin:14px 0}.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}th,td{text-align:right;padding:8px;border-bottom:1px solid #dce5e1}td:first-child,th:first-child{text-align:left}th{background:#e9f1ec}details{border-bottom:1px solid #d6e2dd;padding:12px 0}summary{cursor:pointer;font-weight:650}input,select{font:inherit;border:1px solid #aec4be;border-radius:6px;padding:9px;width:100%;color:inherit;background:white}label{font-weight:600;font-size:14px}svg{display:block;width:100%;min-width:520px;max-height:440px}#decision{background:#e5f6ef;padding:16px;border-radius:9px;margin:10px 0}tr.win{background:#fff1d4}.dot{color:#008673}strong{color:#8f4617}footer{padding:12px 0}@media print{nav,button{display:none}section,main{padding:0}body{font-size:10pt;background:white}details,article,tr{break-inside:avoid}header,header p,header b{color:#123;background:white}.scroll{overflow:visible}}
 .stack11{display:flex;height:22px;overflow:hidden;border-radius:6px;margin:20px 0 10px}#start a,#path a,#audit a{font-weight:600}#papers11 summary{line-height:1.45}#start article{background:#f4faf7}#start strong{color:#145c53}nav{gap:6px}nav a{font-size:14px}section{scroll-margin-top:10px}summary{cursor:pointer}input:focus-visible,select:focus-visible,a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #cf7529;outline-offset:3px}@media(max-width:620px){h2{font-size:26px}main{padding:10px}nav a{padding:7px}#flow11 .grid{grid-template-columns:1fr}th,td{padding:6px}section{overflow-wrap:anywhere}table{overflow-wrap:normal}}</style><main>
-<header><b>MAGNETLOOP &nbsp; / &nbsp; RESEARCH LAB &nbsp; 0.12.0-rc.1</b><h1>From spent magnets to rare earths</h1><p>Explore deep eutectic solvents, track metal losses and test which published claims the data support.</p><p>36 studies · 5 supplementary files examined · literature through 30 December 2026</p></header>
-<nav><a href="#start">Start here</a><a href="#path">Metal balance</a><a href="#reuse">Solvent reuse</a><a href="#recent">2026 studies</a><a href="#audit">Validation</a><a href="#opt">Optimisation</a><a href="#lca">Climate &amp; resources</a><a href="#tea">Economics</a><a href="#flowsheet">Circuit sizing</a><a href="#benchmark">Prediction tests</a><a href="#binary">Non-ideal mixtures</a><a href="#rates">Leaching kinetics</a><a href="#phase">Ideal reference</a><a href="#screen">Solvent selection</a><a href="#feed">Magnet assays</a><a href="#balance">Mass balances</a><a href="#process">Process design</a><a href="#evidence">Evidence &amp; files</a></nav>
+<header><b>MAGNETLOOP &nbsp; / &nbsp; RESEARCH LAB &nbsp; 0.13.0-rc.1</b><h1>From spent magnets to rare earths</h1><p>Explore deep eutectic solvents, track metal losses and test which published claims the data support.</p><p>36 studies · 5 supplementary files examined · literature through 30 December 2026</p></header>
+<nav><a href="#start">Start here</a><a href="#path">Metal balance</a><a href="#reuse">Solvent reuse</a><a href="#risk">Uncertainty</a><a href="#recent">2026 studies</a><a href="#audit">Validation</a><a href="#opt">Optimisation</a><a href="#lca">Climate &amp; resources</a><a href="#tea">Economics</a><a href="#flowsheet">Circuit sizing</a><a href="#benchmark">Prediction tests</a><a href="#binary">Non-ideal mixtures</a><a href="#rates">Leaching kinetics</a><a href="#phase">Ideal reference</a><a href="#screen">Solvent selection</a><a href="#feed">Magnet assays</a><a href="#balance">Mass balances</a><a href="#process">Process design</a><a href="#evidence">Evidence &amp; files</a></nav>
 <section id="start"><div class="label">START HERE &nbsp; / &nbsp; MAGNET RECYCLING</div>
 <h2>Where does the metal actually go?</h2>
 <p>A spent neodymium–iron–boron (NdFeB) magnet contains valuable rare earths and a large iron inventory. Recovering a metal means following it through each operation until it reaches a specified product.</p>
@@ -50,6 +50,25 @@
 <p>The least-cost choice minimises purchases plus extra washes per mmol reaching the strip, subject to the recovery floor. Ties favour shorter campaigns. All schedules process the same volume. Fixed costs, acid, disposal, labour, downstream precipitation and solvent salvage are outside the cost boundary.</p>
 <p>The range shifts all bar tops one pixel down and up with fixed axes. This sensitivity check omits calibration error and process variability. Organic loss and Nd retention are independent scenario inputs. The measured performance pattern is replayed after each replacement. Changes in loading, make-up and washing may alter efficiencies in practice.</p></details>
 <aside>Research simulation. No live plant data, validated capacity model or performance beyond six successive uses. The paper’s loading paragraph reports 12.589 mmol/L Nd and 3 mmol/L P204. The stated ratio near 4.196 follows Nd divided by P204, the inverse of the order discussed. Verify the units before sizing equipment.</aside>
+</section>
+<section id="risk"><div class="label">UNCERTAINTY / MATCHED FEED</div>
+<h2>Which schedules still meet the target?</h2>
+<p>Compare the same 60 batches under 4,096 possible sets of conditions. Each row of inputs applies to all six replacement schedules. Choose the recovery you need, then the share of scenarios that must achieve it.</p>
+<aside>These ranges are teaching assumptions. The only empirical inputs are the six pairs of approximate U09 chart readings. A scenario share describes your assumptions. It cannot predict plant reliability. This panel has its own settings independent of the solvent reuse calculator.</aside>
+<div class="grid"><label>Minimum strip recovery (%)<input type="number" step="any" min="0" max="100" id="min13"></label>
+<label>Required scenario share (%)<input type="number" step="any" min="0" max="100" id="share13"></label>
+<label>Random seed (integer)<input type="number" min="0" max="4294967295" id="seed13"></label></div>
+<details><summary>Change seven input ranges</summary><p>Each input is sampled independently and uniformly. Set both ends equal to fix a variable. Positive pixel shifts increase both efficiencies. Changing a range clears the previous results.</p><div class="grid"><label>Organic loss (% per reuse) · low<input type="number" step="any" id="low130"></label><label>Organic loss (% per reuse) · high<input type="number" step="any" id="high130"></label></div><div class="grid"><label>Residual Nd availability (%) · low<input type="number" step="any" id="low131"></label><label>Residual Nd availability (%) · high<input type="number" step="any" id="high131"></label></div><div class="grid"><label>Shared bar shift (pixels) · low<input type="number" step="any" id="low132"></label><label>Shared bar shift (pixels) · high<input type="number" step="any" id="high132"></label></div><div class="grid"><label>Fresh organic (USD/L) · low<input type="number" step="any" id="low133"></label><label>Fresh organic (USD/L) · high<input type="number" step="any" id="high133"></label></div><div class="grid"><label>Extra wash (USD/reuse) · low<input type="number" step="any" id="low134"></label><label>Extra wash (USD/reuse) · high<input type="number" step="any" id="high134"></label></div><div class="grid"><label>Organic footprint (kg CO₂e/L) · low<input type="number" step="any" id="low135"></label><label>Organic footprint (kg CO₂e/L) · high<input type="number" step="any" id="high135"></label></div><div class="grid"><label>Wash footprint (kg CO₂e/reuse) · low<input type="number" step="any" id="low136"></label><label>Wash footprint (kg CO₂e/reuse) · high<input type="number" step="any" id="high136"></label></div></details>
+<p><button id="go13">Run 4,096 scenarios</button> <button id="reset13">Restore example</button> <button id="save13">Export results and assumptions</button></p>
+<div id="out13" aria-live="polite"></div>
+<h3>What drives the variation?</h3>
+<label>Inspect replacement interval<select id="which13"><option>1 batch</option><option>2 batches</option><option>3 batches</option><option>4 batches</option><option>5 batches</option><option>6 batches</option></select></label>
+<div id="effects13"></div>
+<details><summary>Reading the tables and checking the assumptions</summary>
+<p>The frontier keeps eligible schedules for which no other eligible schedule is at least as good on all four means and better on one. Higher recovery is preferable. Lower fresh volume, partial cost and partial emissions are preferable. Means use all scenarios, including those that miss the floor. The interval spans the 5th to 95th sample percentiles.</p>
+<p>Each sensitivity entry estimates a Sobol total-effect index. A larger value indicates a stronger contribution to output variance, including interactions. A dash means the output is constant. Estimates can exceed one through sampling noise. Change the seed to check stability.</p>
+<p>The organic and wash factors cover only new solvent and additional washes. Cost and climate are divided by mmol Nd reaching the strip in each scenario. Neither includes upstream leaching, acid production for stripping, disposal or product isolation. Emissions here are a partial climate screen.</p>
+<a href="https://github.com/arpannath180102-lgtm/MagnetLoop/blob/main/UNCERTAINTY.md">Methods and independent checks</a></details>
 </section>
 <section id="recent"><div class="label">2026 &nbsp; / &nbsp; PROCESS COMPARISONS</div>
 <h2>Where does the separation take place?</h2>
@@ -821,5 +840,96 @@ for(const id of [...inputs,'interval12'])$(id).oninput=draw;
 $('reset12').onclick=reset;
 $('export12').onclick=()=>{if(!csv)return;const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download='MagnetLoop-reuse.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
 reset()
+})();
+
+// Independent uniform scenarios. Common rows across all six replacement policies.
+function risk13(campaign,points,ranges,floor,target,seed,N=4096){
+  let state=seed>>>0;
+  function uniform(){
+    state=(state+0x6D2B79F5)>>>0;
+    let t=Math.imul(state^(state>>>15),1|state);
+    t^=t+Math.imul(t^(t>>>7),61|t);
+    return ((t^(t>>>14))>>>0)/4294967296;
+  }
+  const sample=()=>ranges.map(([lo,hi])=>lo+(hi-lo)*uniform());
+  const pairs=Array.from({length:N},()=>[sample(),sample()]);
+  const schedules=[];
+  for(let n=1;n<=6;n++){
+    function evaluate([loss,carry,offset,price,wash,carbon,rinse]){
+      const r=campaign(points,n,loss/100,carry/100,price,wash,offset);
+      return [r.yieldPct,r.solvent,r.unit,(carbon*r.solvent+rinse*(60-60/n))/r.delivered];
+    }
+    const base=[],sq=ranges.map(()=>[0,0,0,0]);
+    for(const [a,b] of pairs){
+      const y=evaluate(a); base.push(y);
+      for(let j=0;j<a.length;j++){
+        const mixed=a.slice(); mixed[j]=b[j];
+        const z=evaluate(mixed);
+        for(let k=0;k<4;k++)sq[j][k]+=(z[k]-y[k])**2;
+      }
+    }
+    const avg=[],q05=[],q95=[],variance=[];
+    for(let k=0;k<4;k++){
+      const v=base.map(y=>y[k]).sort((a,b)=>a-b);
+      const mean=v.reduce((s,x)=>s+x,0)/N;
+      avg.push(mean);q05.push(v[Math.ceil(N*.05)-1]);q95.push(v[Math.ceil(N*.95)-1]);
+      variance.push(v[0]===v[N-1]?0:v.reduce((s,x)=>s+(x-mean)**2,0)/(N-1));
+    }
+    const effects=sq.map(row=>row.map((x,k)=>variance[k]?x/(2*N*variance[k]):null));
+    const pass=100*base.filter(y=>y[0]>=floor).length/N;
+    schedules.push({n,avg,q05,q95,effects,pass,eligible:pass>=target});
+  }
+  const eligible=schedules.filter(x=>x.eligible);
+  const objectives=x=>[-x.avg[0],...x.avg.slice(1)];
+  for(const x of schedules){
+    const u=objectives(x);
+    x.front=x.eligible&&!eligible.some(y=>{
+      const v=objectives(y);
+      return v.every((a,i)=>a<=u[i])&&v.some((a,i)=>a<u[i]);
+    });
+  }
+  return schedules;
+}
+if(typeof module!=='undefined'&&module.exports)module.exports=risk13;
+;(()=>{
+ const spec=[["Organic loss", "% per reuse", 0.0, 4.0], ["Residual Nd availability", "%", 0.0, 100.0], ["Shared bar shift", "pixels", -1.0, 1.0], ["Fresh organic", "USD/L", 3.0, 7.0], ["Extra wash", "USD/reuse", 0.25, 0.75], ["Organic footprint", "kg CO\u2082e/L", 1.0, 5.0], ["Wash footprint", "kg CO\u2082e/reuse", 0.1, 0.5]],pts=[[130, 167], [132, 176], [134, 171], [141, 173], [145, 181], [172, 196]],ids=['min13','share13','seed13',...spec.flatMap((_,i)=>['low13'+i,'high13'+i])];
+ let rows=[],csv='';
+ const f=x=>x===null?'—':x.toFixed(3);
+ const table=(h,data)=>'<div class="scroll"><table><thead><tr>'+h.split('|').map(x=>'<th>'+x+'</th>').join('')+'</tr></thead><tbody>'+data.map(r=>'<tr>'+r.map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+ function clear(){
+   rows=[];csv='';$('save13').disabled=true;$('effects13').innerHTML='';
+   $('out13').innerHTML='<p>Run the analysis to refresh results.</p>';
+ }
+ function sensitivity(){
+   if(!rows.length)return;
+   const a=rows[$('which13').selectedIndex];
+   $('effects13').innerHTML=table('Assumption|Recovery|Fresh volume|Cost intensity|Climate intensity',a.effects.map((row,i)=>[spec[i][0],...row.map(x=>x===null?'—':'<span style="display:block;background:linear-gradient(90deg,#bce4d9 '+Math.min(x*100,100)+'%,transparent 0)">'+f(x)+'</span>')]));
+ }
+ function draw(){
+   clear();
+   const raw=ids.map(id=>$(id).value),v=raw.map(Number),[floor,target,seed]=v;
+   const ranges=spec.map((_,i)=>v.slice(3+2*i,5+2*i));
+   if(raw.some(x=>!x.trim())||!v.every(Number.isFinite)||floor<0||floor>100||target<0||target>100||!Number.isInteger(seed)||seed<0||seed>4294967295||
+     ranges.some(([l,h],i)=>l>h||l<(i===2?-1:0)||h>[99,100,1,1e6,1e6,1e6,1e6][i])){
+     $('out13').innerHTML='<aside>Complete all fields with low ≤ high. Use 0–99% for loss, 0–100% for other percentages, −1 to 1 for pixels, 0–1,000,000 for prices and factors, and a whole seed from 0 to 4294967295.</aside>';return;
+   }
+   rows=risk13(campaign12,pts,ranges,floor,target,seed);
+   const front=rows.filter(r=>r.front).map(r=>r.n);
+   $('out13').innerHTML='<h3>'+(front.length?'Eligible frontier · '+front.join(', ')+' uses':'No schedule meets the required share')+'</h3>'+
+     table('Uses|Share meeting floor %|Mean recovery %|P05–P95 %|Fresh L / 60 batches|USD/mmol|kg CO₂e/mmol|Decision',rows.map(r=>[r.n,f(r.pass),f(r.avg[0]),f(r.q05[0])+'–'+f(r.q95[0]),...r.avg.slice(1).map(f),r.front?'Frontier':r.eligible?'Dominated':'Below target']));
+   sensitivity();
+   const metrics=['recovery_pct','fresh_L','USD_per_mmol','kgCO2e_per_mmol'];
+   csv=[['uses','seed','N','floor_pct','required_pct','pass_pct','eligible','frontier',...['mean','p05','p95'].flatMap(s=>metrics.map(m=>s+'_'+m)),...spec.flatMap(([name,unit])=>[name+' low '+unit,name+' high '+unit,...metrics.map(m=>'ST '+name+' '+m)])],
+     ...rows.map(r=>[r.n,seed,4096,floor,target,r.pass,r.eligible,r.front,...r.avg,...r.q05,...r.q95,...ranges.flatMap((x,i)=>[...x,...r.effects[i]])])].map(x=>x.join(',')).join('\n');
+   $('save13').disabled=false;
+ }
+ function reset(){
+   [80,95,2026,...spec.flatMap(x=>x.slice(2))].forEach((x,i)=>$(ids[i]).value=String(x));
+   $('which13').selectedIndex=5;draw();
+ }
+ for(const id of ids)$(id).oninput=clear;
+ $('which13').oninput=sensitivity;$('go13').onclick=draw;$('reset13').onclick=reset;
+ $('save13').onclick=()=>{if(!csv)return;const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));a.download='MagnetLoop-uncertainty.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
+ reset();
 })();
 </script></html>

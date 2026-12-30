@@ -1,0 +1,19 @@
+<section id="risk"><div class="label">UNCERTAINTY / MATCHED FEED</div>
+<h2>Which schedules still meet the target?</h2>
+<p>Compare the same 60 batches under 4,096 possible sets of conditions. Each row of inputs applies to all six replacement schedules. Choose the recovery you need, then the share of scenarios that must achieve it.</p>
+<aside>These ranges are teaching assumptions. The only empirical inputs are the six pairs of approximate U09 chart readings. A scenario share describes your assumptions. It cannot predict plant reliability. This panel has its own settings independent of the solvent reuse calculator.</aside>
+<div class="grid"><label>Minimum strip recovery (%)<input type="number" step="any" min="0" max="100" id="min13"></label>
+<label>Required scenario share (%)<input type="number" step="any" min="0" max="100" id="share13"></label>
+<label>Random seed (integer)<input type="number" min="0" max="4294967295" id="seed13"></label></div>
+<details><summary>Change seven input ranges</summary><p>Each input is sampled independently and uniformly. Set both ends equal to fix a variable. Positive pixel shifts increase both efficiencies. Changing a range clears the previous results.</p>@@RANGES13@@</details>
+<p><button id="go13">Run 4,096 scenarios</button> <button id="reset13">Restore example</button> <button id="save13">Export results and assumptions</button></p>
+<div id="out13" aria-live="polite"></div>
+<h3>What drives the variation?</h3>
+<label>Inspect replacement interval<select id="which13"><option>1 batch</option><option>2 batches</option><option>3 batches</option><option>4 batches</option><option>5 batches</option><option>6 batches</option></select></label>
+<div id="effects13"></div>
+<details><summary>Reading the tables and checking the assumptions</summary>
+<p>The frontier keeps eligible schedules for which no other eligible schedule is at least as good on all four means and better on one. Higher recovery is preferable. Lower fresh volume, partial cost and partial emissions are preferable. Means use all scenarios, including those that miss the floor. The interval spans the 5th to 95th sample percentiles.</p>
+<p>Each sensitivity entry estimates a Sobol total-effect index. A larger value indicates a stronger contribution to output variance, including interactions. A dash means the output is constant. Estimates can exceed one through sampling noise. Change the seed to check stability.</p>
+<p>The organic and wash factors cover only new solvent and additional washes. Cost and climate are divided by mmol Nd reaching the strip in each scenario. Neither includes upstream leaching, acid production for stripping, disposal or product isolation. Emissions here are a partial climate screen.</p>
+<a href="https://github.com/arpannath180102-lgtm/MagnetLoop/blob/main/UNCERTAINTY.md">Methods and independent checks</a></details>
+</section>

@@ -1,5 +1,5 @@
 # MagnetLoop
-**Decision tools for rare-earth recovery with deep eutectic solvents** · 0.12.0-rc.1 · Release candidate
+**Decision tools for rare-earth recovery with deep eutectic solvents** · 0.13.0-rc.1 · Release candidate
 
 How much neodymium can be leached while keeping iron transfer below a specified ceiling? MagnetLoop compares published experiments with the same feed and treatment basis. The offline application connects each decision to its reported values, assumptions and evidence gaps.
 
@@ -7,7 +7,13 @@ How much neodymium can be leached while keeping iron transfer below a specified 
 
 Download or clone the project and open `docs/index.html` locally. GitHub's file viewer displays source. The application runs without a server. Links to papers require internet access.
 
-## New · When should solvent be replaced?
+## New · Which schedules meet a recovery target under uncertainty?
+
+Choose **Uncertainty** in the application to compare six schedules across 4,096 matched scenarios. Four uses give the highest mean recovery in the example. Five use 18.5% less fresh organic at a loss of 0.31 percentage points of mean recovery. Change the illustrative ranges before applying the comparison to another setting.
+
+[Decision and methods](UNCERTAINTY.md) · [Eight-seed checks](lab/risk_summary.csv) · [Sensitivity indices](lab/risk_effects.csv)
+
+## When should solvent be replaced?
 
 Open **Solvent reuse** in the offline application. Compare replacement after one to six uses on the same 60 batches. At the example prices and an 80% recovery floor, the lowest eligible partial cost occurs at five uses if residual Nd cannot be recovered. Change availability to 100% and six uses become preferable. The most useful next measurement is the Nd inventory retained after washing.
 

@@ -19,3 +19,10 @@ points=[[int(r['E_y']),int(r['S_y'])] for r in pixels]
 values['PTS12']=json.dumps(points)
 values['CYC12']=table('Use|Extraction %|Stripping %',[[i+1,round(100*(596-y)/467,1),round(100*(596-z)/514,1)] for i,(y,z) in enumerate(points)])
 out=out.replace('<section id="recent">',Path('reuse.in').read_text()+'<section id="recent">').replace('</script>',"\n"+Path('reuse.js').read_text()+Path('reuse-ui.js').read_text()+'</script>')
+
+riskinputs=review.read('risk_inputs')
+values['PARAM13']=json.dumps([[r['name'],r['unit'],float(r['low']),float(r['high'])] for r in riskinputs])
+values['RANGES13']=''.join('<div class="grid">'+''.join(
+    f'<label>{r["name"]} ({r["unit"]}) · {side}<input type="number" step="any" id="{side}13{i}"></label>'
+    for side in ('low','high'))+'</div>' for i,r in enumerate(riskinputs))
+out=out.replace('<section id="recent">',Path('risk.in').read_text()+'<section id="recent">').replace('</script>',"\n"+Path('risk.js').read_text()+Path('risk-ui.js').read_text()+'</script>')
