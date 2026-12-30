@@ -1,0 +1,19 @@
+<section id="local"><div class="label">PHASE EQUILIBRIUM / MODEL VALIDATION</div>
+<h2>Does the more complex model predict better?</h2>
+<p>At a given composition, the liquidus is the temperature above which the equilibrium sample is entirely liquid. In a simple eutectic, two branches meet at the lowest liquidus temperature. The fitted intersection is a hypothesis that can be tested against thermal measurements.</p>
+<label>Mixture and model<select id="local14"><option>TOPO + thymol · NRTL</option><option>TOPO + capric acid · NRTL</option><option>Hydrocinnamic acid + capric acid · NRTL</option><option>Hydrocinnamic acid + capric acid · UNIQUAC</option></select></label>
+<div id="cards14" class="grid"></div><div id="plot14" class="scroll"></div>
+<small>Green shows the selected model. Orange dashes show the best of the three earlier models by held-out error. Dots show S03 Table S6. The diamond marks the fitted crossing.</small>
+<aside id="flag14"></aside>
+<div id="scores14"></div>
+<p>Root mean square error (RMSE) measures temperature error in kelvin. Each held-out prediction removes that temperature and its solid label, then refits the remaining compositions. The same study supplies all observations.</p>
+<details><summary>Inspect predictions and parameters</summary><div id="detail14"></div><button id="csv14">Export predictions</button></details>
+<h3>Which 1:1 mixtures deserve a contact test?</h3>
+<p>Use the measured liquidus at equal mole fractions. The margin is 298 K minus that measurement. Viscosity and density refer to 298 K. Water content was measured after preparation and after separate 24-hour contacts with water or 1 M HCl at equal phase volumes. The limits below are adjustable examples.</p>
+<div class="grid"><label>Minimum margin (K)<input type="number" min="0" max="100" step="any" id="margin14"></label><label>Maximum viscosity (mPa s)<input type="number" min="0" max="10000" step="any" id="vis14"></label><label>Maximum water after HCl (mol%)<input type="number" min="0" max="100" step="any" id="water14"></label></div>
+<p><button id="reset14">Restore example limits</button></p><div id="screen14" aria-live="polite"></div>
+<p>Slow phase separation was reported for the two-acid mixture in a different metal system. Keep this warning even if numerical limits pass. No formulation here has demonstrated chemical durability from these data. Measure acid and extractant balances, water uptake and liquidus after contact with the intended feed.</p>
+<details><summary>Stability evidence and model scope</summary>
+<p>Water changes the mixture composition. A dry binary fit cannot establish the phase state after acid or metal loading. The degradation warning for choline chloride and malonic acid in <a href="https://doi.org/10.1021/acssuschemeng.9b01378">M01</a> applies to a different mixture. No degradation rates are assigned here.</p>
+<p>NRTL uses fixed nonrandomness 0.30. Both models use constant dimensionless interaction parameters. UNIQUAC is limited to the acid pair with traceable size and surface estimates. See <a href="https://doi.org/10.1039/D0GC00793E">Schaeffer et al., Tables 1–2</a>, <a href="https://www.rsc.org/suppdata/d0/gc/d0gc00793e/d0gc00793e1.pdf">Tables S6–S7</a> and the <a href="https://github.com/arpannath180102-lgtm/MagnetLoop/blob/main/THERMODYNAMICS.md">calculation and validation notes</a>.</p></details>
+</section>

@@ -1,0 +1,4 @@
+system,viscosity_mPa_s,density_g_cm3,initial_mol_pct,water_mol_pct,HCl_mol_pct,disengagement_issue
+TOPO + thymol,69.93,0.898,2.33,15.1,13.8,0
+TOPO + capric acid,44.11,0.881,1.98,19.2,19.8,0
+Hydrocinnamic acid + capric acid,11.29,0.978,2.62,20.3,16.0,1

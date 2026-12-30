@@ -20,3 +20,5 @@ The [audit](AUDIT.md) distinguishes numerical agreement from source verification
 See [solvent reuse validation](REUSE.md) for the 216 numerical checks and the proposed independent experimental test.
 
 The [uncertainty analysis](UNCERTAINTY.md) adds eight-seed numerical validation and identifies the measurements needed for predictive validation.
+
+[S03 model validation](THERMODYNAMICS.md) covers 28 interior observations, 38 held-out predictions and the S7 crossing check.

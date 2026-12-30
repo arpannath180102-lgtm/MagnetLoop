@@ -26,3 +26,11 @@ values['RANGES13']=''.join('<div class="grid">'+''.join(
     f'<label>{r["name"]} ({r["unit"]}) · {side}<input type="number" step="any" id="{side}13{i}"></label>'
     for side in ('low','high'))+'</div>' for i,r in enumerate(riskinputs))
 out=out.replace('<section id="recent">',Path('risk.in').read_text()+'<section id="recent">').replace('</script>',"\n"+Path('risk.js').read_text()+Path('risk-ui.js').read_text()+'</script>')
+
+import sle14
+local14=sle14.build14(binary)
+for pair14,g14 in zip(binary,local14):
+    for model14 in g14['models']:
+        model14['curve']=[pair14['tm'][0]]+[round(max(sle14.branches(pair14,i/500,model14['name'],model14['p'])),6) for i in range(1,500)]+[pair14['tm'][1]]
+values['LOCAL14']=json.dumps(local14)
+out=out.replace('<section id="binary">',Path('local.in').read_text()+'<section id="binary">').replace('</script>',"\n"+Path('local.js').read_text()+'</script>')

@@ -178,3 +178,15 @@ elements.reset13.onclick();
 for(let i=0;i<7;i++)elements['high13'+i].value=elements['low13'+i].value;
 elements.go13.onclick();assert.equal(elements.effects13.innerHTML.split('—').length,29);
 console.log('Uncertainty panel, fixed inputs, reset, CSV shape and infeasible decisions passed.');
+for(const [i,temp] of ['256.33','269.72','285.17','285.73'].entries()){
+ elements.local14.selectedIndex=i;elements.local14.oninput();
+ assert(elements.cards14.innerHTML.includes(temp));
+ assert(!/NaN|Infinity/.test(elements.plot14.innerHTML));
+ elements.csv14.onclick();assert.equal(csv9.trim().split('\n').length,i<2?10:11);
+ if(i===1)assert.match(elements.flag14.textContent,/above the coldest/);
+}
+assert.equal(elements.screen14.innerHTML.split('Within limits').length,2);
+elements.margin14.value='';elements.margin14.oninput();assert.match(elements.screen14.innerHTML,/Enter/);
+elements.reset14.onclick();elements.margin14.value='9.35';elements.margin14.oninput();
+assert.match(elements.screen14.innerHTML,/Within limits · separation warning/);
+console.log('Four local composition plots, prediction exports and solvent screen passed.');

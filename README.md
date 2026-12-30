@@ -1,5 +1,5 @@
 # MagnetLoop
-**Decision tools for rare-earth recovery with deep eutectic solvents** · 0.13.0-rc.1 · Release candidate
+**Decision tools for rare-earth recovery with deep eutectic solvents** · 0.14.0-rc.1 · Release candidate
 
 How much neodymium can be leached while keeping iron transfer below a specified ceiling? MagnetLoop compares published experiments with the same feed and treatment basis. The offline application connects each decision to its reported values, assumptions and evidence gaps.
 
@@ -7,7 +7,13 @@ How much neodymium can be leached while keeping iron transfer below a specified 
 
 Download or clone the project and open `docs/index.html` locally. GitHub's file viewer displays source. The application runs without a server. Links to papers require internet access.
 
-## New · Which schedules meet a recovery target under uncertainty?
+## New · Can a phase model guide solvent selection?
+
+Open **NRTL and UNIQUAC** to compare fitted phase diagrams against 28 liquidus observations. Four new fits were tested at omitted compositions. None beat the best earlier model for its mixture. The 1:1 solvent screen therefore uses measured liquidus temperatures, viscosity and water content. Change the limits to see which mixtures warrant contact tests.
+
+[Results and equations](THERMODYNAMICS.md) · [Model scores](lab/local_scores.csv) · [Held-out predictions](lab/local_predictions.csv)
+
+## Which schedules meet a recovery target under uncertainty?
 
 Choose **Uncertainty** in the application to compare six schedules across 4,096 matched scenarios. Four uses give the highest mean recovery in the example. Five use 18.5% less fresh organic at a loss of 0.31 percentage points of mean recovery. Change the illustrative ranges before applying the comparison to another setting.
 
