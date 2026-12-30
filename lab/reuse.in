@@ -1,0 +1,25 @@
+<section id="reuse"><div class="label">SOLVENT REUSE / SIX-CYCLE STUDY</div>
+<h2>When should the solvent be replaced?</h2>
+<p>Compare six replacement schedules for the same 60 batches of dissolved neodymium. Each batch brings 0.4 mmol Nd in one litre of liquor into contact with one litre of organic phase. The starting inventory across all batches is 24 mmol Nd. Replacing the solvent starts a new campaign.</p>
+<p><a href="https://doi.org/10.1016/j.molliq.2024.126730">Zhang et al. · U09</a> studied lauric acid and P204. Their screening result of 77.2% stripping differs from the first cycle in Fig. 7a. This model uses only the plotted cycle series. It reproduces the concentration and volume ratio of section 2.4 at an illustrative scale.</p>
+<details><summary>Inspect six approximate figure readings</summary>
+@@CYC12@@<p>Blue bars use the left axis. Yellow bars use the right axis. A one-pixel change represents about 0.21 and 0.19 percentage points respectively. The article reports declines of 9.0% and 5.5%. The chart cannot identify the cause.</p></details>
+<h3>Set the decision rule</h3>
+<p>Illustrative assumptions below are editable. Choose how much of the Nd left after stripping remains available in the retained solvent. Set this to zero to send all residual Nd to an uncredited stream. Set it to 100% to allow later strips to recover retained Nd.</p>
+<div class="grid">
+<label>Organic loss per reuse (%)<input type="number" id="loss12" min="0" max="99" step="any"></label>
+<label>Residual Nd available (%)<input type="number" id="carry12" min="0" max="100" step="any"></label>
+<label>Minimum campaign recovery (%)<input type="number" id="floor12" min="0" max="100" step="any"></label>
+<label>Fresh organic (USD/L)<input type="number" id="price12" min="0" max="1000000" step="any"></label>
+<label>Extra wash cost (USD/reuse)<input type="number" id="wash12" min="0" max="1000000" step="any"></label>
+<label>Inspect replacement interval<select id="interval12"><option>1 batch</option><option>2 batches</option><option>3 batches</option><option>4 batches</option><option>5 batches</option><option>6 batches</option></select></label>
+</div>
+<p><button id="reset12">Restore example</button> <button id="export12">Export all schedules</button></p>
+<div id="result12" aria-live="polite"></div>
+<details open><summary>Trace one campaign in mmol Nd</summary><div id="trace12"></div></details>
+<details><summary>How to interpret the comparison</summary>
+<p>At each contact, new Nd extracted equals 0.4 times the plotted extraction fraction. Add the opening inventory before applying the plotted stripping fraction. Only the retained fraction of residual Nd can enter the next batch. The final residual leaves with the spent charge. Lost solvent is replaced before each reuse.</p>
+<p>The least-cost choice minimises purchases plus extra washes per mmol reaching the strip, subject to the recovery floor. Ties favour shorter campaigns. All schedules process the same volume. Fixed costs, acid, disposal, labour, downstream precipitation and solvent salvage are outside the cost boundary.</p>
+<p>The range shifts all bar tops one pixel down and up with fixed axes. This sensitivity check omits calibration error and process variability. Organic loss and Nd retention are independent scenario inputs. The measured performance pattern is replayed after each replacement. Changes in loading, make-up and washing may alter efficiencies in practice.</p></details>
+<aside>Research simulation. No live plant data, validated capacity model or performance beyond six successive uses. The paper’s loading paragraph reports 12.589 mmol/L Nd and 3 mmol/L P204. The stated ratio near 4.196 follows Nd divided by P204, the inverse of the order discussed. Verify the units before sizing equipment.</aside>
+</section>

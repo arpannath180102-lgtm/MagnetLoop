@@ -110,3 +110,7 @@ In Yang Table 5 the 90 °C PRO:MA point sits exactly on a 0.03% Fe cap. With adv
 ## December evidence and teaching modules
 
 Edit studies.psv and audit_notes.psv together using the same ID. R01–R08 are additions to the register. The four input files ending in _2026.csv are read by review.py and integrate.py during the build. Rebuild with python reproduce.py from the repository root. The [audit](../AUDIT.md) maps inputs to sources, units and hold decisions. The physical-unit QR check in scripts/audit_data.py independently recomputes predictions using the same transcription. The interface uses the embedded data from the last build.
+
+## Solvent reuse
+
+See the [six-cycle model](../REUSE.md) for figure calibration, stock balances, illustrative prices and the independent parcel test.

@@ -13,3 +13,9 @@ values.update(dict(REVIEW11=json.dumps([h11,m11,c11]),OPTIONS11=options11(m11),C
   STATS11=table('Metal|Reported R²|Refit R²|Reported pure error|Rebuilt pure error|Holdout MAE (pp)|Decision',stats11),
   RUNS11=table('Run|Amplitude %|Pulp %|Acid M|Minutes|Pr %|Dy %',numeric11('ultrasound_2026',0))))
 out=out.replace('<section id="opt">',Path('guide.in').read_text()+'<section id="opt">').replace('</script>',"\n"+Path('guide.js').read_text()+'</script>')
+
+pixels=review.read('reuse_pixels')
+points=[[int(r['E_y']),int(r['S_y'])] for r in pixels]
+values['PTS12']=json.dumps(points)
+values['CYC12']=table('Use|Extraction %|Stripping %',[[i+1,round(100*(596-y)/467,1),round(100*(596-z)/514,1)] for i,(y,z) in enumerate(points)])
+out=out.replace('<section id="recent">',Path('reuse.in').read_text()+'<section id="recent">').replace('</script>',"\n"+Path('reuse.js').read_text()+Path('reuse-ui.js').read_text()+'</script>')

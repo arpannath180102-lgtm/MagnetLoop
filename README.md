@@ -1,11 +1,17 @@
 # MagnetLoop
-**Decision tools for rare-earth recovery with deep eutectic solvents** · 0.11.0-rc.1 · Release candidate
+**Decision tools for rare-earth recovery with deep eutectic solvents** · 0.12.0-rc.1 · Release candidate
 
 How much neodymium can be leached while keeping iron transfer below a specified ceiling? MagnetLoop compares published experiments with the same feed and treatment basis. The offline application connects each decision to its reported values, assumptions and evidence gaps.
 
 **[Download the offline application](https://github.com/arpannath180102-lgtm/MagnetLoop/raw/refs/heads/main/docs/index.html)** · [Methods](lab/METHODS.md) · [Sources](lab/sources.csv) · [Validation plan](VALIDATION.md) · [MIT software licence](LICENSE) · [Data terms](NOTICE.md)
 
 Download or clone the project and open `docs/index.html` locally. GitHub's file viewer displays source. The application runs without a server. Links to papers require internet access.
+
+## New · When should solvent be replaced?
+
+Open **Solvent reuse** in the offline application. Compare replacement after one to six uses on the same 60 batches. At the example prices and an 80% recovery floor, the lowest eligible partial cost occurs at five uses if residual Nd cannot be recovered. Change availability to 100% and six uses become preferable. The most useful next measurement is the Nd inventory retained after washing.
+
+[Study design and validation](REUSE.md) · [Digitised inputs](lab/reuse_pixels.csv) · [Example results](lab/reuse_examples.csv)
 
 ## Choose a starting point
 

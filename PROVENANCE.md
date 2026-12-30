@@ -24,3 +24,5 @@ For phase closure use 100 × (aqueous exit concentration + organic to aqueous ra
 ## Added evidence
 
 R01–R08 are documented in the [audit](AUDIT.md) and [register](lab/sources.csv). R08 incorporates the previously separate Pawar case. R01 uses an abstract, R04 uses supplementary tables and R05 uses accessible table text. The calculations share these transcriptions. Source documents remain with their publishers.
+
+See [U09 cycle provenance](REUSE.md) for the Fig. 7a dual-axis calibration and the distinction between the screening and cycling results.

@@ -9,7 +9,7 @@ def run(*cmd, folder=root):
     print('Running', *cmd, flush=True)
     subprocess.run(cmd, cwd=folder, check=True)
 if __name__ == '__main__':
-    for script in ['build.py','verify.py','verify_circuit.py','verify_economics.py','test.js']:
+    for script in ['build.py','verify.py','verify_circuit.py','verify_economics.py','verify_reuse.py','test.js']:
         run('node' if script.endswith('.js') else sys.executable,script,folder=root/'lab')
     for script in ['scripts/audit_data.py','scripts/figures.py','scripts/check_release.py']:
         run(sys.executable,script)

@@ -16,3 +16,5 @@ Open docs/index.html in desktop and mobile browsers. Check chart legibility, key
 ## December 2026 evidence checks
 
 The [audit](AUDIT.md) distinguishes numerical agreement from source verification. Hold the R05 Pr optimum until Table 2 response alignment is independently confirmed. Resolve the U05 solids unit before making feed-to-product estimates. Request U08 cycle inventories before attributing its reported overall recovery to a single pass.
+
+See [solvent reuse validation](REUSE.md) for the 216 numerical checks and the proposed independent experimental test.
