@@ -1,5 +1,5 @@
 # MagnetLoop
-**Decision tools for rare-earth recovery with deep eutectic solvents** · 0.14.0-rc.1 · Release candidate
+**Decision tools for rare-earth recovery with deep eutectic solvents** · 0.15.0-rc.1 · Release candidate
 
 How much neodymium can be leached while keeping iron transfer below a specified ceiling? MagnetLoop compares published experiments with the same feed and treatment basis. The offline application connects each decision to its reported values, assumptions and evidence gaps.
 
@@ -7,7 +7,13 @@ How much neodymium can be leached while keeping iron transfer below a specified 
 
 Download or clone the project and open `docs/index.html` locally. GitHub's file viewer displays source. The application runs without a server. Links to papers require internet access.
 
-## New · Can a phase model guide solvent selection?
+## New · How long should a leach run?
+
+Open **Batch reactors** to compare three shrinking-core limits with an empirical plateau. Use the observed Nd and Fe series to select a contact time, then test vessel size against throughput and turnaround. The example uses six hours. Change turnaround from 1 to 2.1 hours to see why required nominal volume rises by 50%.
+
+[Methods and examples](KINETICS.md) · [Kinetic fits](lab/reactor_fits.csv) · [Arrhenius comparator](lab/arrhenius_check.csv)
+
+## Can a phase model guide solvent selection?
 
 Open **NRTL and UNIQUAC** to compare fitted phase diagrams against 28 liquidus observations. Four new fits were tested at omitted compositions. None beat the best earlier model for its mixture. The 1:1 solvent screen therefore uses measured liquidus temperatures, viscosity and water content. Change the limits to see which mixtures warrant contact tests.
 
@@ -34,7 +40,7 @@ Open **Solvent reuse** in the offline application. Compare replacement after one
 | Audit a publication | Open the [December audit](AUDIT.md) and [27 published runs](lab/ultrasound_2026.csv). | Why does the Dy model reproduce while Pr remains on hold? |
 | Design a study | Follow [methods](lab/METHODS.md) from feed assay to utility use. | Which measurements would permit a fair comparison per kg of saleable product? |
 
-**December 2026 update.** [36 sources](lab/sources.csv) include 14 dated 2026. Eight entries joined the register, including a previously separate climate case. Each record identifies the source material checked and an interpretation limit. The new comparisons span magnet liquors, slag, tailings and downstream separation. Only matched experiments enter the optimisation.
+**December 2026 update.** [37 sources](lab/sources.csv) include 14 dated 2026. The register includes separate kinetics and climate comparators. Each record identifies the source material checked and an interpretation limit. The new comparisons span magnet liquors, slag, tailings and downstream separation. Only matched experiments enter the optimisation.
 
 ![Fe transfer against Nd leaching across Yang Table 5, with five frontier points](docs/figures/selectivity.svg)
 
@@ -64,7 +70,7 @@ With one entire formulation withheld per fold, the temperature mean gave the low
 | What equipment and inputs are implied? | [Circuit sizing](lab/unit_flow_sizing.csv) | A delivered-leachate scenario |
 | Where are cost and climate assumptions missing? | [Climate inventory](lab/climate_inventory.csv) and [oxide values](lab/oxide_benchmarks.csv) | Downstream benchmark only |
 
-The four optimisation series contain 27 settings. The wider register covers 36 selected studies including earlier background work. It is a curated collection. No claim of exhaustive coverage is made. The dashboard also documents separate economic, climate and reference-property sources.
+The four optimisation series contain 27 settings. The wider register covers 37 selected studies including earlier background work. It is a curated collection. No claim of exhaustive coverage is made. The dashboard also documents separate economic, climate and reference-property sources.
 
 ## Reproduce
 

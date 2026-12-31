@@ -1,4 +1,4 @@
-MagnetLoop 0.14.0-rc.1 | local run of python reproduce.py
+MagnetLoop 0.15.0-rc.1 | local run of python reproduce.py
 Browser rendering and remote CI excluded from this log.
 Passed all 12 held-out outcome perturbation checks and 16 metric rows.
 Checked 252 cases. Largest difference in g/L: 3.3196318827364356e-09
@@ -6,6 +6,7 @@ Passed 90 financial fixtures and 1260 missing-cost checks. Test inputs are arbit
 Passed 216 reuse scenarios against individual parcel balances and partial costs.
 Verified 48 schedule summaries, 1,344 total-effect entries and frontier decisions across eight seeds.
 Excess Gibbs derivative checks passed for 2,004 plotted points, 38 withheld predictions and 42 crossings.
+Checked 80 kinetic predictions, 576 batch cases and five Arrhenius fits including 40 rounding corners.
 Passed all 808 threshold checks and simulated interface checks.
 Both kinetic series and all 12 phase settings passed.
 All 84 Python/JS predictions and 72 display cases agree with checks.
@@ -19,7 +20,8 @@ Solvent replacement selection, infeasibility, missing costs and reset passed.
 Residual Nd threshold checks passed.
 Uncertainty panel, fixed inputs, reset, CSV shape and infeasible decisions passed.
 Four local composition plots, prediction exports and solvent screen passed.
-36 evidence records, decimal balances, independent physical-unit QR fits and 48 held-out predictions passed.
+Batch controls, time window, iron feasibility and CSV passed.
+37 evidence records, decimal balances, independent physical-unit QR fits and 48 held-out predictions passed.
 0.01 printed GLY:MAL 70 °C, Nd 5.68%, Fe 0.01%
 0.01 adverse none
 0.02 printed PRO:MA 80 °C, Nd 11.41%, Fe 0.02%

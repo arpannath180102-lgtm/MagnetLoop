@@ -120,3 +120,7 @@ The [uncertainty module](../UNCERTAINTY.md) reads risk_inputs.csv and reuse_pixe
 ## Local composition models
 
 See the [model protocol](../THERMODYNAMICS.md) for NRTL and UNIQUAC fitting, molecular size estimates, the thermodynamic derivative check and contact screening.
+
+## Batch leaching
+
+[Model definitions, source locators and verification](../KINETICS.md) cover reactor15.py, reactor.js and verify_reactor15.py. The arrhenius_rates.csv inputs come from K01 Tables 6 and 7.

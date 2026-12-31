@@ -22,3 +22,5 @@ See [solvent reuse validation](REUSE.md) for the 216 numerical checks and the pr
 The [uncertainty analysis](UNCERTAINTY.md) adds eight-seed numerical validation and identifies the measurements needed for predictive validation.
 
 [S03 model validation](THERMODYNAMICS.md) covers 28 interior observations, 38 held-out predictions and the S7 crossing check.
+
+[Leaching and batch validation](KINETICS.md) covers conditional time-series fits, the reported K01 discrepancy and batch sizing assumptions.

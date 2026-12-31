@@ -28,3 +28,5 @@ R01–R08 are documented in the [audit](AUDIT.md) and [register](lab/sources.csv
 See [U09 cycle provenance](REUSE.md) for the Fig. 7a dual-axis calibration and the distinction between the screening and cycling results.
 
 [S03 additional sources and conventions](THERMODYNAMICS.md) document Table 2 contact data and the original UNIFAC subgroup estimates used for the two acids.
+
+The [batch reactor analysis](KINETICS.md) uses U03 and U08 time points. K01 is an independent calculation example for hydrochloric acid leaching of phosphogypsum.

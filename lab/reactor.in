@@ -1,0 +1,31 @@
+<section id="reactor"><div class="label">REACTION ENGINEERING / BATCH LEACHING</div>
+<h2>How long should a leach run?</h2>
+<p>Follow Nd leaving a solid while limiting the fraction of the starting iron that enters solution. First compare rate laws. Then size vessels at a sampled time meeting both criteria. The design uses the full elapsed contact time, including the period before the first sample.</p>
+<div class="grid"><label>Feed and solvent<select id="feed15"><option>U03 · treated magnet · ChCl + malonic acid</option><option>U08 · carbonylation residue · EG + maleic acid</option></select></label>
+<label>Compare with plateau fit<select id="model15"><option>Surface reaction</option><option>Product-layer diffusion</option><option>External film</option></select></label></div>
+<p id="note15"></p><div id="plot15" class="scroll"></div>
+<small>Dots are source observations. Green shows the selected shrinking-core limit. The orange dashed line is a fitted empirical plateau. All curves start at the first observation.</small>
+<div id="stats15"></div><p>Errors are percentage points of Nd leached. Omit one later time at a time and refit. The last column tests the final time using earlier samples alone. The first sample stays fixed. Different model scales make the k values unsuitable for direct ranking.</p>
+<details><summary>What do the mechanisms mean?</summary>
+<p>External film control assumes a constant transport area. Surface reaction control follows a shrinking spherical core. Product-layer diffusion represents resistance through an expanding shell. The plateau model instead fits a finite additional amount of accessible Nd.</p>
+<p>These are limiting hypotheses. Sparse observations, a missing early transient and unknown particle evolution prevent a unique mechanism assignment. Use agitation and particle-size experiments to discriminate among them.</p></details>
+<h3>Size a batch operation</h3>
+<p>Enter dry solids per operating day and measured solids loading per cubic metre of mixed slurry. Default engineering inputs are fictional. The paper ratios are not converted into slurry concentrations. Changing loading may change kinetics.</p>
+<div class="grid">
+<label>Minimum Nd leached (%)<input id="nd15" type="number" step="any" min="0" max="100"></label>
+<label>Maximum Fe leached (%)<input id="fe15" type="number" step="any" min="0" max="100"></label>
+<label>Dry solids (kg/day)<input id="mass15" type="number" step="any" min="0.01" max="10000000"></label>
+<label>Solids loading (kg/m³ slurry)<input id="load15" type="number" step="any" min="0.01" max="5000"></label>
+<label>Available hours per day<input id="hours15" type="number" step="any" min="0.01" max="24"></label>
+<label>Other time per batch (h)<input id="turn15" type="number" step="any" min="0" max="24"></label>
+<label>Working fill (%)<input id="fill15" type="number" min="1" max="100" step="any"></label>
+<label>Parallel vessels<input id="vessels15" type="number" min="1" max="100" step="1"></label>
+</div>
+<p><button id="restore15">Restore example</button> <button id="save15">Export sizing comparison</button></p>
+<div id="design15" aria-live="polite"></div>
+<aside>Each vessel must finish its batches within the daily window. The volumes exclude utilities, heating limits, mixing power, settling and materials checks. Confirm the assumed turnaround, slurry density, actual temperature history and mass transfer at pilot scale.</aside>
+<h3>Can we estimate an activation energy?</h3>
+<p>The two DES series each cover one temperature. Single-time temperature sweeps cannot establish the rate law here. A separate <a href="https://doi.org/10.3390/min12060703">phosphogypsum and hydrochloric acid study</a> provides a worked example at 30, 60 and 80 °C. The authors used a cylindrical mixed-control model. These rates never enter the vessel calculation.</p>
+<div id="arr15"></div><p>Rate constants in min⁻¹ come from Table 6. Multiply the slope of ln(k) against 1/T in kelvin by −R to recover apparent activation energy. Table 7 lists the reported values. The Y difference exceeds the range obtained by rounding each rate by half the last digit. Its cause remains unresolved.</p>
+<a href="https://github.com/arpannath180102-lgtm/MagnetLoop/blob/main/KINETICS.md">Calculation methods, data and limitations</a>
+</section>

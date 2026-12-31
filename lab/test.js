@@ -9,7 +9,7 @@ const box={document:{getElementById:id=>elements[id]}};
 vm.runInNewContext(html.split('<script>')[1].split('</script>')[0],box);
 assert.match(elements.decision.textContent,/16.04%/);
 assert.match(elements.inventory.innerHTML,/50.6 \/ 2.6/);
-assert.equal(elements.count.textContent,'36 records');
+assert.equal(elements.count.textContent,'37 records');
 elements.rule.selectedIndex=1;box.render();assert.match(elements.decision.textContent,/11.41%/);
 for(let i=0;i<4;i++){
  elements.group.selectedIndex=i;elements.group.onchange();
@@ -190,3 +190,15 @@ elements.margin14.value='';elements.margin14.oninput();assert.match(elements.scr
 elements.reset14.onclick();elements.margin14.value='9.35';elements.margin14.oninput();
 assert.match(elements.screen14.innerHTML,/Within limits · separation warning/);
 console.log('Four local composition plots, prediction exports and solvent screen passed.');
+assert.match(elements.design15.innerHTML,/4.167/);
+assert.match(elements.design15.innerHTML,/6 h/);
+elements.save15.onclick();assert.equal(csv9.trim().split('\n').length,6);
+elements.hours15.value='6';elements.hours15.oninput();assert.match(elements.design15.innerHTML,/No sampled/);
+elements.restore15.onclick();elements.feed15.selectedIndex=1;elements.feed15.oninput();
+assert.match(elements.design15.innerHTML,/5 h/);
+assert.match(elements.design15.innerHTML,/3.125/);
+elements.fe15.value='0';elements.fe15.oninput();assert.match(elements.design15.innerHTML,/No sampled/);
+elements.load15.value='';elements.load15.oninput();assert(elements.save15.disabled);
+elements.restore15.onclick();assert(!elements.save15.disabled);
+assert.match(elements.arr15.innerHTML,/28.02/);
+console.log('Batch controls, time window, iron feasibility and CSV passed.');

@@ -9,11 +9,11 @@ def rows(name):
         return list(csv.DictReader(f))
 
 refs=rows('sources')
-assert len(set(r['ID'] for r in refs))==36
-assert sum(int(r['Year'])>=2020 for r in refs)==34
+assert len(set(r['ID'] for r in refs))==37
+assert sum(int(r['Year'])>=2020 for r in refs)==35
 assert sum(r['Year']=='2026' for r in refs)==14
 assert all(r['Check'] and r['Level'] and r['Interpretation'] for r in refs)
-assert {r['ID'] for r in refs if r['Level']=='Conflict'}=={'U04','U05','R05'}
+assert {r['ID'] for r in refs if r['Level']=='Conflict'}=={'U04','U05','R05','K01'}
 for r in rows('hdes_balance'):
     e,s=D(r['extraction_pct']),D(r['strip_pct'])
     assert D(r['strip_g_per_100g_initial'])==e*s/100
@@ -44,4 +44,4 @@ for rec in rows('response_audit'):
     pure=sum(np.sum((y[group]-np.mean(y[group]))**2) for group in
              [np.all(x==v,axis=1) for v in np.unique(x,axis=0)])
     assert abs(pure-float(rec['rebuilt_pure_error_SS_pp2']))<5.01e-6
-print('36 evidence records, decimal balances, independent physical-unit QR fits and 48 held-out predictions passed.')
+print('37 evidence records, decimal balances, independent physical-unit QR fits and 48 held-out predictions passed.')

@@ -11,7 +11,7 @@ papers=list(csv.DictReader(Path('studies.psv').read_text().splitlines(),delimite
 access={
 'W05':'Full text checked. Single-material tests separated from mixed-feed tests. No supplementary dataset used.',
 'U01':'ESI read • Table S1. The caption says three magnets but the table shows two columns.',
-'U02':'Authors state no data used. Article values and approximate Fig. 7a readings.',
+'U02':'Authors state no data used. Article values only.',
 'U03':'Appendix A linked. File unavailable here. Check supplemental composition before reuse.',
 'U04':'Appendix A, Table S1 named in article. Full process balance unavailable. Main Table 7 checked independently.',
 'U05':'Appendix A referenced. File unavailable here. Used main Tables 2 and 4.',
@@ -26,6 +26,7 @@ access={
 notes11={r['ID']:r for r in csv.DictReader(Path('audit_notes.psv').read_text().splitlines(),delimiter='|')}
 assert set(notes11)=={r['ID'] for r in papers}
 access.update({'R04':'ESI checked, Tables S2–S5 and S7. Selected results in the filter module.', 'R05':'Accessible article table text. No independent raw workbook. Pr refit unresolved.', 'R08':'Main article inventory and impacts. S1 and S2 require further checking.'})
+access['K01']='Published tables 6 and 7. Raw replicate data were not used.'
 for p in papers:
     check11=notes11[p['ID']]
     p['Level']=check11['level']

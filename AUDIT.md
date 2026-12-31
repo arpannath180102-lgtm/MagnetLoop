@@ -6,7 +6,7 @@ A separation result needs a feed, an element, an operation and a denominator. Be
 
 ## How the sources were checked
 
-The targeted review revisited the existing DOIs and searched publisher records, article text and supporting files for NdFeB, rare-earth recovery, deep eutectic solvents, leaching, selective extraction, stripping, iron removal, regeneration and alternative processes. It includes studies with identifiable systems or relevant chemistry, plus separate process comparators. Duplicate copies count once. The register has 34 records dated 2020–2026 and two earlier references. Of the 14 dated 2026, eight joined the register in this revision, including the existing Pawar climate case. Coverage is selective. Papers released later or missing from search indexes may be absent.
+The targeted review revisited the existing DOIs and searched publisher records, article text and supporting files for NdFeB, rare-earth recovery, deep eutectic solvents, leaching, selective extraction, stripping, iron removal, regeneration and alternative processes. It includes studies with identifiable systems or relevant chemistry, plus separate process comparators. Duplicate copies count once. The register has 35 records dated 2020–2026 and two earlier references. Fourteen are dated 2026. K01 is a separate 2022 Arrhenius comparator. Coverage is selective. Papers released later or missing from search indexes may be absent.
 
 Read the **Check** and **Locator** columns together. Each record receives one primary label.
 
@@ -15,7 +15,7 @@ Read the **Check** and **Locator** columns together. Each record receives one pr
 | Abstract | 17 | Publisher summary, highlights or available excerpt. Use for context within the reported conditions. |
 | Article | 11 | Selected results in the main text, tables or figures. Estimated plot readings remain approximate. |
 | Supplement | 5 | Specific supporting tables, plots or captions for U01, S01, S02, S03 and R04. |
-| Conflict | 3 | A balance, unit or model discrepancy affects a calculation. The disputed inference is on hold. |
+| Conflict | 4 | A balance, unit or model discrepancy affects a calculation. The disputed inference is on hold. |
 
 A check covers the named claim. It cannot certify all underlying measurements. Missing supplements and unavailable raw replicates limit independent verification. The [input notes](lab/audit_notes.psv) describe these limits record by record.
 
@@ -75,3 +75,5 @@ Each of the 24 distinct non-centre settings was withheld once. Omitting all cent
 | Climate inventory | Keep separate functional units. Exclude the unresolved boiler entry from electricity totals. Preserve unknown burdens as unknown. |
 
 **Decision rule for future work.** Compare routes on split samples from one homogenised feed. Record replicate assays and blanks for all streams, including washes and solvent hold-up. Predefine an acceptable closure interval using measurement uncertainty. Compare recovery only at a common product specification. Report net solvent replacement, water, electricity, heat and waste per kg of that same product. The current collection cannot establish a universally superior process.
+
+[K01](KINETICS.md) adds a separate phosphogypsum Arrhenius calculation. Yttrium is on hold because the source rate constants and activation energy disagree beyond printed precision.

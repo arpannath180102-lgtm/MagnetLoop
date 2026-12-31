@@ -34,3 +34,7 @@ for pair14,g14 in zip(binary,local14):
         model14['curve']=[pair14['tm'][0]]+[round(max(sle14.branches(pair14,i/500,model14['name'],model14['p'])),6) for i in range(1,500)]+[pair14['tm'][1]]
 values['LOCAL14']=json.dumps(local14)
 out=out.replace('<section id="binary">',Path('local.in').read_text()+'<section id="binary">').replace('</script>',"\n"+Path('local.js').read_text()+'</script>')
+
+from reactor15 import build15
+values['RX15']=json.dumps(build15())
+out=out.replace('<section id="rates">',Path('reactor.in').read_text()+'<section id="rates">').replace('</script>',"\n"+Path('reactor.js').read_text()+'</script>')
