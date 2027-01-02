@@ -1,0 +1,19 @@
+<section id="plant"><div class="label">INTEGRATED FLOWSHEET / STEADY OPERATING DAY</div>
+<h2>Where does each kilogram go?</h2>
+<p>Follow neodymium and iron from a magnet to collected oxide equivalents. Select a process step to inspect its streams. Compare direct precipitation with a hypothetical extraction and stripping route using the same feed.</p>
+<aside><strong>Evidence boundary.</strong> <a href="https://doi.org/10.1016/j.seppur.2025.134176">Yadav et al. · U03</a> supply the feed assay, process sequence and five paired leaching observations. Every editable numeric input is an illustrative assumption. Other elements stay in a lumped balance. Neither product purity nor plant performance has been measured here.</aside>
+<div class="grid"><label>Route<select id="route16"><option>Direct oxalate precipitation</option><option>Crosscurrent extraction and stripping</option></select></label>
+<label>Observed contact time at 80 °C<select id="time16"><option>2 h</option><option>4 h</option><option>6 h</option><option>8 h</option><option>10 h</option></select></label></div>
+@@FIELDS16@@
+<p><button id="reset16">Restore example</button> <button id="export16">Export model and streams</button></p>
+<div id="output16" aria-live="polite"></div>
+<div id="path16">@@STEPS16@@</div>
+<div id="detail16" aria-live="polite"></div>
+<div id="ledgers16"></div>
+<details><summary>What the balance includes</summary>
+<p>Feed assay from Table 1 gives 19.5 wt% Nd and 53.2 wt% Fe. All remaining feed mass is grouped. Alkali digestion uses ten kg of 50% solution per kg magnet, followed by roasting at 450 °C. The 1:1 molar choline chloride and malonic acid blend is prepared at 70 °C. The solid-to-liquid ratio is interpreted here on a mass basis. Check it experimentally.</p>
+<p>Crosscurrent stages split a fixed total solvent charge equally among contacts. Distribution coefficients use metal mass per kg carrier in receiving phase divided by that in donating phase. The extraction and strip coefficients are independent assumptions. Metal in the raffinate and residual organic leaves before recycle.</p>
+<p>Only Nd and Fe are tracked through precipitation. Both are treated as trivalent anhydrous oxalates with complete conversion to sesquioxides at 900 °C. Dust losses follow conversion. The gas and reagent figures are stoichiometric equivalents. No measured acid excess, water evaporation, off-gas composition or competing ions are available.</p>
+<p>Warm-up starts at 25 °C after cooling. Solvents return metal-free. The steady-day balance excludes initial fill, hydraulic storage and start-up. Utilities combine assumed specific duties and sensible heating. Electricity is reported separately. Algebraic closure tests the bookkeeping only.</p>
+<a href="https://github.com/arpannath180102-lgtm/MagnetLoop/blob/main/PLANT.md">Equations, assumptions and checks</a></details>
+</section>

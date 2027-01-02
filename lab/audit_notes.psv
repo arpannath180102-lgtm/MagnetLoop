@@ -1,7 +1,7 @@
 ID|level|check
 U01|Supplement|Matched 13 element rows in Table S1 including non-detects. The two displayed totals are 97.85 and 98.11 wt%. Main text confirms the oxide purities.
 U02|Article|Abstract and conclusion support the 97% maximum and mica conditions. The article alternates between dose and concentration wording. No conversion assumed.
-U03|Article|The abstract gives 95.5% Nd and 1.1% Fe. The time series gives 95.4% Nd at 6 h. Keep separate. Visually checked 17 settings and five times in Fig. 4. Panel e gives 1.0% Fe at 6 h. Pr differs between abstract and conclusion.
+U03|Article|The abstract gives 95.5% Nd and 1.1% Fe. The time series gives 95.4% Nd at 6 h. Keep separate. Checked Table 1 feed assay and Fig. 6 route. Visually checked 17 settings and five times in Fig. 4. Panel e gives 1.0% Fe at 6 h. Pr differs between abstract and conclusion.
 U04|Conflict|Fig. 13 discussion confirms three pairs. Table 7 reproduces Nd grade within rounding. The Fe grade and distribution do not close. Exclude this balance from calibration.
 U05|Conflict|Checked 13 formulations in Table 2 and 15 concentrations in Table 4. Reported 0.02 g/L solids cannot supply 4.39 g/L rare earths. Keep delivered liquor as the boundary and resolve the solvent ratio footnote.
 U06|Article|Real liquor paragraph confirms the single-contact percentages. Stage counts are from a separate test. Figure S7 remains unavailable.

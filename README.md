@@ -1,5 +1,5 @@
 # MagnetLoop
-**Decision tools for rare-earth recovery with deep eutectic solvents** · 0.15.0-rc.1 · Release candidate
+**Decision tools for rare-earth recovery with deep eutectic solvents** · 0.16.0-rc.1 · Release candidate
 
 How much neodymium can be leached while keeping iron transfer below a specified ceiling? MagnetLoop compares published experiments with the same feed and treatment basis. The offline application connects each decision to its reported values, assumptions and evidence gaps.
 
@@ -7,7 +7,13 @@ How much neodymium can be leached while keeping iron transfer below a specified 
 
 Download or clone the project and open `docs/index.html` locally. GitHub's file viewer displays source. The application runs without a server. Links to papers require internet access.
 
-## New · How long should a leach run?
+## New · Where does each kilogram go?
+
+Open **Plant flowsheet** to trace Nd and Fe from magnet feed through roasting, leaching, separation and oxide collection. Compare the direct precipitation sequence with a hypothetical extraction and stripping train. Select a process box for stream details. Export the assumptions, losses, utilities and equipment requirements together.
+
+[Plant model and limitations](PLANT.md) · [Daily stream ledger](lab/plant_example.csv) · [Scenario inputs](lab/plant_inputs.csv)
+
+## How long should a leach run?
 
 Open **Batch reactors** to compare three shrinking-core limits with an empirical plateau. Use the observed Nd and Fe series to select a contact time, then test vessel size against throughput and turnaround. The example uses six hours. Change turnaround from 1 to 2.1 hours to see why required nominal volume rises by 50%.
 

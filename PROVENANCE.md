@@ -30,3 +30,5 @@ See [U09 cycle provenance](REUSE.md) for the Fig. 7a dual-axis calibration and t
 [S03 additional sources and conventions](THERMODYNAMICS.md) document Table 2 contact data and the original UNIFAC subgroup estimates used for the two acids.
 
 The [batch reactor analysis](KINETICS.md) uses U03 and U08 time points. K01 is an independent calculation example for hydrochloric acid leaching of phosphogypsum.
+
+The [plant model](PLANT.md) uses U03 Table 1, Sections 2.3–2.6 and Figures 1, 4e and 6. The optional separation and all engineering inputs are scenarios.

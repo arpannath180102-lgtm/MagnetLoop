@@ -1,0 +1,32 @@
+group,key,label,default,min,max
+Basis,feed,Dry magnet (kg/day),1000,0.1,1000000
+Basis,keep,Mass and metal retention before roast (%),99,0,100
+Basis,gain,Net roast mass gain (% of retained feed),20,0,100
+Basis,ratio,DES kg per kg roasted solid,20,0.1,200
+Basis,filter,Liquor recovered from solids (%),98,0,100
+Basis,regen,Clarified DES returned metal-free (%),95,0,100
+Recovery,pNd,Nd precipitated (%),98,0,100
+Recovery,pFe,Fe precipitated (%),5,0,100
+Recovery,collect,Oxide collected (%),99,0,100
+Separation,ne,Extraction contacts,3,1,10
+Separation,ns,Stripping contacts,2,1,10
+Separation,org,Total organic kg per kg clarified DES,0.5,0.01,20
+Separation,strip,Total strip kg per kg organic,0.5,0.01,20
+Separation,dNd,Nd distribution to organic,12,0,1000
+Separation,dFe,Fe distribution to organic,0.1,0,1000
+Separation,sNd,Nd distribution to strip liquid,20,0,1000
+Separation,sFe,Fe distribution to strip liquid,2,0,1000
+Separation,orgBack,Organic returned metal-free (%),98,0,100
+Capacity,hours,Available hours per day,24,0.1,24
+Capacity,turn,Turnaround (h/batch),1,0,24
+Capacity,density,Slurry density (kg/m³),1200,1,6000
+Capacity,fill,Working fill (%),80,1,100
+Utilities,digest,Digestion duty (MJ/kg magnet),5,0,200
+Utilities,roastHeat,Roast duty (MJ/kg retained),2,0,200
+Utilities,cp,DES heat capacity (kJ/kg K),2,0.1,10
+Utilities,solidCp,Roasted solids heat capacity (kJ/kg K),0.8,0.1,10
+Utilities,regHeat,DES regeneration (MJ/kg clarified),0.2,0,100
+Utilities,orgHeat,Organic regeneration (MJ/kg circulated),0.1,0,100
+Utilities,calcHeat,Calcination duty (MJ/kg dry oxalate),3,0,200
+Utilities,eff,Heat delivery efficiency (%),80,1,100
+Utilities,electric,Plant electricity (kWh/kg magnet),0.5,0,100

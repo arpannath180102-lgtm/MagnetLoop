@@ -1,6 +1,6 @@
 const fs=require('fs'),vm=require('vm'),assert=require('assert/strict');
 const html=fs.readFileSync('../docs/index.html','utf8'), elements={};
-for(const hit of html.matchAll(/id="(\w+)"/g))elements[hit[1]]={selectedIndex:0,value:''};
+for(const hit of html.matchAll(/id="(\w+)"/g))elements[hit[1]]={selectedIndex:0,value:'',style:{}};
 for(const [id,v] of Object.entries({pq:1,pf:4.39,pratio:2,pn:3,pflux:4,ptr:1}))elements[id].value=v;
 elements.ceilingML.value='0.03';
 elements.frac.value='0.50';elements.ambient.value='25';
@@ -202,3 +202,16 @@ elements.load15.value='';elements.load15.oninput();assert(elements.save15.disabl
 elements.restore15.onclick();assert(!elements.save15.disabled);
 assert.match(elements.arr15.innerHTML,/28.02/);
 console.log('Batch controls, time window, iron feasibility and CSV passed.');
+assert.match(elements.output16.innerHTML,/175.108/);
+assert.match(elements.ledgers16.innerHTML,/1639.440/);
+elements.node162.onclick();assert.match(elements.detail16.innerHTML,/choline chloride/);
+elements.route16.selectedIndex=1;elements.route16.oninput();
+assert.match(elements.output16.innerHTML,/163.938/);
+assert.match(elements.ledgers16.innerHTML,/Individual contacts/);
+elements.export16.onclick();assert.match(csv9,/Organic make-up/);
+elements.p16ne.value='1.5';elements.p16ne.oninput();assert(elements.export16.disabled);
+elements.reset16.onclick();elements.p16hours.value='4';elements.p16hours.oninput();
+assert.match(elements.output16.innerHTML,/No complete/);
+elements.p16feed.value='';elements.p16feed.oninput();assert(elements.export16.disabled);
+elements.reset16.onclick();assert(!elements.export16.disabled);
+console.log('Plant flowsheet, contact routing, inputs, infeasible scheduling and stream export passed.');

@@ -1,0 +1,47 @@
+route,ledger,item,value,unit
+Direct,incoming,Magnet,1000,kg/day
+Direct,incoming,50% alkali solution,10000,kg/day
+Direct,incoming,Net roast uptake,198,kg/day
+Direct,incoming,DES make-up,1639.44,kg/day
+Direct,incoming,Organic make-up,0,kg/day
+Direct,incoming,Strip carrier,0,kg/day
+Direct,incoming,Oxalic acid equivalent,166.23023034,kg/day
+Direct,incoming,Calcination oxygen,29.53903476,kg/day
+Direct,outgoing,Pretreatment rejects,10.0,kg/day
+Direct,outgoing,Spent alkali carrier,10000,kg/day
+Direct,outgoing,Cake including retained DES,1477.55223,kg/day
+Direct,outgoing,DES purge and raffinate metals,1164.24,kg/day
+Direct,outgoing,Organic purge and residual metals,0,kg/day
+Direct,outgoing,Mother-liquor solutes and strip carrier,12.23526793,kg/day
+Direct,outgoing,Calciner gas equivalent,162.50807933,kg/day
+Direct,outgoing,Oxide dust,2.06673688,kg/day
+Direct,outgoing,Collected oxide equivalents,204.60695096,kg/day
+Direct,duties,Digestion,5000,MJ/day
+Direct,duties,Roasting,1980,MJ/day
+Direct,duties,DES preparation,147.5496,MJ/day
+Direct,duties,Leach warm-up,2665.872,MJ/day
+Direct,duties,Solvent regeneration,4656.96,MJ/day
+Direct,duties,Calcination,1018.92819722,MJ/day
+SX,incoming,Magnet,1000,kg/day
+SX,incoming,50% alkali solution,10000,kg/day
+SX,incoming,Net roast uptake,198,kg/day
+SX,incoming,DES make-up,1639.44,kg/day
+SX,incoming,Organic make-up,232.848,kg/day
+SX,incoming,Strip carrier,5821.2,kg/day
+SX,incoming,Oxalic acid equivalent,155.05954733,kg/day
+SX,incoming,Calcination oxygen,27.55400957,kg/day
+SX,outgoing,Pretreatment rejects,10.0,kg/day
+SX,outgoing,Spent alkali carrier,10000,kg/day
+SX,outgoing,Cake including retained DES,1477.55223,kg/day
+SX,outgoing,DES purge and raffinate metals,1175.83643812,kg/day
+SX,outgoing,Organic purge and residual metals,237.7868025,kg/day
+SX,outgoing,Mother-liquor solutes and strip carrier,5828.18328647,kg/day
+SX,outgoing,Calciner gas equivalent,151.58752512,kg/day
+SX,outgoing,Oxide dust,1.93155275,kg/day
+SX,outgoing,Collected oxide equivalents,191.22372194,kg/day
+SX,duties,Digestion,5000,MJ/day
+SX,duties,Roasting,1980,MJ/day
+SX,duties,DES preparation,147.5496,MJ/day
+SX,duties,Leach warm-up,2665.872,MJ/day
+SX,duties,Solvent regeneration,5821.2,MJ/day
+SX,duties,Calcination,951.56637072,MJ/day

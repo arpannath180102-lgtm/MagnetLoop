@@ -38,3 +38,29 @@ out=out.replace('<section id="binary">',Path('local.in').read_text()+'<section i
 from reactor15 import build15
 values['RX15']=json.dumps(build15())
 out=out.replace('<section id="rates">',Path('reactor.in').read_text()+'<section id="rates">').replace('</script>',"\n"+Path('reactor.js').read_text()+'</script>')
+
+params16=review.read('plant_inputs')
+values['SPEC16']=json.dumps([[r['key'],r['label'],float(r['default']),float(r['min']),float(r['max'])] for r in params16])
+heads16={'Basis':'Feed, roast and DES circulation','Recovery':'Precipitation and collection','Separation':'Optional extraction and stripping assumptions','Capacity':'Operating schedule and vessel','Utilities':'Heat and electricity assumptions'}
+forms16=[]
+for group16,title16 in heads16.items():
+    attr16=' open' if group16=='Basis' else ' id="sx16"' if group16=='Separation' else ''
+    forms16.append(f'<details{attr16}><summary>{title16}</summary><div class="grid">')
+    for r16 in params16:
+        if r16['group']==group16:
+            forms16.append('<label>{label}<input type="number" step="any" id="p16{key}" min="{min}" max="{max}"></label>'.format(**r16))
+    forms16.append('</div></details>')
+labels16=['Magnet','Digest and roast','Blend DES','Leach','Separate solids','Extract','Strip','Precipitate','Calcine','Regenerate']
+values['LABELS16']=json.dumps(labels16)
+values['FIELDS16']=''.join(forms16)
+out=out.replace('<section id="path">',Path('plant.in').read_text()+'<section id="path">').replace('</script>',"\n"+Path('plant16.js').read_text()+Path('plant-ui.js').read_text()+'</script>')
+pos16=[(40,126),(260,126),(475,12),(480,126),(700,126),(700,260),(480,260),(260,260),(40,260),(695,12)]
+values['STEPS16']='''<svg viewBox="0 0 910 380" aria-label="Magnet to oxide flowsheet with solvent regeneration">
+<defs><marker id="arr16" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#296659"/></marker></defs>
+<g fill="none" stroke="#296659" stroke-width="2.5" marker-end="url(#arr16)">
+<path d="M210 160H258"/><path d="M430 160H478"/><path d="M650 160H698"/><path d="M785 194V258"/>
+<path d="M700 294H652"/><path d="M480 294H432"/><path d="M260 294H212"/>
+<path d="M560 80V124"/><path d="M695 46H647"/><path d="M295 46H473"/>
+<path d="M785 194V218H896"/><path d="M125 328V357H250"/>
+<g id="loop16" stroke-dasharray="5 4" marker-end="url(#arr16)"></g></g>
+<g font-size="14" fill="#213f45"><text x="200" y="40">Fresh DES</text><text x="805" y="211">Cake</text><text x="260" y="362">Oxide equivalents</text><text x="40" y="110">Dashed line · DES recovery</text></g>''' + ''.join(f'<foreignObject x="{x}" y="{y}" width="170" height="68"><button xmlns="http://www.w3.org/1999/xhtml" id="node16{i}">{labels16[i]}</button></foreignObject>' for i,(x,y) in enumerate(pos16))+'</svg>'

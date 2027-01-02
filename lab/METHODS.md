@@ -124,3 +124,7 @@ See the [model protocol](../THERMODYNAMICS.md) for NRTL and UNIQUAC fitting, mol
 ## Batch leaching
 
 [Model definitions, source locators and verification](../KINETICS.md) cover reactor15.py, reactor.js and verify_reactor15.py. The arrhenius_rates.csv inputs come from K01 Tables 6 and 7.
+
+## Integrated plant model
+
+See [plant conventions](../PLANT.md) for carrier return, crosscurrent distribution, element balances, dry oxide equivalents and duties. Run python reproduce.py from the repository root to refresh plant_example.csv.
