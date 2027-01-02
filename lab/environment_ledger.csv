@@ -1,0 +1,97 @@
+ChCl_factor,route,item,unit,daily_quantity,factor,kgCO2e_day,kgCO2e_kg
+3.6,Direct,Scrap logistics,kg,1000,0.1,100,0.489616064
+3.6,Direct,Caustic solution,kg,10000,0.7,7000,34.273124494
+3.6,Direct,Choline chloride,kg,940.257734734,3.6,3384.927845043,16.573150491
+3.6,Direct,Malonic acid,kg,700.782265266,3,2102.346795798,10.293427637
+3.6,Direct,Prepared acid,kg,0,0.08,0,0
+3.6,Direct,Acid conditioning,kg roast,0,0.1,0,0
+3.6,Direct,Organic,kg,0,4,0,0
+3.6,Direct,Strip solution,kg,0,0.1,0,0
+3.6,Direct,Oxalic acid,kg,166.230230339,2,332.460460677,1.627779823
+3.6,Direct,Heat supply,MJ,19336.637246519,0.06,1160.198234791,5.680516934
+3.6,Direct,Electricity,kWh,500,0.71,355,1.738137028
+3.6,Direct,Calciner carbon,kg CO2,162.508079325,1,162.508079325,0.795665662
+3.6,Direct,Wet solid waste,kg,1489.618966878,0.05,74.480948344,0.364670688
+3.6,Direct,Liquid treatment,kg,11176.475267934,0.02,223.529505359,1.094436366
+3.6,Direct,Wash supply,m3,2.5,0.3,0.75,0.00367212
+3.6,Direct,Wash discharge,m3,2.25,0.5,1.125,0.005508181
+3.6,DES-SX,Scrap logistics,kg,1000,0.1,100,0.522974521
+3.6,DES-SX,Caustic solution,kg,10000,0.7,7000,36.608216492
+3.6,DES-SX,Choline chloride,kg,940.257734734,3.6,3384.927845043,17.702310195
+3.6,DES-SX,Malonic acid,kg,700.782265266,3,2102.346795798,10.994738092
+3.6,DES-SX,Prepared acid,kg,0,0.08,0,0
+3.6,DES-SX,Acid conditioning,kg roast,0,0.1,0,0
+3.6,DES-SX,Organic,kg,233.632,4,934.528,4.887343335
+3.6,DES-SX,Strip solution,kg,5821.2,0.1,582.12,3.044339284
+3.6,DES-SX,Oxalic acid,kg,155.059547328,2,310.119094656,1.621843851
+3.6,DES-SX,Heat supply,MJ,20707.734963398,0.06,1242.464097804,6.497770668
+3.6,DES-SX,Electricity,kWh,500,0.71,355,1.856559551
+3.6,DES-SX,Calciner carbon,kg CO2,151.587525121,1,151.587525121,0.792764134
+3.6,DES-SX,Wet solid waste,kg,1489.483782747,0.05,74.474189137,0.389481034
+3.6,DES-SX,Liquid treatment,kg,17241.806527088,0.02,344.836130542,1.803405103
+3.6,DES-SX,Wash supply,m3,3.5,0.3,1.05,0.005491232
+3.6,DES-SX,Wash discharge,m3,3.15,0.5,1.575,0.008236849
+3.6,Acid,Scrap logistics,kg,1000,0.1,100,0.518993028
+3.6,Acid,Caustic solution,kg,10000,0.7,7000,36.329511964
+3.6,Acid,Choline chloride,kg,0,3.6,0,0
+3.6,Acid,Malonic acid,kg,0,3,0,0
+3.6,Acid,Prepared acid,kg,11880,0.08,950.4,4.932509739
+3.6,Acid,Acid conditioning,kg roast,1188,0.1,118.8,0.616563717
+3.6,Acid,Organic,kg,0,4,0,0
+3.6,Acid,Strip solution,kg,0,0.1,0,0
+3.6,Acid,Oxalic acid,kg,156.856298614,2,313.712597229,1.628146508
+3.6,Acid,Heat supply,MJ,13259.090558414,0.06,795.545433505,4.128825335
+3.6,Acid,Electricity,kWh,500,0.71,355,1.84242525
+3.6,Acid,Calciner carbon,kg CO2,153.344044377,1,153.344044377,0.795844899
+3.6,Acid,Wet solid waste,kg,1262.118396626,0.05,63.105919831,0.327515324
+3.6,Acid,Liquid treatment,kg,21654.221047037,0.02,433.084420941,2.24767795
+3.6,Acid,Wash supply,m3,3,0.3,0.9,0.004670937
+3.6,Acid,Wash discharge,m3,2.7,0.5,1.35,0.007006406
+2.18,Direct,Scrap logistics,kg,1000,0.1,100,0.489616064
+2.18,Direct,Caustic solution,kg,10000,0.7,7000,34.273124494
+2.18,Direct,Choline chloride,kg,940.257734734,2.18,2049.76186172,10.035963353
+2.18,Direct,Malonic acid,kg,700.782265266,3,2102.346795798,10.293427637
+2.18,Direct,Prepared acid,kg,0,0.08,0,0
+2.18,Direct,Acid conditioning,kg roast,0,0.1,0,0
+2.18,Direct,Organic,kg,0,4,0,0
+2.18,Direct,Strip solution,kg,0,0.1,0,0
+2.18,Direct,Oxalic acid,kg,166.230230339,2,332.460460677,1.627779823
+2.18,Direct,Heat supply,MJ,19336.637246519,0.06,1160.198234791,5.680516934
+2.18,Direct,Electricity,kWh,500,0.71,355,1.738137028
+2.18,Direct,Calciner carbon,kg CO2,162.508079325,1,162.508079325,0.795665662
+2.18,Direct,Wet solid waste,kg,1489.618966878,0.05,74.480948344,0.364670688
+2.18,Direct,Liquid treatment,kg,11176.475267934,0.02,223.529505359,1.094436366
+2.18,Direct,Wash supply,m3,2.5,0.3,0.75,0.00367212
+2.18,Direct,Wash discharge,m3,2.25,0.5,1.125,0.005508181
+2.18,DES-SX,Scrap logistics,kg,1000,0.1,100,0.522974521
+2.18,DES-SX,Caustic solution,kg,10000,0.7,7000,36.608216492
+2.18,DES-SX,Choline chloride,kg,940.257734734,2.18,2049.76186172,10.719732285
+2.18,DES-SX,Malonic acid,kg,700.782265266,3,2102.346795798,10.994738092
+2.18,DES-SX,Prepared acid,kg,0,0.08,0,0
+2.18,DES-SX,Acid conditioning,kg roast,0,0.1,0,0
+2.18,DES-SX,Organic,kg,233.632,4,934.528,4.887343335
+2.18,DES-SX,Strip solution,kg,5821.2,0.1,582.12,3.044339284
+2.18,DES-SX,Oxalic acid,kg,155.059547328,2,310.119094656,1.621843851
+2.18,DES-SX,Heat supply,MJ,20707.734963398,0.06,1242.464097804,6.497770668
+2.18,DES-SX,Electricity,kWh,500,0.71,355,1.856559551
+2.18,DES-SX,Calciner carbon,kg CO2,151.587525121,1,151.587525121,0.792764134
+2.18,DES-SX,Wet solid waste,kg,1489.483782747,0.05,74.474189137,0.389481034
+2.18,DES-SX,Liquid treatment,kg,17241.806527088,0.02,344.836130542,1.803405103
+2.18,DES-SX,Wash supply,m3,3.5,0.3,1.05,0.005491232
+2.18,DES-SX,Wash discharge,m3,3.15,0.5,1.575,0.008236849
+2.18,Acid,Scrap logistics,kg,1000,0.1,100,0.518993028
+2.18,Acid,Caustic solution,kg,10000,0.7,7000,36.329511964
+2.18,Acid,Choline chloride,kg,0,2.18,0,0
+2.18,Acid,Malonic acid,kg,0,3,0,0
+2.18,Acid,Prepared acid,kg,11880,0.08,950.4,4.932509739
+2.18,Acid,Acid conditioning,kg roast,1188,0.1,118.8,0.616563717
+2.18,Acid,Organic,kg,0,4,0,0
+2.18,Acid,Strip solution,kg,0,0.1,0,0
+2.18,Acid,Oxalic acid,kg,156.856298614,2,313.712597229,1.628146508
+2.18,Acid,Heat supply,MJ,13259.090558414,0.06,795.545433505,4.128825335
+2.18,Acid,Electricity,kWh,500,0.71,355,1.84242525
+2.18,Acid,Calciner carbon,kg CO2,153.344044377,1,153.344044377,0.795844899
+2.18,Acid,Wet solid waste,kg,1262.118396626,0.05,63.105919831,0.327515324
+2.18,Acid,Liquid treatment,kg,21654.221047037,0.02,433.084420941,2.24767795
+2.18,Acid,Wash supply,m3,3,0.3,0.9,0.004670937
+2.18,Acid,Wash discharge,m3,2.7,0.5,1.35,0.007006406

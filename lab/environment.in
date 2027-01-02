@@ -1,0 +1,26 @@
+<section id="environment"><div class="label">ENVIRONMENT / FROM DISCARDED MAGNET TO OXIDE</div>
+<h2>When would DES match acid on both cost and climate?</h2>
+<p>Follow one kilogram of collected Nd₂O₃ equivalent. The three routes share the <a href="#plant">plant feed</a>, calendar and <a href="#finance">economic constraints</a>. Change the manufacturing route below, then try a higher clarified DES return in the plant.</p>
+<aside><strong>Screening estimate.</strong> The boundary begins with discarded magnets and includes selected upstream inputs. Only the two grid references and the two choline chloride production factors below are sourced defaults. Other emission factors, water quantities and operating assumptions are examples. This partial inventory cannot support a comparative environmental claim.</aside>
+<div class="grid">
+<label>Choline chloride production<select id="ch18"><option>NaOH route · 3.60 kg CO₂e/kg</option><option>Choline hydroxide · 2.18 kg CO₂e/kg</option><option>Custom factor</option></select></label>
+<label>Electricity generation<select id="grid18"><option>India FY 2024–25</option><option>United States 2023</option><option>Custom factor</option></select></label>
+<label>Inspect inventory<select id="mode18"><option>Direct DES</option><option>DES with extraction and stripping</option><option>Sulfuric acid scenario</option></select></label>
+</div>
+<details><summary>Custom supply and energy factors</summary>
+<p>Only custom selections use the first two entries. All factors below are kg CO₂e per stated unit, except electricity references which measure generation CO₂ only. Leave a required factor blank to suspend the calculation.</p>
+<div class="grid"><label>Custom choline chloride per kg<input type="number" id="customCh18" step="any" min="0" max="1000"></label>
+<label>Custom grid per kWh<input type="number" id="customGrid18" step="any" min="0" max="1000"></label>@@SUPPLY18@@</div></details>
+<details><summary>Wash water assumptions</summary><p>Fresh withdrawal equals gross demand minus internal reuse. Net consumption is the part of fresh water unavailable for discharge. This separate wash balance excludes water in purchased solutions, cooling, evaporation from other units and upstream water use.</p><div class="grid">@@WATER18@@</div></details>
+<p><button id="reset18">Reset footprint assumptions</button> <button id="export18">Export comparison and factors</button></p>
+<div id="summary18" aria-live="polite"></div>
+<details open><summary>What contributes most?</summary><div id="inventory18"></div></details>
+<details><summary>Electricity sensitivity and wash water</summary><div id="utilities18"></div></details>
+<details open><summary>Trade-offs across 11 operating cases</summary>
+<p>Compare five measured leach times for each DES route with one acid scenario. The frontier keeps cases with no eligible alternative that is cheaper and equally clean, cleaner and equally cheap, or better on both measures. Price means minimum selling price (MSP). A frontier case can still have negative net present value.</p><div id="front18"></div></details>
+<details><summary>Evidence and omissions</summary>
+<p><a href="https://doi.org/10.1039/D5SU00480B">Escribà-Gelonch et al., Table 4</a> model two choline chloride production pathways. The lower climate value comes with higher freshwater eutrophication in the same table. Neither pathway is confirmed for the solvent supplier.</p>
+<p>Grid sensitivity uses <a href="https://cea.nic.in/api/cdm-report-version/view-pdf/en/78">CEA India</a> and <a href="https://www.epa.gov/system/files/documents/2025-06/summary_tables_rev2.pdf">EPA eGRID</a> generation factors from different years. Only on-site electricity changes. The comparison excludes upstream grid burdens, infrastructure, avoided mining, byproduct credits and later use.</p>
+<p>The acid scenario includes prepared solution and an extra conditioning allowance. The independent wash assumptions do not change the existing financial inputs. All routes assign included burdens to recovered Nd₂O₃ equivalent. No finished-product purity is implied.</p>
+<a href="https://github.com/arpannath180102-lgtm/MagnetLoop/blob/main/ENVIRONMENT.md">Inventory, calculation checks and boundaries</a></details>
+</section>

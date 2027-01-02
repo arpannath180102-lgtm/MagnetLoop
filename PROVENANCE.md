@@ -34,3 +34,5 @@ The [batch reactor analysis](KINETICS.md) uses U03 and U08 time points. K01 is a
 The [plant model](PLANT.md) uses U03 Table 1, Sections 2.3–2.6 and Figures 1, 4e and 6. The optional separation and all engineering inputs are scenarios.
 
 [Plant economics](ECONOMICS.md) uses A01 for sulfuric acid context and EIA Table 2.4 for the historical electricity default. Equipment and acid comparator assumptions are editable scenarios.
+
+[L01 and generation data](ENVIRONMENT.md) document Table 4 of Escribà-Gelonch et al. and the CEA and EPA national generation factors. All other plant footprint factors remain editable examples.

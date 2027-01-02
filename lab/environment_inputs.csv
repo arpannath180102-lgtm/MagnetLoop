@@ -1,0 +1,19 @@
+group,key,label,default,min,max
+Supply,ma,Malonic acid per kg,3,0,1000
+Supply,na,NaOH 50% solution per kg,0.7,0,1000
+Supply,ox,Oxalic acid per kg,2,0,1000
+Supply,org,Organic carrier per kg,4,0,1000
+Supply,strip,Strip solution per kg,0.1,0,1000
+Supply,acid,Prepared acid solution per kg,0.08,0,1000
+Supply,cond,Acid conditioning per kg roast,0.1,0,1000
+Supply,feed,Scrap collection and delivery per kg,0.1,0,1000
+Supply,fuel,Fuel per MJ input,0.06,0,1000
+Supply,liquid,Liquid treatment per kg,0.02,0,1000
+Supply,solid,Solids treatment per kg wet waste,0.05,0,1000
+Supply,fresh,Wash water supply per m³,0.3,0,1000
+Supply,effluent,Wash water discharge per m³,0.5,0,1000
+Water,wash,Wash demand L/kg feed,5,0,1000
+Water,extra,Extra SX wash L/kg feed,2,0,1000
+Water,acidWash,Extra acid wash L/kg feed,1,0,1000
+Water,reuse,Returned fraction of gross wash (%),50,0,100
+Water,loss,Net consumption as % of fresh wash,10,0,100

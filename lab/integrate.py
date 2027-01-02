@@ -76,3 +76,9 @@ for group17,title17 in [('Basis','Decision limits and project assumptions'),('Pr
     forms17.append('</div></details>')
 values['FORM17']=''.join(forms17)
 out=out.replace('<section id="path">',Path('finance.in').read_text()+'<section id="path">').replace('</script>',"\n"+Path('finance17.js').read_text()+Path('finance-ui.js').read_text()+'</script>')
+
+params18=review.read('environment_inputs')
+values['SPEC18']=json.dumps([[r['key'],r['label'],float(r['default']),float(r['max'])] for r in params18])
+for group18 in ('Supply','Water'):
+    values[group18.upper()+'18']=''.join('<label>{label}<input type="number" step="any" id="e18{key}" min="{min}" max="{max}"></label>'.format(**r) for r in params18 if r['group']==group18)
+out=out.replace('<section id="path">',Path('environment.in').read_text()+'<section id="path">').replace('</script>',"\n"+Path('environment18.js').read_text()+Path('environment-ui.js').read_text()+'</script>')

@@ -27,6 +27,7 @@ notes11={r['ID']:r for r in csv.DictReader(Path('audit_notes.psv').read_text().s
 assert set(notes11)=={r['ID'] for r in papers}
 access.update({'R04':'ESI checked, Tables S2–S5 and S7. Selected results in the filter module.', 'R05':'Accessible article table text. No independent raw workbook. Pr refit unresolved.', 'R08':'Main article inventory and impacts. S1 and S2 require further checking.'})
 access['K01']='Published tables 6 and 7. Raw replicate data were not used.'
+access['L01']='Main paper Table 4 checked. No supplier-specific measurements.'
 for p in papers:
     check11=notes11[p['ID']]
     p['Level']=check11['level']

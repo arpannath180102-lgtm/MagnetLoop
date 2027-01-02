@@ -28,3 +28,5 @@ The [uncertainty analysis](UNCERTAINTY.md) adds eight-seed numerical validation 
 The [integrated plant checks](PLANT.md) cover closed-form transfer, metal and lumped mass balances, duty accounting and equipment scheduling.
 
 [Plant economics checks](ECONOMICS.md) use discrete discounting, return thresholds and eligibility checks across three routes. No commercial inputs have been certified.
+
+[Plant footprint checks](ENVIRONMENT.md) include 61 scenario sets, matched route comparisons, water accounting, dominance and marginal solvent-return thresholds.

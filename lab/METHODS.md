@@ -132,3 +132,7 @@ See [plant conventions](../PLANT.md) for carrier return, crosscurrent distributi
 ## Integrated economics
 
 See [financial equations and assumptions](../ECONOMICS.md). The finance_inputs.csv file defines controls. Run python reproduce.py in the repository root to rebuild finance_grid.csv and check the JavaScript calculations.
+
+## Plant footprint
+
+[Boundaries, factors and model checks](../ENVIRONMENT.md) apply to environment18.js. Run python reproduce.py from the repository root to regenerate the example inventory and frontier.

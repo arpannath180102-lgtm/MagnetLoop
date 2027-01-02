@@ -1,5 +1,5 @@
 # MagnetLoop
-**Decision tools for rare-earth recovery with deep eutectic solvents** · 0.17.0-rc.1 · Release candidate
+**Decision tools for rare-earth recovery with deep eutectic solvents** · 0.18.0-rc.1 · Release candidate
 
 How much neodymium can be leached while keeping iron transfer below a specified ceiling? MagnetLoop compares published experiments with the same feed and treatment basis. The offline application connects each decision to its reported values, assumptions and evidence gaps.
 
@@ -7,7 +7,13 @@ How much neodymium can be leached while keeping iron transfer below a specified 
 
 Download or clone the project and open `docs/index.html` locally. GitHub's file viewer displays source. The application runs without a server. Links to papers require internet access.
 
-## New · When does solvent recovery pay for itself?
+## New · When do cost and climate targets agree?
+
+Open **Plant footprint**. Change choline chloride production from the NaOH route to the choline hydroxide route. For the six-hour direct DES example, climate parity with the acid scenario changes from unattainable to 99.47% clarified return. This depends on illustrative production and treatment assumptions. Check the inventory before interpreting the ranking.
+
+[Boundaries and evidence](ENVIRONMENT.md) · [Daily contributions](lab/environment_ledger.csv) · [Cost and climate comparison](lab/environment_frontier.csv)
+
+## When does solvent recovery pay for itself?
 
 Open **Plant economics** to compare direct DES precipitation, added extraction and stripping, and a sulfuric acid scenario. The example requires 92.22% clarified DES return to break even and 98.58% to match the acid scenario’s unit price. Both depend on illustrative costs and yields. Change the iron limit and feed ceiling before comparing investment decisions.
 
@@ -52,7 +58,7 @@ Open **Solvent reuse** in the offline application. Compare replacement after one
 | Audit a publication | Open the [December audit](AUDIT.md) and [27 published runs](lab/ultrasound_2026.csv). | Why does the Dy model reproduce while Pr remains on hold? |
 | Design a study | Follow [methods](lab/METHODS.md) from feed assay to utility use. | Which measurements would permit a fair comparison per kg of saleable product? |
 
-**December 2026 update.** [38 sources](lab/sources.csv) include 14 dated 2026. The register includes separate kinetics and climate comparators. Each record identifies the source material checked and an interpretation limit. The new comparisons span magnet liquors, slag, tailings and downstream separation. Only matched experiments enter the optimisation.
+**December 2026 update.** [39 sources](lab/sources.csv) include 15 dated 2026. The register includes separate kinetics and climate comparators. Each record identifies the source material checked and an interpretation limit. The new comparisons span magnet liquors, slag, tailings and downstream separation. The leach optimiser compares settings within each experimental series. Plant scenarios are separate.
 
 ![Fe transfer against Nd leaching across Yang Table 5, with five frontier points](docs/figures/selectivity.svg)
 
@@ -82,7 +88,7 @@ With one entire formulation withheld per fold, the temperature mean gave the low
 | What equipment and inputs are implied? | [Circuit sizing](lab/unit_flow_sizing.csv) | A delivered-leachate scenario |
 | Where are cost and climate assumptions missing? | [Climate inventory](lab/climate_inventory.csv) and [oxide values](lab/oxide_benchmarks.csv) | Downstream benchmark only |
 
-The four optimisation series contain 27 settings. The wider register covers 38 selected studies including earlier background work. It is a curated collection. No claim of exhaustive coverage is made. The dashboard also documents separate economic, climate and reference-property sources.
+The four optimisation series contain 27 settings. The wider register covers 39 selected studies including earlier background work. It is a curated collection. No claim of exhaustive coverage is made. The dashboard also documents separate economic, climate and reference-property sources.
 
 ## Reproduce
 
