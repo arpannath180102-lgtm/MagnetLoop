@@ -82,3 +82,10 @@ values['SPEC18']=json.dumps([[r['key'],r['label'],float(r['default']),float(r['m
 for group18 in ('Supply','Water'):
     values[group18.upper()+'18']=''.join('<label>{label}<input type="number" step="any" id="e18{key}" min="{min}" max="{max}"></label>'.format(**r) for r in params18 if r['group']==group18)
 out=out.replace('<section id="path">',Path('environment.in').read_text()+'<section id="path">').replace('</script>',"\n"+Path('environment18.js').read_text()+Path('environment-ui.js').read_text()+'</script>')
+
+from stress19 import run19
+values['RUNS19']=json.dumps(run19())
+values['ACID19']=json.dumps([list(r.values())[1:] for r in review.read('hcl19')])
+values['BOUND19']=json.dumps([list(r.values()) for r in review.read('retained19')])
+values['RANGES19']=json.dumps([[next(v['label'] for v in review.read(r['block']+'_inputs') if v['key']==r['key']),r['low'],r['high']] for r in review.read('ranges19')])
+out=out.replace('<section id="path">',Path('validation.in').read_text()+'<section id="path">').replace('</script>',"\n"+Path('validation-ui.js').read_text()+'</script>')

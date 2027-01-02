@@ -57,3 +57,4 @@ function assess18(plant,finance,p,points,idx,c,e){
  return {selected,grid,thresholds,grids};
 }
 if(typeof module!=='undefined'&&module.exports)module.exports=assess18;
+if(typeof module!=='undefined'&&module.exports)module.exports.impact18=impact18;

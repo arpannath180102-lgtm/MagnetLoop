@@ -9,7 +9,7 @@ const box={document:{getElementById:id=>elements[id]}};
 vm.runInNewContext(html.split('<script>')[1].split('</script>')[0],box);
 assert.match(elements.decision.textContent,/16.04%/);
 assert.match(elements.inventory.innerHTML,/50.6 \/ 2.6/);
-assert.equal(elements.count.textContent,'39 records');
+assert.equal(elements.count.textContent,'41 records');
 elements.rule.selectedIndex=1;box.render();assert.match(elements.decision.textContent,/11.41%/);
 for(let i=0;i<4;i++){
  elements.group.selectedIndex=i;elements.group.onchange();
@@ -247,3 +247,9 @@ elements.reset17.onclick();elements.p16keep.value='0';elements.p16keep.oninput()
 assert.match(elements.summary18.innerHTML,/No Nd product/);
 elements.reset16.onclick();assert.match(elements.summary18.innerHTML,/72.94/);
 console.log('Footprint factors, zero values, input linkage, exclusions and export passed.');
+assert.match(elements.summary19.innerHTML,/16 \/ 802/);
+elements.factor19.selectedIndex=1;
+elements.factor19.onchange();
+assert.match(elements.summary19.innerHTML,/31 \/ 802/);
+assert.match(elements.acid19.innerHTML,/94.5/);
+assert.match(elements.bounds19.innerHTML,/96.5/);

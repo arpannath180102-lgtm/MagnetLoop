@@ -1,0 +1,15 @@
+<section id="validation19">
+<h2>When does a DES route win on both measures?</h2>
+<p>Compare 2,048 matched scenarios at 1 tonne of dry magnet per day. Each row uses the same draws for shared inputs. The sulfuric acid benchmark is hypothetical. The DES leach uses U03 Fig. 4e at 6 h. This fixed experiment runs independently of the controls above.</p>
+<label>Choline chloride supply factor (L01, kg CO₂e/kg)
+<select id="factor19"><option>3.60</option><option>2.18</option></select></label>
+<div id="summary19"></div>
+<p>Read each triplet as 5th percentile / median / 95th percentile over all draws. The last column counts lower minimum selling price and lower climate impact together, divided by cases where both routes pass the Fe, feed and investment limits. A dash marks the reference. Counts describe these assumptions only.</p>
+<details><summary>What varied in the plant?</summary><p>Independent uniform ranges chosen for sensitivity analysis. Shared variables have identical values across routes. Electricity stays at 0.710 kg CO₂e/kWh.</p><div id="ranges19"></div></details>
+<details><summary>Check the experiments behind the comparison</summary>
+<h3>V01 · Spent hard disk magnets</h3>
+<p>Das et al., section 3.3. The blanks indicate qualitative results. At 2 M, the Nd/Fe mass ratio in solution is 0.642 times the feed ratio. This HCl experiment cannot supply sulfuric acid yields.</p><div id="acid19"></div>
+<h3>R04 · Metal remaining after precipitation</h3>
+<p>For each 100 units of one element entering precipitation, subtract the fraction precipitated. Bounds vary the printed value by its reported ± term and clip to 0–100%. These are sensitivity limits. They exclude losses in later filters.</p><div id="bounds19"></div>
+<h3>V02 · A different product</h3><p>Zhou et al. report 93.4% rare-earth recovery from Ni–MH material. They mention magnet scrap separately. Check the phosphate product and residual solids before interpreting a low dissolved concentration.</p>
+</details></section>

@@ -10,7 +10,7 @@ def records(filename):
     with (root/'lab'/filename).open(encoding='utf-8-sig') as f:
         return list(csv.DictReader(f))
 sources=records('sources.csv')
-assert len(sources)==len({r['DOI'].lower() for r in sources})==39
+assert len(sources)==len({r['DOI'].lower() for r in sources})==41
 assert all(r['DOI'].startswith('10.') and r['Locator'] for r in sources)
 audit=records('pareto_audit.csv')
 assert len(audit)==162 and len(records('screens.csv'))==27

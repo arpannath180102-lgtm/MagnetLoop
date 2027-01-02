@@ -1,0 +1,12 @@
+block,key,low,high
+plant,filter,95,99.9
+plant,regen,90,99.9
+plant,pNd,94,100
+plant,pFe,1,12
+plant,dNd,6,18
+plant,regHeat,0.1,1
+finance,acidNd,80,99
+finance,acidFe,0.2,3
+finance,blend,1,3
+environment,na,0.35,1.05
+environment,ma,1,5

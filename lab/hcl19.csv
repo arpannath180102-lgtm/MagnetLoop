@@ -1,0 +1,3 @@
+study,HCl_mol_L,temp_C,pulp_g_L,rpm,min,Nd_pct,Pr_pct,Dy_pct,Fe_pct,B_pct
+V01,2,30,10,400,90,60.7,62.9,78.4,94.5,90
+V01,3,30,10,400,90,63.8,66,82.6,,

@@ -36,3 +36,5 @@ The [plant model](PLANT.md) uses U03 Table 1, Sections 2.3–2.6 and Figures 1, 
 [Plant economics](ECONOMICS.md) uses A01 for sulfuric acid context and EIA Table 2.4 for the historical electricity default. Equipment and acid comparator assumptions are editable scenarios.
 
 [L01 and generation data](ENVIRONMENT.md) document Table 4 of Escribà-Gelonch et al. and the CEA and EPA national generation factors. All other plant footprint factors remain editable examples.
+
+The [plant sensitivity review](EVIDENCE.md) documents V01, V02 and the derived R04 retention intervals.

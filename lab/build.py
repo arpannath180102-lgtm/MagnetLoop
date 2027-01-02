@@ -6,7 +6,7 @@ def pareto(tab,i,j):
 groups=[list(gr) for key,gr in groupby(rows,lambda r:r[1])]
 fronts=[pareto(t,4,5) for t in groups]
 assert len(fronts[0])==5
-assert len({p['DOI'] for p in papers})==39
+assert len({p['DOI'] for p in papers})==41
 assert all(x[0] in [p['ID'] for p in papers] for data in [rows,assays,props,heo,balance,extra] for x in data)
 assert [round(sum(float(x[i]) for x in assays if x[i]!='ND'),2)for i in (3,5)]==[97.85,98.11]
 save('frontiers','source locator solvent setting Nd_pct Fe_pct Fe_half_last_digit_pp on_frontier',[[*x,x in fr]for tab,fr in zip(groups,fronts)for x in tab])

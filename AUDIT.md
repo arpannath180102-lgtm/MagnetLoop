@@ -1,19 +1,19 @@
 # What the recovery figures measure
 
-**Review cut-off 30 December 2026** · [Study register](lab/sources.csv) · [Methods](lab/METHODS.md) · [Local test results](CHECKS.txt)
+**Review cut-off 31 December 2026** · [Study register](lab/sources.csv) · [Methods](lab/METHODS.md) · [Local test results](CHECKS.txt)
 
 A separation result needs a feed, an element, an operation and a denominator. Before comparing two percentages, write down where the metal starts and where it ends. A high percentage can describe a small part of the original inventory.
 
 ## How the sources were checked
 
-The targeted review revisited the existing DOIs and searched publisher records, article text and supporting files for NdFeB, rare-earth recovery, deep eutectic solvents, leaching, selective extraction, stripping, iron removal, regeneration and alternative processes. It includes studies with identifiable systems or relevant chemistry, plus separate process comparators. Duplicate copies count once. The register has 37 records dated 2020–2026 and two earlier references. Fifteen are dated 2026. K01 is a separate 2022 Arrhenius comparator. Coverage is selective. Papers released later or missing from search indexes may be absent.
+The targeted review revisited the existing DOIs and searched publisher records, article text and supporting files for NdFeB, rare-earth recovery, deep eutectic solvents, leaching, selective extraction, stripping, iron removal, regeneration and alternative processes. It includes studies with identifiable systems or relevant chemistry, plus separate process comparators. Duplicate copies count once. The register has 39 records dated 2020–2026 and two earlier references. Sixteen are dated 2026. K01 is a separate 2022 Arrhenius comparator. Coverage is selective. Papers released later or missing from search indexes may be absent.
 
 Read the **Check** and **Locator** columns together. Each record receives one primary label.
 
 | Label | Count | What was checked |
 | --- | ---: | --- |
-| Abstract | 18 | Publisher summary, highlights or available excerpt. Use for context within the reported conditions. |
-| Article | 12 | Selected results in the main text, tables or figures. Estimated plot readings remain approximate. |
+| Abstract | 19 | Publisher summary, highlights or available excerpt. Use for context within the reported conditions. |
+| Article | 13 | Selected results in the main text, tables or figures. Estimated plot readings remain approximate. |
 | Supplement | 5 | Specific supporting tables, plots or captions for U01, S01, S02, S03 and R04. |
 | Conflict | 4 | A balance, unit or model discrepancy affects a calculation. The disputed inference is on hold. |
 

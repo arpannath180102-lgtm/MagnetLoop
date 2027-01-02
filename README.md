@@ -1,5 +1,7 @@
 # MagnetLoop
-**Decision tools for rare-earth recovery with deep eutectic solvents** · 0.18.0-rc.1 · Release candidate
+**Decision tools for rare-earth recovery with deep eutectic solvents** · 0.19.0-rc.1 · Release candidate
+
+**[Plant sensitivity and evidence review](EVIDENCE.md)** · Compare 2,048 matched scenarios per route, inspect acid leaching data and trace the limits of each inference.
 
 How much neodymium can be leached while keeping iron transfer below a specified ceiling? MagnetLoop compares published experiments with the same feed and treatment basis. The offline application connects each decision to its reported values, assumptions and evidence gaps.
 
@@ -58,7 +60,7 @@ Open **Solvent reuse** in the offline application. Compare replacement after one
 | Audit a publication | Open the [December audit](AUDIT.md) and [27 published runs](lab/ultrasound_2026.csv). | Why does the Dy model reproduce while Pr remains on hold? |
 | Design a study | Follow [methods](lab/METHODS.md) from feed assay to utility use. | Which measurements would permit a fair comparison per kg of saleable product? |
 
-**December 2026 update.** [39 sources](lab/sources.csv) include 15 dated 2026. The register includes separate kinetics and climate comparators. Each record identifies the source material checked and an interpretation limit. The new comparisons span magnet liquors, slag, tailings and downstream separation. The leach optimiser compares settings within each experimental series. Plant scenarios are separate.
+**December 2026 update.** [41 sources](lab/sources.csv) include 16 dated 2026. The register includes separate kinetics and climate comparators. Each record identifies the source material checked and an interpretation limit. The new comparisons span magnet liquors, slag, tailings and downstream separation. The leach optimiser compares settings within each experimental series. Plant scenarios are separate.
 
 ![Fe transfer against Nd leaching across Yang Table 5, with five frontier points](docs/figures/selectivity.svg)
 
@@ -88,7 +90,7 @@ With one entire formulation withheld per fold, the temperature mean gave the low
 | What equipment and inputs are implied? | [Circuit sizing](lab/unit_flow_sizing.csv) | A delivered-leachate scenario |
 | Where are cost and climate assumptions missing? | [Climate inventory](lab/climate_inventory.csv) and [oxide values](lab/oxide_benchmarks.csv) | Downstream benchmark only |
 
-The four optimisation series contain 27 settings. The wider register covers 39 selected studies including earlier background work. It is a curated collection. No claim of exhaustive coverage is made. The dashboard also documents separate economic, climate and reference-property sources.
+The four optimisation series contain 27 settings. The wider register covers 41 selected studies including earlier background work. It is a curated collection. No claim of exhaustive coverage is made. The dashboard also documents separate economic, climate and reference-property sources.
 
 ## Reproduce
 

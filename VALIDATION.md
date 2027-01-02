@@ -30,3 +30,5 @@ The [integrated plant checks](PLANT.md) cover closed-form transfer, metal and lu
 [Plant economics checks](ECONOMICS.md) use discrete discounting, return thresholds and eligibility checks across three routes. No commercial inputs have been certified.
 
 [Plant footprint checks](ENVIRONMENT.md) include 61 scenario sets, matched route comparisons, water accounting, dominance and marginal solvent-return thresholds.
+
+The [matched route checks](EVIDENCE.md) cover eligibility, climate factors and joint wins. Independent experimental validation of the complete flowsheet remains open.
