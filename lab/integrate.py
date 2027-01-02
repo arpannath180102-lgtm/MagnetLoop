@@ -64,3 +64,15 @@ values['STEPS16']='''<svg viewBox="0 0 910 380" aria-label="Magnet to oxide flow
 <path d="M785 194V218H896"/><path d="M125 328V357H250"/>
 <g id="loop16" stroke-dasharray="5 4" marker-end="url(#arr16)"></g></g>
 <g font-size="14" fill="#213f45"><text x="200" y="40">Fresh DES</text><text x="805" y="211">Cake</text><text x="260" y="362">Oxide equivalents</text><text x="40" y="110">Dashed line · DES recovery</text></g>''' + ''.join(f'<foreignObject x="{x}" y="{y}" width="170" height="68"><button xmlns="http://www.w3.org/1999/xhtml" id="node16{i}">{labels16[i]}</button></foreignObject>' for i,(x,y) in enumerate(pos16))+'</svg>'
+
+params17=review.read('finance_inputs')
+values['SPEC17']=json.dumps([[r['key'],r['label'],float(r['default']),float(r['min']),float(r['max'])] for r in params17])
+forms17=[]
+for group17,title17 in [('Basis','Decision limits and project assumptions'),('Prices','Operating costs in constant USD'),('Acid','Acid comparator assumptions'),('Capital','Installed equipment at reference size in USD')]:
+    forms17.append('<details'+(' open' if group17=='Basis' else '')+'><summary>'+title17+'</summary><div class="grid">')
+    for r17 in params17:
+        if r17['group']==group17:
+            forms17.append('<label>{label}<input type="number" step="any" id="f17{key}" min="{min}" max="{max}"></label>'.format(**r17))
+    forms17.append('</div></details>')
+values['FORM17']=''.join(forms17)
+out=out.replace('<section id="path">',Path('finance.in').read_text()+'<section id="path">').replace('</script>',"\n"+Path('finance17.js').read_text()+Path('finance-ui.js').read_text()+'</script>')

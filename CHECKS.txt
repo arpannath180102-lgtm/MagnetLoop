@@ -1,4 +1,4 @@
-MagnetLoop 0.16.0-rc.1 | local run of python reproduce.py
+MagnetLoop 0.17.0-rc.1 | local run of python reproduce.py
 Browser rendering and remote CI excluded from this log.
 Passed all 12 held-out outcome perturbation checks and 16 metric rows.
 Checked 252 cases. Largest difference in g/L: 3.319631238201114e-09
@@ -8,6 +8,7 @@ Verified 48 schedule summaries, 1,344 total-effect entries and frontier decision
 Excess Gibbs derivative checks passed for 2,004 plotted points, 38 withheld predictions and 42 crossings.
 Checked 80 kinetic predictions, 576 batch cases and five Arrhenius fits including 40 rounding corners.
 Plant model passed 118 scenarios covering stage transfers, mass closure, heating and equipment.
+Plant economics passed 46 scenario sets and 882 discounted cases plus capacity and solvent-return decisions.
 Passed all 808 threshold checks and simulated interface checks.
 Both kinetic series and all 12 phase settings passed.
 All 84 Python/JS predictions and 72 display cases agree with checks.
@@ -23,7 +24,8 @@ Uncertainty panel, fixed inputs, reset, CSV shape and infeasible decisions passe
 Four local composition plots, prediction exports and solvent screen passed.
 Batch controls, time window, iron feasibility and CSV passed.
 Plant flowsheet, contact routing, inputs, infeasible scheduling and stream export passed.
-37 evidence records, decimal balances, independent physical-unit QR fits and 48 held-out predictions passed.
+Plant economics linkage, screening, reset, missing inputs and export passed.
+38 evidence records, decimal balances, independent physical-unit QR fits and 48 held-out predictions passed.
 0.01 printed GLY:MAL 70 °C, Nd 5.68%, Fe 0.01%
 0.01 adverse none
 0.02 printed PRO:MA 80 °C, Nd 11.41%, Fe 0.02%

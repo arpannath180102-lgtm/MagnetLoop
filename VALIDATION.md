@@ -26,3 +26,5 @@ The [uncertainty analysis](UNCERTAINTY.md) adds eight-seed numerical validation 
 [Leaching and batch validation](KINETICS.md) covers conditional time-series fits, the reported K01 discrepancy and batch sizing assumptions.
 
 The [integrated plant checks](PLANT.md) cover closed-form transfer, metal and lumped mass balances, duty accounting and equipment scheduling.
+
+[Plant economics checks](ECONOMICS.md) use discrete discounting, return thresholds and eligibility checks across three routes. No commercial inputs have been certified.

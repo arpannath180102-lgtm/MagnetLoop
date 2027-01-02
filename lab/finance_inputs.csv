@@ -1,0 +1,38 @@
+group,key,label,default,min,max
+Basis,days,Operating days/year,330,1,365
+Basis,life,Project life (years),15,1,50
+Basis,rate,Real discount rate (%),10,0,100
+Basis,price,Realised USD/kg Nd₂O₃ equivalent,60,0,10000
+Basis,limit,Maximum g Fe/kg Nd₂O₃ equivalent,2,0,1000000
+Basis,ceiling,Available magnet feed (kg/day),2000,1,10000000
+Basis,budget,Investment ceiling (USD),4000000,0,1000000000000
+Prices,magnet,Magnet USD/kg,3,0,1000
+Prices,base,50% NaOH solution USD/kg,0.2,0,100
+Prices,blend,Fresh DES USD/kg,2,0,1000
+Prices,organic,Organic make-up USD/kg,4,0,1000
+Prices,stripCost,Strip solution USD/kg,0.1,0,100
+Prices,ox,Oxalic acid USD/kg,1,0,100
+Prices,heat,Delivered fuel USD/MJ input,0.012,0,10
+Prices,power,Electricity USD/kWh,0.0851,0,100
+Prices,waste,Residual stream treatment USD/kg,0.04,0,100
+Prices,fixed,Fixed labour and overhead USD/year,250000,0,1000000000
+Prices,maint,Maintenance (% installed per year),3,0,100
+Acid,acidRatio,Acid solution kg/kg roast,10,0.1,200
+Acid,acidPrice,Prepared acid solution USD/kg,0.06,0,100
+Acid,acidTime,Leach duration (h),4,0.1,24
+Acid,acidNd,Nd transfer (%),90,0,100
+Acid,acidFe,Fe transfer (%),1,0,100
+Acid,acidCp,Acid solution heat capacity (kJ/kg K),4,0.1,10
+Acid,acidDensity,Acid slurry density (kg/m³),1100,1,6000
+Acid,acidExtra,Additional acid conditioning USD/kg roast,0.2,0,1000
+Capital,exp,Equipment scale exponent,0.65,0.1,1.5
+Capital,dig,Digestion at 11000 kg/day,200000,0,100000000
+Capital,roaster,Roaster at 1000 kg/day,350000,0,100000000
+Capital,reactor,Leach vessel at 10 m³,220000,0,100000000
+Capital,separator,Separation at 1000 kg/h,130000,0,100000000
+Capital,regenUnit,DES preparation and regeneration at 24000 kg/day,300000,0,100000000
+Capital,contact,Per SX or strip stage at 1000 kg/h,60000,0,100000000
+Capital,acidUnit,Acid preparation and conditioning at 12000 kg/day,140000,0,100000000
+Capital,ppt,Precipitation at 1000 kg/h,150000,0,100000000
+Capital,kiln,Calciner at 20 kg/h dry,260000,0,100000000
+Capital,other,Site and contingency (% equipment),25,0,200

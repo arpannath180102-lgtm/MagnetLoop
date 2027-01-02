@@ -1,0 +1,18 @@
+<section id="finance"><div class="label">PLANT ECONOMICS / CONSTANT USD</div>
+<h2>How much solvent must return?</h2>
+<p>Compare the same magnet feed and oxide-equivalent basis across three routes. Adjust feed, leach time, solvent return and metal capture in the <a href="#plant">plant flowsheet</a>. This panel recalculates all three routes regardless of which diagram is displayed.</p>
+<aside><strong>Teaching case.</strong> Equipment costs, prices, acid-route performance and scale factors are illustrative. The starting electricity price is the <a href="https://www.eia.gov/electricity/annual/table.php?t=epa_02_04.html">2025 US industrial average</a>. Only Nd₂O₃ equivalent earns revenue. The Fe limit cannot establish product purity or buyer acceptance.</aside>
+@@FORM17@@
+<p><button id="reset17">Reset economic inputs</button> <button id="export17">Export comparison</button></p>
+<div id="summary17" aria-live="polite"></div>
+<details open><summary>Equipment and annual operating costs</summary>
+<label>Inspect route<select id="mode17"><option>Direct DES</option><option>DES + extraction</option><option>Sulfuric acid scenario</option></select></label>
+<div id="ledger17"></div></details>
+<details><summary>Which tested capacity gives the highest eligible NPV?</summary>
+<p>Six capacities per route use 50–200% of the current feed. The screen rejects excess iron, insufficient feed, over-budget investment and impossible schedules. A positive net present value (NPV) must beat doing nothing. The grid assumes unchanged yields and continuous equipment scaling.</p><div id="grid17"></div></details>
+<details><summary>Read the financial results</summary>
+<p>Minimum selling price (MSP) is the realised price per kg of Nd₂O₃ equivalent that gives zero NPV. Internal rate of return (IRR) is the discount rate giving zero NPV at the chosen price. Payback is undiscounted. A dash indicates a missing or undefined result, or no payback within the project life.</p>
+<p>Year zero includes installed equipment and one initial solvent charge. Annual cash flow equals sales minus operating costs. All years are identical, with no taxes, debt, terminal credit or inflation. A failed iron or budget test excludes the case from ranking. Its financial metrics remain conditional.</p>
+<p><a href="https://doi.org/10.1016/j.seppur.2021.119571">Laatikainen et al.</a> studied sulfuric acid leaching of roasted magnets at 80 °C. The comparator substitutes once-through prepared acid at 80 °C while holding pretreatment and downstream recovery assumptions constant. The entered yields are hypothetical. Establish acid demand, neutralisation cost, waste composition and product specification before drawing commercial conclusions.</p>
+<a href="https://github.com/arpannath180102-lgtm/MagnetLoop/blob/main/ECONOMICS.md">See equations, assumptions and checks</a></details>
+</section>

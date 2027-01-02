@@ -128,3 +128,7 @@ See the [model protocol](../THERMODYNAMICS.md) for NRTL and UNIQUAC fitting, mol
 ## Integrated plant model
 
 See [plant conventions](../PLANT.md) for carrier return, crosscurrent distribution, element balances, dry oxide equivalents and duties. Run python reproduce.py from the repository root to refresh plant_example.csv.
+
+## Integrated economics
+
+See [financial equations and assumptions](../ECONOMICS.md). The finance_inputs.csv file defines controls. Run python reproduce.py in the repository root to rebuild finance_grid.csv and check the JavaScript calculations.
